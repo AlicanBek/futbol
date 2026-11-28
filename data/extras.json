@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:50Z",
+  "updated": "2026-11-28T21:51Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -144,19 +144,23 @@
     "401915492": {
       "tr": "TRT 1",
       "pt": ""
+    },
+    "401888227": {
+      "tr": "beIN SPORTS",
+      "pt": ""
     }
   },
   "cup": [],
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Habere göre Okan Buruk, sakatlığını yeni atlatan ve henüz tam hazır olmayan Victor Osimhen'i Beşiktaş derbisinde ikinci yarıda oyuna almayı planlıyor; kulüpten resmi açıklama yok.",
+      "text": "Habere göre sağlık heyeti ile teknik ekip Osimhen ve Sallai için toplandı; Osimhen'in Beşiktaş derbisinde kadroya girme ihtimali yüksek görülüyor, kesin karar son antrenmandan sonra verilecek.",
       "date": "2026-11-28",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/11/28/victor-osimhen-besiktas-derbisinde-ilk-11de-mi-olacak-iste-cevabi"
+      "source_url": "https://www.milliyet.com.tr/skorer/galatasarayda-osimhen-belirsizligi-besiktas-derbisi-oncesi-kritik-toplanti-7709811"
     },
     {
       "category": "Transfer",
-      "text": "Habere göre Galatasaray, Lesley Ugochukwu'nun satın alma opsiyonunun düşürülmesi ve Aleksey Batrakov'un 55 milyon euroluk çıkış maddesinin kaldırılması için oyuncuların temsilcileriyle görüşmelere başladı; varılmış bir anlaşma yok.",
+      "text": "Habere göre Galatasaray, Lesley Ugochukwu'nun 22,5 milyon sterlinlik satın alma opsiyonunun düşürülmesi ve Batrakov'un sözleşmesindeki çıkış maddesinin kaldırılması için görüşmelere başladı; varılmış bir anlaşma yok.",
       "date": "2026-11-28",
       "source_url": "https://www.milliyet.com.tr/skorer/galatasarayda-ugochukwu-ve-batrakov-pazarliklari-gorusmeler-basladi-7709561"
     },
@@ -174,21 +178,21 @@
     },
     {
       "category": "Transfer",
-      "text": "Habere göre Şampiyonlar Ligi listesine alınmayan Kaan Ayhan, ocak ayında ayrılmak için yönetimden izin istedi; Wolfsburg'un da aralarında olduğu Bundesliga kulüplerinin ilgilendiği belirtiliyor.",
+      "text": "Habere göre Kaan Ayhan'ın devre arasında ayrılmasına yönetim izin verdi; resmi bir açıklama yok.",
       "date": "2026-11-27",
       "source_url": "https://www.aspor.com.tr/galatasaray/2026/11/27/galatasarayda-ayriliga-izin-cikti-devre-arasinda"
     },
     {
       "category": "Yönetim",
-      "text": "Habere göre Başkan Dursun Özbek, Aston Villa galibiyetinin ardından 700 bin euro olan galibiyet primini 1 milyon euroya yükseltti.",
+      "text": "Başkan Dursun Özbek, RAMS Park'taki ödül töreninde 5. şampiyonluk ve Şampiyonlar Ligi'nde başarı için ellerinden gelen her şeyi yapacaklarını söyledi.",
       "date": "2026-11-26",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/11/26/baskan-dursun-ozbekten-takima-dev-prim-aston-villa-zaferi-sonrasi"
+      "source_url": "https://www.milliyet.com.tr/skorer/galatasaray-baskani-dursun-ozbekten-5-sampiyonluk-sozleri-7708675"
     },
     {
-      "category": "Ceza",
-      "text": "Samsunspor maçında kırmızı kart gören Okan Buruk, karar değişmezse Beşiktaş derbisinde kulübede olamayacak; kulübün itirazına dair bir sonuç açıklanmadı ve PFDK'nın 26 Kasım kararlarında Buruk'la ilgili bir madde yer almadı.",
-      "date": "2026-11-23",
-      "source_url": "https://www.haberler.com/haber/okan-buruk-kirmizi-karti-iptal-olacak-mi-20454513-haberi/"
+      "category": "Sakatlık",
+      "text": "Kulübün açıklamasına göre Aston Villa maçında burnu kırılan Deniz Gül, Acıbadem Maslak Hastanesi'nde ameliyat edildi; durumu günlük olarak takip edilecek.",
+      "date": "2026-11-25",
+      "source_url": "https://www.ahaber.com.tr/spor/galatasaray/2026/11/25/galatasaray-deniz-gulun-saglik-durumunu-acikladi"
     }
   ]
 }
