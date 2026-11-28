@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T09:49Z",
+  "updated": "2026-11-28T15:50Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -150,37 +150,43 @@
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Beşiktaş derbisi öncesi yapılan değerlendirmede Victor Osimhen'in kadroya girme ihtimalinin yüksek olduğu, kesin kararın son antrenmandan sonra verileceği ve Roland Sallai'nin durumunun belirsizliğini koruduğu yazıldı; resmi açıklama yok.",
+      "text": "Habere göre Okan Buruk, sakatlığını yeni atlatan ve henüz tam hazır olmayan Victor Osimhen'i Beşiktaş derbisinde ikinci yarıda oyuna almayı planlıyor; kulüpten resmi açıklama yok.",
       "date": "2026-11-28",
-      "source_url": "https://www.milliyet.com.tr/skorer/galatasarayda-osimhen-belirsizligi-besiktas-derbisi-oncesi-kritik-toplanti-7709811"
-    },
-    {
-      "category": "Kulüp",
-      "text": "TFF, Galatasaray'ın da dahil olacağı Ziraat Türkiye Kupası 5. eleme turu kurasının 4 Aralık'ta çekileceğini, maçların 22-24 Aralık'ta oynanacağını duyurdu.",
-      "date": "2026-11-27",
-      "source_url": "https://www.sabah.com.tr/spor/futbol/2026/11/27/turkiye-kupasinda-5-eleme-turu-kura-cekimi-tarihi-aciklandi"
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/11/28/victor-osimhen-besiktas-derbisinde-ilk-11de-mi-olacak-iste-cevabi"
     },
     {
       "category": "Transfer",
-      "text": "Habere göre Galatasaray, Burnley'den kiraladığı Lesley Ugochukwu'nun satın alma opsiyonunu zorunlu kılan maç sayısı şartını değiştirmek için oyuncunun menajeri ve ailesiyle görüşmelere başladı; varılmış bir anlaşma yok.",
-      "date": "2026-11-26",
-      "source_url": "https://www.milliyet.com.tr/skorer/galatasarayda-lesley-ugochukwu-karari-9-mac-kala-kritik-adim-7708752"
+      "text": "Habere göre Galatasaray, Lesley Ugochukwu'nun satın alma opsiyonunun düşürülmesi ve Aleksey Batrakov'un 55 milyon euroluk çıkış maddesinin kaldırılması için oyuncuların temsilcileriyle görüşmelere başladı; varılmış bir anlaşma yok.",
+      "date": "2026-11-28",
+      "source_url": "https://www.milliyet.com.tr/skorer/galatasarayda-ugochukwu-ve-batrakov-pazarliklari-gorusmeler-basladi-7709561"
     },
     {
-      "category": "Yönetim",
-      "text": "Galatasaray, Avrupa Ligi'nde Hapoel Beer-Sheva ile oynayan Beşiktaş'a destek mesajı yayımladı.",
-      "date": "2026-11-26",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/11/26/galatasaraydan-da-besiktasa-destek-mesaji-geldi-iste-o-aciklama"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Kulüp, Aston Villa maçında burnunda kırık ve geniş cilt yaralanması oluşan Deniz Gül'ün ameliyat edildiğini ve durumunun günlük takip edileceğini açıkladı.",
-      "date": "2026-11-25",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/11/25/son-dakika-galatasaraydan-deniz-gul-aciklamasi"
+      "category": "Kulüp",
+      "text": "Habere göre Galatasaray, Aston Villa maçında bilet ve maç günü hasılatından 100 milyon TL'nin üzerinde gelir elde etti; galibiyet için UEFA'dan 2,1 milyon euro da alacak.",
+      "date": "2026-11-28",
+      "source_url": "https://www.milliyet.com.tr/skorer/galatasaray-aston-villa-maciyla-kasasini-doldurdu-7709724"
     },
     {
       "category": "Ceza",
-      "text": "Samsunspor maçında kırmızı kart gören Okan Buruk, karar değişmezse Beşiktaş derbisinde kulübede olamayacak; kulüp karta itiraz edeceğini duyurdu, PFDK kararı henüz açıklanmadı.",
+      "text": "PFDK, Samsunspor maçındaki kötü tezahürat nedeniyle Güney Üst C blok seyircilerinin kartlarının bir sonraki iç saha maçı için bloke edilmesine karar verdi; hakem açıklaması nedeniyle sevk edilen idareci Maruf Güneş'e ceza verilmedi.",
+      "date": "2026-11-27",
+      "source_url": "https://www.tff.org/default.aspx?pageID=246&ftxtID=52046"
+    },
+    {
+      "category": "Transfer",
+      "text": "Habere göre Şampiyonlar Ligi listesine alınmayan Kaan Ayhan, ocak ayında ayrılmak için yönetimden izin istedi; Wolfsburg'un da aralarında olduğu Bundesliga kulüplerinin ilgilendiği belirtiliyor.",
+      "date": "2026-11-27",
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/11/27/galatasarayda-ayriliga-izin-cikti-devre-arasinda"
+    },
+    {
+      "category": "Yönetim",
+      "text": "Habere göre Başkan Dursun Özbek, Aston Villa galibiyetinin ardından 700 bin euro olan galibiyet primini 1 milyon euroya yükseltti.",
+      "date": "2026-11-26",
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/11/26/baskan-dursun-ozbekten-takima-dev-prim-aston-villa-zaferi-sonrasi"
+    },
+    {
+      "category": "Ceza",
+      "text": "Samsunspor maçında kırmızı kart gören Okan Buruk, karar değişmezse Beşiktaş derbisinde kulübede olamayacak; kulübün itirazına dair bir sonuç açıklanmadı ve PFDK'nın 26 Kasım kararlarında Buruk'la ilgili bir madde yer almadı.",
       "date": "2026-11-23",
       "source_url": "https://www.haberler.com/haber/okan-buruk-kirmizi-karti-iptal-olacak-mi-20454513-haberi/"
     }
