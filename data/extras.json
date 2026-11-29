@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:18Z",
+  "updated": "2026-11-29T21:15Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -148,19 +148,29 @@
     "401888227": {
       "tr": "beIN SPORTS",
       "pt": ""
+    },
+    "401888223": {
+      "tr": "beIN SPORTS",
+      "pt": ""
     }
   },
   "cup": [],
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Habere göre Rafael Leao Beşiktaş derbisinin ardından AEK maçında da forma giyemeyecek ve tedavisine İstanbul'da devam edecek; Osimhen ve Sallai için karar son antrenmandan sonra verilecek.",
+      "text": "Basına göre Victor Osimhen, sağlık ekibinin risk almak istememesi nedeniyle Beşiktaş derbisinin kadrosunda yer almayacak; kulüpten resmi açıklama yok.",
+      "date": "2026-11-29",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayda-victor-osimhenin-durumu-belli-oldu-besiktas-derbisi-oncesi-flas-gelisme-2646321"
+    },
+    {
+      "category": "Sakatlık",
+      "text": "Habere göre Rafael Leao Beşiktaş derbisinin ardından AEK maçında da forma giyemeyecek.",
       "date": "2026-11-29",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraya-rafael-leaodan-kotu-haber-aek-macinda-da-yok-2646240"
     },
     {
       "category": "Ceza",
-      "text": "Okan Buruk kırmızı kart cezası nedeniyle Beşiktaş derbisinde kulübede olamayacak.",
+      "text": "Okan Buruk, Samsunspor maçında gördüğü kırmızı kartın cezası nedeniyle Beşiktaş derbisinde kulübede olamayacak.",
       "date": "2026-11-29",
       "source_url": "https://www.sporx.com/okan-buruk-derbide-kulubede-yok-SXHBQ1184537SXQ"
     },
@@ -172,7 +182,7 @@
     },
     {
       "category": "Transfer",
-      "text": "Habere göre Galatasaray, sözleşmesi sezon sonunda bitecek Ismail Jakobs ile devre arasını beklemeden yeni sözleşme için masaya oturmayı planlıyor; resmi bir açıklama yok.",
+      "text": "Habere göre Galatasaray, sözleşmesi sezon sonunda bitecek Ismail Jakobs ile yeni sözleşme için masaya oturmayı planlıyor; resmi bir açıklama yok.",
       "date": "2026-11-29",
       "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-dan-ismail-jakobs-icin-imza-hamlesi-SXHBQ1184523SXQ"
     },
@@ -183,16 +193,10 @@
       "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-oulainin-ayrilmasi-neredeyse-imkansiz-galatasaraya-transferde-kotu-haber-2646271"
     },
     {
-      "category": "Kulüp",
-      "text": "Galatasaray'da 14 sezon forma giyen Fernando Muslera, Estudiantes ile oynadığı Copa Libertadores finalinin ardından futbolu bıraktığını açıkladı.",
-      "date": "2026-11-29",
-      "source_url": "https://sozcu.com.tr/galatasaray-in-efsaneleri-arasindaydi-gozyaslariyla-futbolu-birakti-p385203"
-    },
-    {
       "category": "Yönetim",
-      "text": "Kulüp resmi açıklamasında UEFA'nın Türk takımlarına yönelik uygulamalarını eleştirdi ve Gürcistan'da Beşiktaş taraftarlarına yapılan müdahaleyi kınadı.",
-      "date": "2026-11-26",
-      "source_url": "https://www.galatasaray.org/haber/kulup/kamuoyuna-aciklama/61482"
+      "text": "Eski başkan Mustafa Cengiz, vefatının 5. yıl dönümünde Başkan Dursun Özbek'in de katıldığı törenle kabri başında anıldı.",
+      "date": "2026-11-28",
+      "source_url": "https://www.galatasaray.org/haber/kulup/mustafa-cengiz-vefatinin-5-yil-donumunde-kabri-basinda-anildi/61494"
     }
   ]
 }
