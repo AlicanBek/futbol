@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:51Z",
+  "updated": "2026-11-29T10:29Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -75,7 +75,7 @@
     },
     "401915289": {
       "tr": "TRT 1",
-      "pt": ""
+      "pt": "DAZN"
     },
     "401915288": {
       "tr": "tabii Spor",
@@ -119,7 +119,7 @@
     },
     "401915281": {
       "tr": "TRT 1",
-      "pt": ""
+      "pt": "DAZN"
     },
     "401915370": {
       "tr": "tabii Spor",
@@ -154,45 +154,45 @@
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Habere göre sağlık heyeti ile teknik ekip Osimhen ve Sallai için toplandı; Osimhen'in Beşiktaş derbisinde kadroya girme ihtimali yüksek görülüyor, kesin karar son antrenmandan sonra verilecek.",
-      "date": "2026-11-28",
-      "source_url": "https://www.milliyet.com.tr/skorer/galatasarayda-osimhen-belirsizligi-besiktas-derbisi-oncesi-kritik-toplanti-7709811"
-    },
-    {
-      "category": "Transfer",
-      "text": "Habere göre Galatasaray, Lesley Ugochukwu'nun 22,5 milyon sterlinlik satın alma opsiyonunun düşürülmesi ve Batrakov'un sözleşmesindeki çıkış maddesinin kaldırılması için görüşmelere başladı; varılmış bir anlaşma yok.",
-      "date": "2026-11-28",
-      "source_url": "https://www.milliyet.com.tr/skorer/galatasarayda-ugochukwu-ve-batrakov-pazarliklari-gorusmeler-basladi-7709561"
-    },
-    {
-      "category": "Kulüp",
-      "text": "Habere göre Galatasaray, Aston Villa maçında bilet ve maç günü hasılatından 100 milyon TL'nin üzerinde gelir elde etti; galibiyet için UEFA'dan 2,1 milyon euro da alacak.",
-      "date": "2026-11-28",
-      "source_url": "https://www.milliyet.com.tr/skorer/galatasaray-aston-villa-maciyla-kasasini-doldurdu-7709724"
+      "text": "Habere göre Rafael Leao Beşiktaş derbisinde forma giyemeyecek; Osimhen ve Sallai için karar son antrenmandan sonra verilecek.",
+      "date": "2026-11-29",
+      "source_url": "https://www.yeniakit.com.tr/haber/osimhen-ve-sallai-derbide-oynayacak-mi-son-antrenman-sonrasi-belli-olacak-2036303.html"
     },
     {
       "category": "Ceza",
-      "text": "PFDK, Samsunspor maçındaki kötü tezahürat nedeniyle Güney Üst C blok seyircilerinin kartlarının bir sonraki iç saha maçı için bloke edilmesine karar verdi; hakem açıklaması nedeniyle sevk edilen idareci Maruf Güneş'e ceza verilmedi.",
-      "date": "2026-11-27",
-      "source_url": "https://www.tff.org/default.aspx?pageID=246&ftxtID=52046"
+      "text": "Okan Buruk cezası nedeniyle Beşiktaş derbisinde kulübede olamayacak, takımı yardımcı antrenör İrfan Saraloğlu yönetecek; Sallai ve Sanchez sarı kart sınırında.",
+      "date": "2026-11-29",
+      "source_url": "https://www.yeniakit.com.tr/haber/osimhen-ve-sallai-derbide-oynayacak-mi-son-antrenman-sonrasi-belli-olacak-2036303.html"
     },
     {
       "category": "Transfer",
-      "text": "Habere göre Kaan Ayhan'ın devre arasında ayrılmasına yönetim izin verdi; resmi bir açıklama yok.",
+      "text": "Habere göre Galatasaray, sözleşmesi sezon sonunda bitecek Ismail Jakobs ile devre arası öncesinde yeni sözleşme için masaya oturmayı planlıyor; resmi bir açıklama yok.",
+      "date": "2026-11-29",
+      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-dan-ismail-jakobs-icin-imza-hamlesi-SXHBQ1184523SXQ"
+    },
+    {
+      "category": "Kulüp",
+      "text": "Galatasaray'da 14 sezon forma giyen Fernando Muslera, Estudiantes ile oynadığı Copa Libertadores finalinin ardından futbolu bıraktığını açıkladı.",
+      "date": "2026-11-29",
+      "source_url": "https://sozcu.com.tr/galatasaray-in-efsaneleri-arasindaydi-gozyaslariyla-futbolu-birakti-p385203"
+    },
+    {
+      "category": "Transfer",
+      "text": "İddiaya göre CSKA Moskova ve Zenit, Yunus Akgün için toplam 30 milyon euroluk paket hazırlıyor; oyuncunun kalmak istediği belirtiliyor, resmi bir teklif açıklanmadı.",
       "date": "2026-11-27",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/11/27/galatasarayda-ayriliga-izin-cikti-devre-arasinda"
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/11/27/rus-devlerinden-galatasarayin-yildizina-transfer-kancasi-o-rakami-gozden-cikardilar"
     },
     {
       "category": "Yönetim",
-      "text": "Başkan Dursun Özbek, RAMS Park'taki ödül töreninde 5. şampiyonluk ve Şampiyonlar Ligi'nde başarı için ellerinden gelen her şeyi yapacaklarını söyledi.",
+      "text": "Kulüp resmi açıklamasında UEFA'nın Türk takımlarına yönelik uygulamalarını eleştirdi ve Gürcistan'da Beşiktaş taraftarlarına yapılan müdahaleyi kınadı.",
       "date": "2026-11-26",
-      "source_url": "https://www.milliyet.com.tr/skorer/galatasaray-baskani-dursun-ozbekten-5-sampiyonluk-sozleri-7708675"
+      "source_url": "https://www.galatasaray.org/haber/kulup/kamuoyuna-aciklama/61482"
     },
     {
-      "category": "Sakatlık",
-      "text": "Kulübün açıklamasına göre Aston Villa maçında burnu kırılan Deniz Gül, Acıbadem Maslak Hastanesi'nde ameliyat edildi; durumu günlük olarak takip edilecek.",
-      "date": "2026-11-25",
-      "source_url": "https://www.ahaber.com.tr/spor/galatasaray/2026/11/25/galatasaray-deniz-gulun-saglik-durumunu-acikladi"
+      "category": "Kulüp",
+      "text": "Başkan Dursun Özbek, Como Başkanı Mirwan Suwarso'yu RAMS Park'ta ağırladı; iki kulüp ilişkileri geliştirme ve iş birliği kararı aldı.",
+      "date": "2026-11-26",
+      "source_url": "https://www.sporx.com/galatasaray-ile-como-arasinda-is-birligi-karari-SXHBQ1184215SXQ"
     }
   ]
 }
