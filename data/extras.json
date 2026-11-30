@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:14Z",
+  "updated": "2026-11-30T21:34Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -138,7 +138,7 @@
       "pt": ""
     },
     "401915796": {
-      "tr": "",
+      "tr": "TRT",
       "pt": ""
     },
     "401915492": {
@@ -152,51 +152,55 @@
     "401888223": {
       "tr": "beIN SPORTS",
       "pt": ""
+    },
+    "401888228": {
+      "tr": "beIN SPORTS",
+      "pt": ""
     }
   },
   "cup": [],
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Sakatlıkları süren Victor Osimhen ve Roland Sallai, Beşiktaş derbisinin kadrosuna alınmadı.",
+      "text": "Sol dizinden ameliyat olan Victor Osimhen'in dönüş tarihi kesinleşmedi; Rizespor maçında oynayıp oynamayacağı hafta içindeki antrenmanlar ve sağlık kontrollerinden sonra netleşecek.",
       "date": "2026-11-30",
-      "source_url": "https://www.sporx.com/osimhen-ve-sallai-besiktas-derbisinde-yok-SXHBQ1184720SXQ"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/11/30/osimhen-ne-zaman-donecek-rizespor-macinda-oynayacak-mi"
     },
     {
-      "category": "Yönetim",
-      "text": "Başkan Dursun Özbek derbi öncesi Kemerburgaz'da takımı ziyaret etti ve rakam belirtmeden galibiyet primi sözü verdi.",
+      "category": "Sakatlık",
+      "text": "Uğurcan Çakır, Beşiktaş derbisinden sonra kendini iyi hissetmediğini söyleyerek basının sorularını yanıtlamadı.",
       "date": "2026-11-30",
-      "source_url": "https://www.sporx.com/dursun-ozbek-ve-okan-buruk-tan-derbi-oncesi-takima-mesaj-SXHBQ1184658SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "TeamTalk'a dayandırılan habere göre Galatasaray, Tottenham'da lig kadrosuna alınmayan Richarlison ile ilgilenen kulüpler arasında; resmi bir girişim açıklanmadı.",
-      "date": "2026-11-30",
-      "source_url": "https://www.sporx.com/futbol/ekstra/galatasaray-icin-richarlison-iddiasi-SXGLQ81382SXQ"
+      "source_url": "https://www.sporx.com/ugurcan-cakir-biraz-kotuyum-gorusuruz-SXHBQ1184803SXQ"
     },
     {
       "category": "Ceza",
-      "text": "Okan Buruk, Samsunspor maçında gördüğü kırmızı kartın cezası nedeniyle Beşiktaş derbisinde kulübede olamayacak.",
-      "date": "2026-11-29",
-      "source_url": "https://www.sporx.com/okan-buruk-derbide-kulubede-yok-SXHBQ1184537SXQ"
+      "text": "Barış Alper Yılmaz derbide ligdeki 3. sarı kartını gördü; bir sarı kart daha görürse cezalı duruma düşecek.",
+      "date": "2026-11-30",
+      "source_url": "https://www.sporx.com/baris-alper-yilmaz-sari-kart-sinirinda-SXHBQ1184798SXQ"
     },
     {
       "category": "Transfer",
-      "text": "Habere göre yönetim, sözleşmesi sezon sonunda bitecek Ismail Jakobs ile devre arasını beklemeden uzun vadeli yeni sözleşme için masaya oturmayı hedefliyor.",
-      "date": "2026-11-29",
-      "source_url": "https://www.sporx.com/galatasaray-dan-ismail-jakobs-icin-imza-hamlesi-SXHBQ1184523SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Adı Galatasaray ile anılan Christ Oulai için Fiorentina'yı takip eden İtalyan muhabir, oyuncunun ayrılmasının neredeyse imkansız olduğunu söyledi.",
-      "date": "2026-11-29",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-oulainin-ayrilmasi-neredeyse-imkansiz-galatasaraya-transferde-kotu-haber-2646271"
+      "text": "Sözcü'ye dayandırılan iddiaya göre sözleşmesinin son yılındaki kaleci Jankat Yılmaz'a Lille ve Celta Vigo talip; Lille'in oyuncuyu sezon sonunda almak istediği öne sürüldü.",
+      "date": "2026-11-30",
+      "source_url": "https://yenisafak.com/spor/galatasarayda-derbi-sonrasi-flas-ayrilik-milli-yildizin-takimina-gidiyor-4878228"
     },
     {
       "category": "Ceza",
       "text": "UEFA Disiplin Kurulu, Lille ve Stuttgart maçlarındaki olaylar nedeniyle Galatasaray'a 38.375 euro para cezası verdi.",
       "date": "2026-11-29",
       "source_url": "https://www.sporx.com/uefa-dan-dort-buyuklere-ceza-SXHBQ1184503SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Habere göre Okan Buruk, Kocaelispor'un genç stoperi Emir Ortakaya'yı istedi ve iki kulüp arasında ilk temaslar başladı.",
+      "date": "2026-11-28",
+      "source_url": "https://www.mynet.com/galatasaray-dan-surpriz-transfer-hamlesi-okan-buruk-selcuk-inan-dan-onu-istedi-527986-myspor"
+    },
+    {
+      "category": "Sakatlık",
+      "text": "Tedavisi süren Rafael Leao'nun aralıkta saha çalışmalarına başlaması, resmi maçlarda ise ocaktan itibaren süre alması bekleniyor.",
+      "date": "2026-11-26",
+      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-sakatlik-soku-ocak-ayina-kadar-yok-43391536"
     }
   ]
 }
