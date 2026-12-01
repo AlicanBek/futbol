@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:14Z",
+  "updated": "2026-12-01T23:17Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -161,6 +161,18 @@
   "cup": [],
   "gs_news": [
     {
+      "category": "Ceza",
+      "text": "TFF Hukuk Müşavirliği, Beşiktaş derbisindeki çirkin ve kötü tezahürat ile saha olayları nedeniyle Galatasaray'ı PFDK'ya sevk etti.",
+      "date": "2026-12-01",
+      "source_url": "https://www.sporx.com/super-lig-den-9-kulup-pfdk-ya-sevk-edildi-SXHBQ1184921SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "TuttoMercato'nun iddiasına göre PSG, ocak ayı için değerlendirdiği kanat oyuncuları arasına Rafael Leao'yu da aldı; ancak Galatasaray'ın devre arasında ayrılığa sıcak bakması beklenmiyor.",
+      "date": "2026-12-01",
+      "source_url": "https://www.sporx.com/galatasaray-in-yildizi-leao-psg-nin-transfer-listesinde-SXHBQ1184926SXQ"
+    },
+    {
       "category": "Transfer",
       "text": "Ali Naci Küçük'ün aktardığına göre Galatasaray, Lesley Ugochukwu'nun 18 maçta devreye girecek 22,5 milyon sterlinlik satın alma opsiyonundaki maç sayısını yükseltmek istedi ancak Burnley kabul etmedi; Everton'ın da oyuncuya talip olduğu öne sürüldü.",
       "date": "2026-12-01",
@@ -180,7 +192,7 @@
     },
     {
       "category": "Sakatlık",
-      "text": "7 Kasım'da dizinden ameliyat olan Victor Osimhen fizyoterapistler eşliğinde salon çalışmalarına başladı; dönüş tarihi henüz kesinleşmedi.",
+      "text": "Sol dizinden ameliyat olan Victor Osimhen'in dönüş tarihi henüz kesinleşmedi; 4 Aralık'taki Çaykur Rizespor maçında oynayıp oynamayacağı hafta içindeki antrenman ve kontrollere göre belli olacak.",
       "date": "2026-11-30",
       "source_url": "https://fotomac.com.tr/galatasaray/2026/11/30/osimhen-ne-zaman-donecek-rizespor-macinda-oynayacak-mi"
     },
@@ -189,18 +201,6 @@
       "text": "Barış Alper Yılmaz derbide ligdeki 3. sarı kartını gördü; bir sarı kart daha görürse cezalı duruma düşecek.",
       "date": "2026-11-30",
       "source_url": "https://www.sporx.com/baris-alper-yilmaz-sari-kart-sinirinda-SXHBQ1184798SXQ"
-    },
-    {
-      "category": "Ceza",
-      "text": "UEFA Disiplin Kurulu, Lille ve Stuttgart maçlarındaki olaylar nedeniyle Galatasaray'a 38.375 euro para cezası verdi.",
-      "date": "2026-11-29",
-      "source_url": "https://www.sporx.com/uefa-dan-dort-buyuklere-ceza-SXHBQ1184503SXQ"
-    },
-    {
-      "category": "Yönetim",
-      "text": "Başkan Dursun Özbek, RAMS Park'ta Como Başkanı Mirwan Suwarso'yu ağırladı ve iki kulüp arasındaki ilişkileri geliştirme kararı aldıklarını açıkladı.",
-      "date": "2026-11-26",
-      "source_url": "https://www.galatasaray.org/haber/kulup/baskan-dursun-aydin-ozbek-como-baskani-mirwan-suwarso-yu-agirladi/61479"
     }
   ]
 }
