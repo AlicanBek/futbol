@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:34Z",
+  "updated": "2026-12-01T09:03Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -161,16 +161,22 @@
   "cup": [],
   "gs_news": [
     {
-      "category": "Sakatlık",
-      "text": "Sol dizinden ameliyat olan Victor Osimhen'in dönüş tarihi kesinleşmedi; Rizespor maçında oynayıp oynamayacağı hafta içindeki antrenmanlar ve sağlık kontrollerinden sonra netleşecek.",
-      "date": "2026-11-30",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/11/30/osimhen-ne-zaman-donecek-rizespor-macinda-oynayacak-mi"
+      "category": "Transfer",
+      "text": "Ali Naci Küçük'ün aktardığına göre Galatasaray, Lesley Ugochukwu'nun 18 maçta devreye girecek 22,5 milyon sterlinlik satın alma opsiyonundaki maç sayısını yükseltmek istedi ancak Burnley kabul etmedi; Everton'ın da oyuncuya talip olduğu öne sürüldü.",
+      "date": "2026-12-01",
+      "source_url": "https://www.sporx.com/lesley-ugokhukwu-ya-premier-lig-den-talip-SXHBQ1184843SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Africafoot'un iddiasına göre Manchester United'ın ilgisine rağmen Victor Osimhen'in ocak ayında Galatasaray'dan ayrılması beklenmiyor.",
+      "date": "2026-12-01",
+      "source_url": "https://fotomac.com.tr/galatasaray/2026/12/01/osimhenden-gelecegiyle-ilgili-flas-karar-ocak-ayinda"
     },
     {
       "category": "Sakatlık",
-      "text": "Uğurcan Çakır, Beşiktaş derbisinden sonra kendini iyi hissetmediğini söyleyerek basının sorularını yanıtlamadı.",
+      "text": "İrfan Saraloğlu, Victor Osimhen'in ameliyatının üzerinden 21-22 gün geçtiğini ve toparlanma sürecinde sorun olmadığını söyledi; dönüş için tarih vermedi.",
       "date": "2026-11-30",
-      "source_url": "https://www.sporx.com/ugurcan-cakir-biraz-kotuyum-gorusuruz-SXHBQ1184803SXQ"
+      "source_url": "https://www.galatasaray.org/haber/futbol/irfan-saraloglundan-mac-sonrasi-aciklamalar/61515"
     },
     {
       "category": "Ceza",
@@ -189,12 +195,6 @@
       "text": "UEFA Disiplin Kurulu, Lille ve Stuttgart maçlarındaki olaylar nedeniyle Galatasaray'a 38.375 euro para cezası verdi.",
       "date": "2026-11-29",
       "source_url": "https://www.sporx.com/uefa-dan-dort-buyuklere-ceza-SXHBQ1184503SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Habere göre Okan Buruk, Kocaelispor'un genç stoperi Emir Ortakaya'yı istedi ve iki kulüp arasında ilk temaslar başladı.",
-      "date": "2026-11-28",
-      "source_url": "https://www.mynet.com/galatasaray-dan-surpriz-transfer-hamlesi-okan-buruk-selcuk-inan-dan-onu-istedi-527986-myspor"
     },
     {
       "category": "Sakatlık",
