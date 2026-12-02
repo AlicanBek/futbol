@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:17Z",
+  "updated": "2026-12-02T09:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -62,7 +62,7 @@
       "pt": ""
     },
     "401888366": {
-      "tr": "beIN SPORTS",
+      "tr": "beIN SPORTS 1",
       "pt": ""
     },
     "401915290": {
@@ -138,7 +138,7 @@
       "pt": ""
     },
     "401915796": {
-      "tr": "TRT",
+      "tr": "TRT 1",
       "pt": ""
     },
     "401915492": {
@@ -161,46 +161,46 @@
   "cup": [],
   "gs_news": [
     {
+      "category": "Sakatlık",
+      "text": "Fanatik'in haberine göre Rafael Leao'nun sakatlığı beklenenden uzun sürecek; oyuncunun sezonun ilk yarısında kalan maçlarda dinlendirilip devre arası kampında takıma katılması planlanıyor.",
+      "date": "2026-12-02",
+      "source_url": "https://cnnturk.com/spor/futbol/galatasarayda-rafael-leao-gelismesi-beklenenden-uzun-surecek-3500346"
+    },
+    {
+      "category": "Sakatlık",
+      "text": "Sağlık heyeti Victor Osimhen'in tedavisini tamamladı; ağrı hissederse 4 Aralık'taki Çaykur Rizespor maçında riske edilmeyecek, 8 Aralık'taki AEK deplasmanında ise sahaya çıkması bekleniyor.",
+      "date": "2026-12-02",
+      "source_url": "https://sabah.com.tr/spor/galatasaray/rizeye-belki-aeke-kesin-7713521"
+    },
+    {
+      "category": "Transfer",
+      "text": "Fotomaç'ın haberine göre Galatasaray devre arası için orta saha listesinin üst sıralarına CSKA Moskova'dan Matvey Kislyak'ı yazdı ve Rus kulübüyle pazarlığa başladı.",
+      "date": "2026-12-02",
+      "source_url": "https://fotomac.com.tr/galatasaray/2026/12/02/dogru-adam-kislyak"
+    },
+    {
+      "category": "Transfer",
+      "text": "Fotomaç'ın iddiasına göre Galatasaray forvet takviyesi için Alexander Sörloth'u gündemine aldı; Atletico Madrid'in oyuncu için 15 milyon euro istediği öne sürüldü.",
+      "date": "2026-12-02",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/02/galatasarayda-alexander-sorloth-sesleri-bonservis-bedeli-belli-oldu"
+    },
+    {
+      "category": "Transfer",
+      "text": "Fotomaç'a göre Galatasaray, Lesley Ugochukwu'nun 18 maçta devreye girecek satın alma opsiyonunda maç sayısını artırmak veya bedeli düşürmek istiyor; Burnley teklife ilk etapta sıcak bakmıyor, Everton'ın da oyuncuyla ilgilendiği öne sürülüyor.",
+      "date": "2026-12-02",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/02/galatasarayda-lesley-ugochukwu-bilmecesi"
+    },
+    {
       "category": "Ceza",
-      "text": "TFF Hukuk Müşavirliği, Beşiktaş derbisindeki çirkin ve kötü tezahürat ile saha olayları nedeniyle Galatasaray'ı PFDK'ya sevk etti.",
+      "text": "TFF Hukuk Müşavirliği, Beşiktaş derbisindeki çirkin ve kötü tezahürat ile saha olayları nedeniyle Galatasaray'ı PFDK'ya sevk etti; kurul henüz kararını açıklamadı.",
       "date": "2026-12-01",
       "source_url": "https://www.sporx.com/super-lig-den-9-kulup-pfdk-ya-sevk-edildi-SXHBQ1184921SXQ"
     },
     {
       "category": "Transfer",
-      "text": "TuttoMercato'nun iddiasına göre PSG, ocak ayı için değerlendirdiği kanat oyuncuları arasına Rafael Leao'yu da aldı; ancak Galatasaray'ın devre arasında ayrılığa sıcak bakması beklenmiyor.",
+      "text": "Fransız basınındaki iddiaya göre PSG kanat transferi için Rafael Leao'yu listesine aldı; kulüpten resmi bir girişim gelmedi.",
       "date": "2026-12-01",
-      "source_url": "https://www.sporx.com/galatasaray-in-yildizi-leao-psg-nin-transfer-listesinde-SXHBQ1184926SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Ali Naci Küçük'ün aktardığına göre Galatasaray, Lesley Ugochukwu'nun 18 maçta devreye girecek 22,5 milyon sterlinlik satın alma opsiyonundaki maç sayısını yükseltmek istedi ancak Burnley kabul etmedi; Everton'ın da oyuncuya talip olduğu öne sürüldü.",
-      "date": "2026-12-01",
-      "source_url": "https://www.sporx.com/lesley-ugokhukwu-ya-premier-lig-den-talip-SXHBQ1184843SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Africafoot'un iddiasına göre Manchester United'ın ilgisine rağmen Victor Osimhen'in ocak ayında Galatasaray'dan ayrılması beklenmiyor.",
-      "date": "2026-12-01",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/01/osimhenden-gelecegiyle-ilgili-flas-karar-ocak-ayinda"
-    },
-    {
-      "category": "Kulüp",
-      "text": "Beşiktaş derbisinde Ismail Jakobs'a tribünden tükürdüğü belirlenen taraftar hakkında polis 6222 sayılı Kanun kapsamında işlem yaptı.",
-      "date": "2026-12-01",
-      "source_url": "https://www.sporx.com/jakobs-a-tukuren-taraftar-hakkinda-islem-SXHBQ1184816SXQ"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Sol dizinden ameliyat olan Victor Osimhen'in dönüş tarihi henüz kesinleşmedi; 4 Aralık'taki Çaykur Rizespor maçında oynayıp oynamayacağı hafta içindeki antrenman ve kontrollere göre belli olacak.",
-      "date": "2026-11-30",
-      "source_url": "https://fotomac.com.tr/galatasaray/2026/11/30/osimhen-ne-zaman-donecek-rizespor-macinda-oynayacak-mi"
-    },
-    {
-      "category": "Ceza",
-      "text": "Barış Alper Yılmaz derbide ligdeki 3. sarı kartını gördü; bir sarı kart daha görürse cezalı duruma düşecek.",
-      "date": "2026-11-30",
-      "source_url": "https://www.sporx.com/baris-alper-yilmaz-sari-kart-sinirinda-SXHBQ1184798SXQ"
+      "source_url": "https://aspor.com.tr/galatasaray/2026/12/01/rafael-leao-dunya-devinin-transfer-listesinde-iste-boyle-duyurdular"
     }
   ]
 }
