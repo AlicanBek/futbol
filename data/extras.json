@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:38Z",
+  "updated": "2026-12-02T21:09Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -162,15 +162,15 @@
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Fanatik'in haberine göre sağlık raporu Rafael Leao'nun 2027'den önce sahaya dönmesini riskli buldu; oyuncu ilk yarının kalan maçlarında dinlendirilecek ve devre arası kampında takıma katılması planlanıyor.",
-      "date": "2026-12-02",
-      "source_url": "https://www.sporx.com/leao-icin-korkulan-oldu-donusu-belirsiz-SXHBQ1184943SXQ"
-    },
-    {
-      "category": "Sakatlık",
       "text": "Sağlık heyeti Victor Osimhen'in tedavisini tamamladı; ağrı hissederse 4 Aralık'taki Çaykur Rizespor maçında riske edilmeyecek, 8 Aralık'taki AEK deplasmanında ise ilk 11'de başlaması bekleniyor.",
       "date": "2026-12-02",
       "source_url": "https://www.sporx.com/rizespor-macinda-belki-atina-da-kesin-SXHBQ1184962SXQ"
+    },
+    {
+      "category": "Sakatlık",
+      "text": "Fanatik'in haberine göre sağlık raporu Rafael Leao'nun 2027'den önce sahaya dönmesini riskli buldu; oyuncu ilk yarının kalan maçlarında dinlendirilecek ve devre arası kampında takıma katılması planlanıyor.",
+      "date": "2026-12-02",
+      "source_url": "https://www.sporx.com/leao-icin-korkulan-oldu-donusu-belirsiz-SXHBQ1184943SXQ"
     },
     {
       "category": "Sakatlık",
@@ -179,22 +179,22 @@
       "source_url": "https://www.sporx.com/okan-buruk-iki-yildizini-dinlendirecek-SXHBQ1184961SXQ"
     },
     {
+      "category": "Transfer",
+      "text": "Fanatik'in haberine göre Leroy Sane'nin devre arasında ayrılmasına kesin gözüyle bakılıyor ve Galatasaray onun yerine Club Brugge'ün 22 yaşındaki kanat oyuncusu Carlos Forbs için resmi girişime hazırlanıyor.",
+      "date": "2026-12-02",
+      "source_url": "https://www.sporx.com/galatasaray-dan-bir-taska-iki-kus-plani-SXHBQ1184945SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Galatasaray'ın, sözleşmesi 30 Haziran 2027'de bitecek Ismail Jakobs'un bir yıllık uzatma opsiyonunu kullanmayı ve oyuncuyla zamlı yeni bir sözleşme yapmayı planladığı öne sürüldü.",
+      "date": "2026-12-02",
+      "source_url": "https://www.sporx.com/galatasaray-dan-jakobs-a-zam-SXHBQ1184977SXQ"
+    },
+    {
       "category": "Kulüp",
       "text": "TFF, Süper Kupa yarı finallerinin 4 Ocak'ta Adana'da ve 5 Ocak'ta İzmir'de, finalin 9 Ocak'ta Antalya'da oynanacağını açıkladı; Galatasaray-Konyaspor maçının hangi şehirde oynanacağı 7 Aralık'taki kurayla belli olacak.",
       "date": "2026-12-02",
       "source_url": "https://www.sporx.com/tff-super-kupa-nin-3-sehrini-acikladi-SXHBQ1185004SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Fotomaç'ın haberine göre Galatasaray devre arası için CSKA Moskova'dan Matvey Kislyak'ı hedefledi ve pazarlığa başladı; CSKA'nın 34 milyon euro istediği, Galatasaray'ın 25 milyon euronun biraz üzerini planladığı öne sürülüyor.",
-      "date": "2026-12-02",
-      "source_url": "https://www.sporx.com/galatasaray-icin-dogru-adam-kislyak-SXHBQ1184967SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Türkiye gazetesine göre Galatasaray, Lesley Ugochukwu'nun 18 maçta devreye girecek 22,5 milyon sterlinlik zorunlu satın alma şartının 25-30 maça çıkarılmasını istedi; Burnley oyuncuya başka taliplerin olduğu yanıtını verdi.",
-      "date": "2026-12-02",
-      "source_url": "https://www.sporx.com/galatasaray-a-ugochukwu-icin-beklemedigi-yanit-SXHBQ1184974SXQ"
     },
     {
       "category": "Ceza",
