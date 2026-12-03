@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:14Z",
+  "updated": "2026-12-03T21:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -156,51 +156,55 @@
     "401888228": {
       "tr": "beIN SPORTS 1",
       "pt": ""
+    },
+    "401915622": {
+      "tr": "TRT 1",
+      "pt": ""
     }
   },
   "cup": [],
   "gs_news": [
     {
-      "category": "Yönetim",
-      "text": "Başkan Dursun Özbek, Abdullah Kavukcu ile Metin Öztürk'ün istifasına yol açan sorunun tamamen kişisel olduğunu, bazı ayrılıklar olabileceğini ancak yönetimde zafiyet yaşanmayacağını söyledi.",
+      "category": "Ceza",
+      "text": "PFDK, Galatasaray'a 950 bin lira para cezası verdi ve bazı taraftarların elektronik bilet kartlarını bir sonraki maç için bloke etti.",
       "date": "2026-12-03",
-      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/dursun-ozbek-ten-istifalar-icin-aciklama-SXHBQ1185075SXQ"
+      "source_url": "https://www.sporx.com/pfdk-den-7-super-lig-kulubune-para-cezasi-SXHBQ1185136SXQ"
     },
     {
-      "category": "Transfer",
-      "text": "Dursun Özbek, kiralık Lesley Ugochukwu'nun satın alma şartı olan maç sayısının artırılmasını Burnley'den istediklerini ve olumlu yanıt beklediklerini açıkladı.",
+      "category": "Kulüp",
+      "text": "İstanbul 7. İdare Mahkemesi, Aslantepe Vadisi Projesi kapsamındaki 44 bin 600 metrekarelik Hazine arazisini yapılaşmaya açan imar planı değişikliklerini iptal etti.",
       "date": "2026-12-03",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/03/dursun-ozbekten-lesley-ugochukwu-aciklamasi-burnley-ile-gorusuyoruz"
-    },
-    {
-      "category": "Transfer",
-      "text": "Dursun Özbek, Aleksey Batrakov'un sözleşmesinde çıkış maddesi bulunduğunu ve oyuncuyla görüşmelerin sürdüğünü belirtti.",
-      "date": "2026-12-03",
-      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/dursun-ozbek-ten-ugochukwu-ve-batrakov-aciklamasi-SXHBQ1185076SXQ"
+      "source_url": "https://www.sporx.com/galatasaray-a-aslantepe-den-kotu-haber-SXHBQ1185122SXQ"
     },
     {
       "category": "Sakatlık",
       "text": "4 Aralık'taki Çaykur Rizespor maçında Rafael Leao sakatlığı nedeniyle yok, diz ameliyatı geçiren Victor Osimhen'in forma giymesi beklenmiyor, Roland Sallai'nin durumu ise maç günü netleşecek.",
       "date": "2026-12-03",
-      "source_url": "https://www.sabah.com.tr/spor/futbol/2026/12/03/galatasarayda-caykur-rizespor-maci-oncesi-son-durum"
+      "source_url": "https://www.sporx.com/galatasaray-caykur-rizespor-muhtemel-11-ler-SXHBQ1185147SXQ"
     },
     {
       "category": "Ceza",
-      "text": "Davinson Sanchez, Roland Sallai ve Barış Alper Yılmaz sarı kart sınırında; Çaykur Rizespor maçında kart görürlerse Eyüpspor deplasmanında cezalı olacaklar.",
+      "text": "Okan Buruk cezasını tamamlayıp Çaykur Rizespor maçında kulübeye dönüyor; Davinson Sanchez, Roland Sallai, Barış Alper Yılmaz ve Rafael Leao ise sarı kart sınırında.",
       "date": "2026-12-03",
-      "source_url": "https://www.sabah.com.tr/spor/futbol/2026/12/03/galatasarayda-caykur-rizespor-maci-oncesi-son-durum"
+      "source_url": "https://www.sporx.com/okan-buruk-kulubeye-geri-donuyor-SXHBQ1185083SXQ"
     },
     {
-      "category": "Ceza",
-      "text": "TFF, Beşiktaş derbisindeki saha olayları ve çirkin ve kötü tezahürat nedeniyle Galatasaray'ı PFDK'ya sevk etti; karar henüz açıklanmadı.",
-      "date": "2026-12-02",
-      "source_url": "https://www.memurlar.net/haber/1185843/besiktas-ve-galatasaray-dahil-9-kulup-pfdk-ya-sevk-edildi.html"
+      "category": "Yönetim",
+      "text": "Başkan Dursun Özbek, Abdullah Kavukcu ile Metin Öztürk arasındaki olayın tamamen kişisel olduğunu, bazı ayrılıklar olabileceğini ancak yönetimin zafiyete düşmeyeceğini söyledi.",
+      "date": "2026-12-03",
+      "source_url": "https://www.sporx.com/dursun-ozbek-ten-istifalar-icin-aciklama-SXHBQ1185075SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Dursun Özbek, Lesley Ugochukwu'nun satın alma şartı olan 18 maç sınırının artırılmasını Burnley'den istediklerini, Aleksey Batrakov ile de çıkış maddesi konusunda görüşmelerin sürdüğünü açıkladı.",
+      "date": "2026-12-03",
+      "source_url": "https://www.sporx.com/dursun-ozbek-ten-ugochukwu-ve-batrakov-aciklamasi-SXHBQ1185076SXQ"
     },
     {
       "category": "Kulüp",
-      "text": "Galatasaray, Reges Elektrik ile 2026-2027 ve 2027-2028 sezonlarını kapsayan futbol A takımı şort ön sponsorluğu anlaşmasını RAMS Park'taki törenle imzaladı.",
+      "text": "Dursun Özbek, Como yöneticilerinin iş birliği önerileriyle kulübü ziyaret ettiğini ve önümüzdeki günlerde ortak projelere imza atılacağını söyledi.",
       "date": "2026-12-03",
-      "source_url": "https://www.galatasaray.org/haber/kulup/reges-elektrik-ile-sponsorluk-imza-toreni-gerceklestirildi/61527"
+      "source_url": "https://www.sporx.com/galatasaray-dan-como-ile-is-birligi-SXHBQ1185072SXQ"
     }
   ]
 }
