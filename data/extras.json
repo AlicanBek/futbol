@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:05Z",
+  "updated": "2026-12-03T15:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -154,7 +154,7 @@
       "pt": ""
     },
     "401888228": {
-      "tr": "beIN SPORTS",
+      "tr": "beIN SPORTS 1",
       "pt": ""
     }
   },
@@ -162,45 +162,45 @@
   "gs_news": [
     {
       "category": "Yönetim",
-      "text": "Başkan Dursun Özbek, kiralık Lesley Ugochukwu'nun satın alma şartı olan maç sayısının artırılması için Burnley'den talepte bulunduklarını, yanıt beklediklerini ve olumlu sonuç umduklarını açıkladı.",
-      "date": "2026-12-03",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/03/dursun-ozbekten-lesley-ugochukwu-aciklamasi-burnley-ile-gorusuyoruz"
-    },
-    {
-      "category": "Yönetim",
-      "text": "Dursun Özbek, Abdullah Kavukcu ile Metin Öztürk arasındaki sorunun tamamen kişisel olduğunu, bazı ayrılıklar olabileceğini ancak yönetimin aynı güçle devam ettiğini söyledi.",
+      "text": "Başkan Dursun Özbek, Abdullah Kavukcu ile Metin Öztürk'ün istifasına yol açan sorunun tamamen kişisel olduğunu, bazı ayrılıklar olabileceğini ancak yönetimde zafiyet yaşanmayacağını söyledi.",
       "date": "2026-12-03",
       "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/dursun-ozbek-ten-istifalar-icin-aciklama-SXHBQ1185075SXQ"
     },
     {
       "category": "Transfer",
-      "text": "Dursun Özbek, kadro iskeletinin korunduğunu ve ocak ayında teknik heyetin talebi doğrultusunda nokta transfer yapılacağını belirtti.",
+      "text": "Dursun Özbek, kiralık Lesley Ugochukwu'nun satın alma şartı olan maç sayısının artırılmasını Burnley'den istediklerini ve olumlu yanıt beklediklerini açıkladı.",
       "date": "2026-12-03",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/03/galatasaray-baskani-dursun-ozbekten-transfer-aciklamasi"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "4 Aralık'taki Çaykur Rizespor maçında Rafael Leao sakatlığı nedeniyle yok, diz ameliyatından dönen Victor Osimhen'in forma giymesi beklenmiyor, Roland Sallai'nin durumu ise maç günü netleşecek.",
-      "date": "2026-12-03",
-      "source_url": "https://spor.haber7.com/galatasaray/haber/3681857-okan-buruk-kulubeye-geri-donuyor-rizespor-macinda-2-yildiz-yok-3-isim-sinirda"
-    },
-    {
-      "category": "Ceza",
-      "text": "Okan Buruk cezasını tamamlayıp Çaykur Rizespor maçında kulübeye dönüyor; Davinson Sanchez, Roland Sallai ve Barış Alper Yılmaz sarı kart sınırında ve kart görürlerse Eyüpspor deplasmanında cezalı olacaklar.",
-      "date": "2026-12-03",
-      "source_url": "https://spor.haber7.com/galatasaray/haber/3681857-okan-buruk-kulubeye-geri-donuyor-rizespor-macinda-2-yildiz-yok-3-isim-sinirda"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/03/dursun-ozbekten-lesley-ugochukwu-aciklamasi-burnley-ile-gorusuyoruz"
     },
     {
       "category": "Transfer",
-      "text": "Sabah'ın haberine göre Galatasaray ocakta Abdülkerim Bardakcı'ya alternatif bir stoper arıyor ve kiralık El Chadaille Bitshiabu'nun Leipzig'e dönmesi bekleniyor.",
+      "text": "Dursun Özbek, Aleksey Batrakov'un sözleşmesinde çıkış maddesi bulunduğunu ve oyuncuyla görüşmelerin sürdüğünü belirtti.",
       "date": "2026-12-03",
-      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-da-abdulkerim-bardakci-ya-alternatif-araniyor-SXHBQ1185058SXQ"
+      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/dursun-ozbek-ten-ugochukwu-ve-batrakov-aciklamasi-SXHBQ1185076SXQ"
+    },
+    {
+      "category": "Sakatlık",
+      "text": "4 Aralık'taki Çaykur Rizespor maçında Rafael Leao sakatlığı nedeniyle yok, diz ameliyatı geçiren Victor Osimhen'in forma giymesi beklenmiyor, Roland Sallai'nin durumu ise maç günü netleşecek.",
+      "date": "2026-12-03",
+      "source_url": "https://www.sabah.com.tr/spor/futbol/2026/12/03/galatasarayda-caykur-rizespor-maci-oncesi-son-durum"
+    },
+    {
+      "category": "Ceza",
+      "text": "Davinson Sanchez, Roland Sallai ve Barış Alper Yılmaz sarı kart sınırında; Çaykur Rizespor maçında kart görürlerse Eyüpspor deplasmanında cezalı olacaklar.",
+      "date": "2026-12-03",
+      "source_url": "https://www.sabah.com.tr/spor/futbol/2026/12/03/galatasarayda-caykur-rizespor-maci-oncesi-son-durum"
+    },
+    {
+      "category": "Ceza",
+      "text": "TFF, Beşiktaş derbisindeki saha olayları ve çirkin ve kötü tezahürat nedeniyle Galatasaray'ı PFDK'ya sevk etti; karar henüz açıklanmadı.",
+      "date": "2026-12-02",
+      "source_url": "https://www.memurlar.net/haber/1185843/besiktas-ve-galatasaray-dahil-9-kulup-pfdk-ya-sevk-edildi.html"
     },
     {
       "category": "Kulüp",
-      "text": "Galatasaray, Reges Elektrik'in 2026-2027 ve 2027-2028 sezonlarında futbol A takımının şort ön sponsoru olacağını duyurdu; imza töreni 3 Aralık'ta RAMS Park'ta yapıldı.",
-      "date": "2026-12-02",
-      "source_url": "https://www.galatasaray.org/haber/kulup/reges-elektrik-ile-yapacagimiz-sponsorluk-imza-toreni-hakkinda/61521"
+      "text": "Galatasaray, Reges Elektrik ile 2026-2027 ve 2027-2028 sezonlarını kapsayan futbol A takımı şort ön sponsorluğu anlaşmasını RAMS Park'taki törenle imzaladı.",
+      "date": "2026-12-03",
+      "source_url": "https://www.galatasaray.org/haber/kulup/reges-elektrik-ile-sponsorluk-imza-toreni-gerceklestirildi/61527"
     }
   ]
 }
