@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:14Z",
+  "updated": "2026-12-04T16:07Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -162,7 +162,52 @@
       "pt": ""
     }
   },
-  "cup": [],
+  "cup": [
+    {
+      "date": "",
+      "time_ist": "",
+      "date_note": "22-24 Ara",
+      "window_start": "2026-12-22",
+      "round": "5. tur",
+      "home": "Galatasaray",
+      "away": "Muşspor",
+      "tr": "",
+      "pt": ""
+    },
+    {
+      "date": "",
+      "time_ist": "",
+      "date_note": "22-24 Ara",
+      "window_start": "2026-12-22",
+      "round": "5. tur",
+      "home": "Fenerbahçe",
+      "away": "Erzincan Futbol Yatırımları",
+      "tr": "",
+      "pt": ""
+    },
+    {
+      "date": "",
+      "time_ist": "",
+      "date_note": "22-24 Ara",
+      "window_start": "2026-12-22",
+      "round": "5. tur",
+      "home": "Beşiktaş",
+      "away": "Eskişehirspor",
+      "tr": "",
+      "pt": ""
+    },
+    {
+      "date": "",
+      "time_ist": "",
+      "date_note": "22-24 Ara",
+      "window_start": "2026-12-22",
+      "round": "5. tur",
+      "home": "Trabzonspor",
+      "away": "Sebatspor",
+      "tr": "",
+      "pt": ""
+    }
+  ],
   "gs_news": [
     {
       "category": "Yönetim",
@@ -172,9 +217,9 @@
     },
     {
       "category": "Sakatlık",
-      "text": "Bu akşamki Çaykur Rizespor maçında Rafael Leao sakatlığı nedeniyle yok, diz ameliyatı geçiren Victor Osimhen'in forma giymesi beklenmiyor, Roland Sallai'nin ise maça yedek kulübesinde başlaması bekleniyor.",
-      "date": "2026-12-03",
-      "source_url": "https://www.sporx.com/galatasaray-caykur-rizespor-muhtemel-11-ler-SXHBQ1185147SXQ"
+      "text": "Roland Sallai sakatlığını atlatıp maç kadrosuna döndü, diz ameliyatı geçiren Victor Osimhen henüz kadroya alınmadı, Rafael Leao'nun arka adale sakatlığı ise sürüyor.",
+      "date": "2026-12-04",
+      "source_url": "https://www.sporx.com/galatasaray-caykur-rizespor-11-ler-SXHBQ1185147SXQ"
     },
     {
       "category": "Ceza",
@@ -184,7 +229,7 @@
     },
     {
       "category": "Kulüp",
-      "text": "İstanbul 7. İdare Mahkemesi, Aslantepe Vadisi Projesi kapsamındaki 44 bin 600 metrekarelik Hazine arazisini yapılaşmaya açan imar planı değişikliklerini iptal etti.",
+      "text": "İstanbul 7. İdare Mahkemesi, Aslantepe Vadisi Projesi kapsamındaki yaklaşık 44 bin 600 metrekarelik Hazine arazisini yapılaşmaya açan imar planı değişikliklerini iptal etti.",
       "date": "2026-12-03",
       "source_url": "https://www.sporx.com/galatasaray-a-aslantepe-den-kotu-haber-SXHBQ1185122SXQ"
     },
@@ -196,9 +241,9 @@
     },
     {
       "category": "Transfer",
-      "text": "Basına yansıyan habere göre devre arasında El Chadaille Bitshiabu'nun Leipzig'e geri gönderilmesi, Renato Nhaga'nın ise kiralanması planlanıyor.",
+      "text": "Basına yansıyan habere göre yönetim, 30 milyon euroluk bir teklif gelmesi halinde Gabriel Sara'yı devre arasında satmaya sıcak bakıyor.",
       "date": "2026-12-03",
-      "source_url": "https://www.sporx.com/galatasaray-da-iki-veda-karari-SXHBQ1185045SXQ"
+      "source_url": "https://www.sporx.com/galatasaray-da-30-milyon-euro-luk-veda-plani-SXHBQ1185057SXQ"
     },
     {
       "category": "Kulüp",
