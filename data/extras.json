@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:07Z",
+  "updated": "2026-12-04T22:01Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -160,6 +160,10 @@
     "401915622": {
       "tr": "TRT 1",
       "pt": ""
+    },
+    "401888219": {
+      "tr": "beIN SPORTS",
+      "pt": ""
     }
   },
   "cup": [
@@ -210,22 +214,22 @@
   ],
   "gs_news": [
     {
+      "category": "Ceza",
+      "text": "Davinson Sanchez, Çaykur Rizespor maçının 90. dakikasında gördüğü sarı kartla cezalı duruma düştü ve 15. haftadaki Eyüpspor maçında forma giyemeyecek.",
+      "date": "2026-12-04",
+      "source_url": "https://www.sporx.com/galatasaray-da-davinson-sanchez-soku-SXHBQ1185277SXQ"
+    },
+    {
+      "category": "Sakatlık",
+      "text": "Okan Buruk, ameliyatının dördüncü haftasındaki Victor Osimhen'in henüz antrenmanlara başlamadığını, doktor onayı ve oyuncunun hazır hissetmesiyle kadroya alınacağını söyledi.",
+      "date": "2026-12-04",
+      "source_url": "https://www.sporx.com/okan-buruk-tan-osimhen-aciklamasi-aek-macinda-oynayacak-mi-SXHBQ1185287SXQ"
+    },
+    {
       "category": "Yönetim",
       "text": "Galatasaray Mağazacılık AŞ Başkan Vekili ve Yönetim Kurulu Üyesi Hakan Kemal Sarıöz yönetimdeki fikir ayrılıklarını gerekçe göstererek istifa etti, Stadyum ve Tesis Operasyonları Genel Koordinatörü Murat Ersoy da görevinden ayrıldı.",
       "date": "2026-12-04",
       "source_url": "https://www.sporx.com/galatasaray-da-bir-gunde-iki-istifa-ayriliklar-pes-pese-geldi-SXHBQ1185182SXQ"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Roland Sallai sakatlığını atlatıp maç kadrosuna döndü, diz ameliyatı geçiren Victor Osimhen henüz kadroya alınmadı, Rafael Leao'nun arka adale sakatlığı ise sürüyor.",
-      "date": "2026-12-04",
-      "source_url": "https://www.sporx.com/galatasaray-caykur-rizespor-11-ler-SXHBQ1185147SXQ"
-    },
-    {
-      "category": "Ceza",
-      "text": "PFDK, Galatasaray'a 950 bin lira para cezası verdi ve bazı taraftarların elektronik bilet kartlarını bir sonraki maç için bloke etti.",
-      "date": "2026-12-03",
-      "source_url": "https://www.sporx.com/pfdk-den-7-super-lig-kulubune-para-cezasi-SXHBQ1185136SXQ"
     },
     {
       "category": "Kulüp",
@@ -246,10 +250,10 @@
       "source_url": "https://www.sporx.com/galatasaray-da-30-milyon-euro-luk-veda-plani-SXHBQ1185057SXQ"
     },
     {
-      "category": "Kulüp",
-      "text": "Dursun Özbek, Como yöneticilerinin iş birliği önerileriyle kulübü ziyaret ettiğini ve önümüzdeki günlerde ortak projelere imza atılacağını söyledi.",
-      "date": "2026-12-03",
-      "source_url": "https://www.sporx.com/galatasaray-dan-como-ile-is-birligi-SXHBQ1185072SXQ"
+      "category": "Sakatlık",
+      "text": "Basında yer alan habere göre tedavisi süren Rafael Leao, Şampiyonlar Ligi'ndeki AEK maçının kadrosunda da yer almayacak.",
+      "date": "2026-11-29",
+      "source_url": "https://www.fanatik.com.tr/en/bad-news-for-galatasaray-regarding-rafael-leao-hell-miss-the-aek-match-as-well-2646284"
     }
   ]
 }
