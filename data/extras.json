@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:14Z",
+  "updated": "2026-12-04T09:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -165,6 +165,18 @@
   "cup": [],
   "gs_news": [
     {
+      "category": "Yönetim",
+      "text": "Galatasaray Mağazacılık AŞ Başkan Vekili ve Yönetim Kurulu Üyesi Hakan Kemal Sarıöz yönetimdeki fikir ayrılıklarını gerekçe göstererek istifa etti, Stadyum ve Tesis Operasyonları Genel Koordinatörü Murat Ersoy da görevinden ayrıldı.",
+      "date": "2026-12-04",
+      "source_url": "https://www.sporx.com/galatasaray-da-bir-gunde-iki-istifa-ayriliklar-pes-pese-geldi-SXHBQ1185182SXQ"
+    },
+    {
+      "category": "Sakatlık",
+      "text": "Bu akşamki Çaykur Rizespor maçında Rafael Leao sakatlığı nedeniyle yok, diz ameliyatı geçiren Victor Osimhen'in forma giymesi beklenmiyor, Roland Sallai'nin ise maça yedek kulübesinde başlaması bekleniyor.",
+      "date": "2026-12-03",
+      "source_url": "https://www.sporx.com/galatasaray-caykur-rizespor-muhtemel-11-ler-SXHBQ1185147SXQ"
+    },
+    {
       "category": "Ceza",
       "text": "PFDK, Galatasaray'a 950 bin lira para cezası verdi ve bazı taraftarların elektronik bilet kartlarını bir sonraki maç için bloke etti.",
       "date": "2026-12-03",
@@ -177,28 +189,16 @@
       "source_url": "https://www.sporx.com/galatasaray-a-aslantepe-den-kotu-haber-SXHBQ1185122SXQ"
     },
     {
-      "category": "Sakatlık",
-      "text": "4 Aralık'taki Çaykur Rizespor maçında Rafael Leao sakatlığı nedeniyle yok, diz ameliyatı geçiren Victor Osimhen'in forma giymesi beklenmiyor, Roland Sallai'nin durumu ise maç günü netleşecek.",
-      "date": "2026-12-03",
-      "source_url": "https://www.sporx.com/galatasaray-caykur-rizespor-muhtemel-11-ler-SXHBQ1185147SXQ"
-    },
-    {
-      "category": "Ceza",
-      "text": "Okan Buruk cezasını tamamlayıp Çaykur Rizespor maçında kulübeye dönüyor; Davinson Sanchez, Roland Sallai, Barış Alper Yılmaz ve Rafael Leao ise sarı kart sınırında.",
-      "date": "2026-12-03",
-      "source_url": "https://www.sporx.com/okan-buruk-kulubeye-geri-donuyor-SXHBQ1185083SXQ"
-    },
-    {
-      "category": "Yönetim",
-      "text": "Başkan Dursun Özbek, Abdullah Kavukcu ile Metin Öztürk arasındaki olayın tamamen kişisel olduğunu, bazı ayrılıklar olabileceğini ancak yönetimin zafiyete düşmeyeceğini söyledi.",
-      "date": "2026-12-03",
-      "source_url": "https://www.sporx.com/dursun-ozbek-ten-istifalar-icin-aciklama-SXHBQ1185075SXQ"
-    },
-    {
       "category": "Transfer",
       "text": "Dursun Özbek, Lesley Ugochukwu'nun satın alma şartı olan 18 maç sınırının artırılmasını Burnley'den istediklerini, Aleksey Batrakov ile de çıkış maddesi konusunda görüşmelerin sürdüğünü açıkladı.",
       "date": "2026-12-03",
       "source_url": "https://www.sporx.com/dursun-ozbek-ten-ugochukwu-ve-batrakov-aciklamasi-SXHBQ1185076SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Basına yansıyan habere göre devre arasında El Chadaille Bitshiabu'nun Leipzig'e geri gönderilmesi, Renato Nhaga'nın ise kiralanması planlanıyor.",
+      "date": "2026-12-03",
+      "source_url": "https://www.sporx.com/galatasaray-da-iki-veda-karari-SXHBQ1185045SXQ"
     },
     {
       "category": "Kulüp",
