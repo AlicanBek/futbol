@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:31Z",
+  "updated": "2026-12-05T15:03Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -215,6 +215,12 @@
   "gs_news": [
     {
       "category": "Transfer",
+      "text": "Basına yansıyan habere göre Galatasaray, Fenerbahçe ile sözleşmesi sezon sonunda bitecek Mert Müldür'ü haziranda kadrosuna katmak için yeni yılda oyuncunun menajeriyle görüşecek.",
+      "date": "2026-12-05",
+      "source_url": "https://www.sporx.com/galatasaray-dan-mert-muldur-atagi-SXHBQ1185320SXQ"
+    },
+    {
+      "category": "Transfer",
       "text": "Basına yansıyan habere göre Galatasaray, CSKA Moskova'nın 21 yaşındaki orta sahası Matvey Kislyak için ocak ayında resmi teklif yapmaya hazırlanıyor.",
       "date": "2026-12-05",
       "source_url": "https://www.sporx.com/galatasaray-matvey-kislyak-icin-devrede-teklif-yapilacak-SXHBQ1185309SXQ"
@@ -248,12 +254,6 @@
       "text": "Dursun Özbek, Lesley Ugochukwu'nun satın alma şartı olan 18 maç sınırının artırılmasını Burnley'den istediklerini, Aleksey Batrakov ile de çıkış maddesi konusunda görüşmelerin sürdüğünü açıkladı.",
       "date": "2026-12-03",
       "source_url": "https://www.sporx.com/dursun-ozbek-ten-ugochukwu-ve-batrakov-aciklamasi-SXHBQ1185076SXQ"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Basında yer alan habere göre tedavisi süren Rafael Leao, Şampiyonlar Ligi'ndeki AEK maçının kadrosunda da yer almayacak.",
-      "date": "2026-11-29",
-      "source_url": "https://www.fanatik.com.tr/en/bad-news-for-galatasaray-regarding-rafael-leao-hell-miss-the-aek-match-as-well-2646284"
     }
   ]
 }
