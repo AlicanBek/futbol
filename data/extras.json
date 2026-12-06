@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:29Z",
+  "updated": "2026-12-06T21:19Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -223,9 +223,15 @@
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Basına yansıyan habere göre Victor Osimhen AEK maçında forma giymeyecek, Eyüpspor ve Alanyaspor maçlarında da düşünülmüyor; Okan Buruk oyuncunun henüz antrenmanlara başlamadığını söylemişti.",
+      "text": "Basına yansıyan habere göre Victor Osimhen rehabilitasyonunu sürdürmek için pazartesi günü kulübün bilgisi dahilinde Fransa'ya gidecek ve Feyenoord maçı öncesinde İstanbul'a dönmesi bekleniyor.",
       "date": "2026-12-06",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-victor-osimhen-karari-sahalara-donus-tarihi-belli-oldu-2647123"
+      "source_url": "https://www.sporx.com/osimhen-in-rehabilitasyon-rotasi-fransa-SXHBQ1185542SXQ"
+    },
+    {
+      "category": "Sakatlık",
+      "text": "Tedavisi süren Rafael Leao'nun sahalara ne zaman döneceği belirsizliğini koruyor, kulüpten net bir tarih verilmedi.",
+      "date": "2026-12-06",
+      "source_url": "https://www.sporx.com/rafael-leao-dan-ronaldinho-paylasimi-geldi-SXHBQ1185489SXQ"
     },
     {
       "category": "Kulüp",
@@ -235,15 +241,15 @@
     },
     {
       "category": "Transfer",
-      "text": "Basına yansıyan habere göre Galatasaray, Fenerbahçe ile sözleşmesi sezon sonunda bitecek Mert Müldür'ü yeni sezon için kadrosuna katmak istiyor ve ocaktan sonra oyuncu tarafıyla görüşmelere başlayacak.",
-      "date": "2026-12-05",
-      "source_url": "https://www.sporx.com/galatasaray-dan-mert-muldur-atagi-SXHBQ1185320SXQ"
-    },
-    {
-      "category": "Transfer",
       "text": "Basına yansıyan habere göre Galatasaray, CSKA Moskova'nın 21 yaşındaki orta sahası Matvey Kislyak için ocak ayında resmi teklif yapmaya hazırlanıyor.",
       "date": "2026-12-05",
       "source_url": "https://www.sporx.com/galatasaray-matvey-kislyak-icin-devrede-teklif-yapilacak-SXHBQ1185309SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Basına yansıyan habere göre Galatasaray, Fenerbahçe ile sözleşmesi sezon sonunda bitecek Mert Müldür'ü yeni sezon için kadrosuna katmak istiyor ve ocaktan sonra oyuncu tarafıyla görüşmelere başlayacak.",
+      "date": "2026-12-05",
+      "source_url": "https://www.sporx.com/galatasaray-dan-mert-muldur-atagi-SXHBQ1185320SXQ"
     },
     {
       "category": "Ceza",
@@ -256,12 +262,6 @@
       "text": "Galatasaray Mağazacılık AŞ Başkan Vekili ve Yönetim Kurulu Üyesi Hakan Kemal Sarıöz yönetimdeki fikir ayrılıklarını gerekçe göstererek istifa etti, Stadyum ve Tesis Operasyonları Genel Koordinatörü Murat Ersoy da görevinden ayrıldı.",
       "date": "2026-12-04",
       "source_url": "https://www.sporx.com/galatasaray-da-bir-gunde-iki-istifa-ayriliklar-pes-pese-geldi-SXHBQ1185182SXQ"
-    },
-    {
-      "category": "Kulüp",
-      "text": "İstanbul 7. İdare Mahkemesi, Aslantepe Vadisi Projesi kapsamındaki yaklaşık 44 bin 600 metrekarelik Hazine arazisini yapılaşmaya açan imar planı değişikliklerini iptal etti.",
-      "date": "2026-12-03",
-      "source_url": "https://www.sporx.com/galatasaray-a-aslantepe-den-kotu-haber-SXHBQ1185122SXQ"
     }
   ]
 }
