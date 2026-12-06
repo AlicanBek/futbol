@@ -29,7 +29,10 @@ FORMAT = """{
   "channels": { "<maç id>": { "tr": "Türkiye kanalı", "pt": "Portekiz kanalı veya boş" } },
   "cup": [ { "date": "YYYY-MM-DD veya boş", "time_ist": "HH:MM veya boş", "date_note": "gün belli değilse kısa not, örn. 15-17 Ara",
              "window_start": "gün belli değilse turun ilk günü YYYY-MM-DD (sıralama için), belliyse boş",
-             "round": "örn. 5. tur", "home": "Takım", "away": "Takım", "tr": "kanal veya boş", "pt": "" } ],
+             "round": "örn. 5. tur", "home": "Takım", "away": "Takım", "tr": "kanal veya boş", "pt": "",
+             "hs": "oynandıysa ev sahibi golü, örn. 2; oynanmadıysa boş", "as": "oynandıysa deplasman golü; oynanmadıysa boş",
+             "pens": "penaltılara gittiyse ev sahibi-deplasman penaltı skoru, örn. 4-3; yoksa boş",
+             "events": [ { "min": "örn. 23' veya 90'+2'", "kind": "goal | pen | og | red", "name": "Oyuncunun tam adı", "side": "h | a" } ] } ],
   "gs_news": [ { "category": "Sakatlık | Ceza | Transfer | Yönetim | Kulüp", "text": "tek cümle", "date": "haberin yayın günü YYYY-MM-DD", "source_url": "https://..." } ]
 }"""
 
@@ -68,7 +71,7 @@ def task() -> None:
         "- Mevcut data/extras.json'da doğru olduğu belli olan kanal bilgilerini koru, yenilerini ekle.",
         "",
         "1. Aşağıdaki her maç için Türkiye yayıncısını \"tr\" alanına yaz. \"ours: evet\" olan maçlar için Portekiz yayıncısını da \"pt\" alanına yaz (yoksa boş). Anahtar olarak maç id'sini kullan.",
-        "2. Galatasaray, Fenerbahçe, Beşiktaş ve Trabzonspor'un sezon sonuna kadar oynayacağı, rakibi belli olan tüm Türkiye Kupası maçlarını \"cup\" listesine yaz (sadece önümüzdeki 2 hafta değil). Kuranın çekilmediği, rakibi belli olmayan maçları yazma. Günü belli değilse date boş kalsın, date_note ve window_start doldurulsun. Kanal bilgisi sadece önümüzdeki 2 haftadaki kupa maçları için gerekli. Takım adlarını Türkçe yaz (Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor, Amedspor, Göztepe gibi). Oynanmış kupa maçlarını listeden çıkar. Kupa maçı yoksa boş liste.",
+        "2. Galatasaray, Fenerbahçe, Beşiktaş ve Trabzonspor'un sezon sonuna kadar oynayacağı, rakibi belli olan tüm Türkiye Kupası maçlarını \"cup\" listesine yaz (sadece önümüzdeki 2 hafta değil). Kuranın çekilmediği, rakibi belli olmayan maçları yazma. Günü belli değilse date boş kalsın, date_note ve window_start doldurulsun. Kanal bilgisi sadece önümüzdeki 2 haftadaki kupa maçları için gerekli. Takım adlarını Türkçe yaz (Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor, Amedspor, Göztepe gibi). Oynanmış kupa maçlarını listeden çıkarma: bu sezon oynanmış her kupa maçının skorunu hs ve as alanlarına yaz, golleri (kind: goal, penaltıdan gol: pen, kendi kalesine: og; side: gol hangi takımın hanesine yazıldıysa h veya a) ve kırmızı kartları (kind: red; side: kartı gören oyuncunun takımı) dakika sırasıyla events listesine ekle, maç penaltılara gittiyse pens alanını doldur. Skoru resmi kaynaktan (TFF, kulüp sitesi veya güvenilir spor sitesi) doğrula; golcü bilgisini bulamazsan events boş kalsın ama skoru yine yaz. Kupa maçı yoksa boş liste.",
         "3. Galatasaray gündemi: listeyi her gün baştan kur, mevcut dosyadaki haberleri kopyalama. En az 5 ayrı arama yap (son dakika, transfer, sakatlık/ceza, yönetim/başkan, kulüp/finans) ve önce son 48 saatin haberlerine bak. Kategoriler: Sakatlık, Ceza, Transfer, Yönetim (başkan, yönetim kurulu, seçim, resmi açıklamalar), Kulüp (finans, borç, sponsorluk, stadyum, tesis, altyapı, kulüp duyuruları). En fazla 7 madde, en yeni ve en önemli önce, her biri tek cümle. 7 günden eski haber yazma. Oynanmış bir maçtan önceki 'maç öncesi' haberlerini (kadro durumu, oynayamayacak oyuncular) maç oynandıysa yazma. Gelişen bir konuda sadece en güncel durumu yaz, eski aşamaları ayrı madde yapma. Söylentiyi kesinleşmiş gibi yazma. Her maddenin date alanı haberin yayın günü olsun. source_url gerçek bir makale linki olmalı (sitede gösterilmez, doğrulama için).",
         "4. \"updated\" alanına şu anki UTC zamanını yaz.",
         "",
@@ -101,9 +104,16 @@ def validate() -> int:
         if not isinstance(c, dict) or not all(isinstance(c.get(f, ""), str) for f in ("tr", "pt")):
             errs.append(f"channels[{mid}]: tr/pt metin olmalı")
     for i, c in enumerate(x.get("cup") or []):
-        for f in ("date", "time_ist", "date_note", "window_start", "round", "home", "away", "tr", "pt"):
+        for f in ("date", "time_ist", "date_note", "window_start", "round", "home", "away", "tr", "pt", "hs", "as", "pens"):
             if not isinstance(c.get(f, ""), str):
                 errs.append(f"cup[{i}].{f} metin olmalı")
+        if bool(c.get("hs")) != bool(c.get("as")) or any(c.get(f) and not re.fullmatch(r"\d+", c[f]) for f in ("hs", "as")):
+            errs.append(f"cup[{i}]: hs ve as ikisi de sayı olmalı ya da ikisi de boş")
+        if c.get("pens") and not re.fullmatch(r"\d+-\d+", c["pens"]):
+            errs.append(f"cup[{i}].pens örn. 4-3 olmalı")
+        for j, ev in enumerate(c.get("events") or []):
+            if ev.get("kind") not in ("goal", "pen", "og", "red") or ev.get("side") not in ("h", "a") or not ev.get("name"):
+                errs.append(f"cup[{i}].events[{j}]: kind goal|pen|og|red, side h|a ve name dolu olmalı")
         if c.get("date") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c["date"]):
             errs.append(f"cup[{i}].date YYYY-MM-DD olmalı")
         if c.get("window_start") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c["window_start"]):
