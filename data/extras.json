@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T09:15Z",
+  "updated": "2026-12-06T16:29Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -168,6 +168,10 @@
     "401888216": {
       "tr": "beIN SPORTS",
       "pt": ""
+    },
+    "401888215": {
+      "tr": "beIN SPORTS",
+      "pt": ""
     }
   },
   "cup": [
@@ -219,21 +223,27 @@
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Basına yansıyan habere göre Victor Osimhen AEK maçında forma giymeyecek, Eyüpspor ve Alanyaspor maçlarında da düşünülmüyor; dönüşü için hedef ocak ortasında başlayacak ikinci yarı.",
+      "text": "Basına yansıyan habere göre Victor Osimhen AEK maçında forma giymeyecek, Eyüpspor ve Alanyaspor maçlarında da düşünülmüyor; Okan Buruk oyuncunun henüz antrenmanlara başlamadığını söylemişti.",
       "date": "2026-12-06",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-victor-osimhen-karari-sahalara-donus-tarihi-belli-oldu-2647123"
+    },
+    {
+      "category": "Kulüp",
+      "text": "Florya Metin Oktay Tesisleri'nde yıkım çalışmaları sürüyor.",
+      "date": "2026-12-06",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/ozel-goruntu-florya-metin-oktay-tesisleri-yikiliyor-2647135"
+    },
+    {
+      "category": "Transfer",
+      "text": "Basına yansıyan habere göre Galatasaray, Fenerbahçe ile sözleşmesi sezon sonunda bitecek Mert Müldür'ü yeni sezon için kadrosuna katmak istiyor ve ocaktan sonra oyuncu tarafıyla görüşmelere başlayacak.",
+      "date": "2026-12-05",
+      "source_url": "https://www.sporx.com/galatasaray-dan-mert-muldur-atagi-SXHBQ1185320SXQ"
     },
     {
       "category": "Transfer",
       "text": "Basına yansıyan habere göre Galatasaray, CSKA Moskova'nın 21 yaşındaki orta sahası Matvey Kislyak için ocak ayında resmi teklif yapmaya hazırlanıyor.",
       "date": "2026-12-05",
       "source_url": "https://www.sporx.com/galatasaray-matvey-kislyak-icin-devrede-teklif-yapilacak-SXHBQ1185309SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Basına yansıyan habere göre Göztepe, Galatasaray ile sözleşmesi 30 Haziran 2027'de bitecek 22 yaşındaki kaleci Jankat Yılmaz'ı kadrosuna katmak için girişimlerini hızlandırdı.",
-      "date": "2026-12-05",
-      "source_url": "https://www.sporx.com/goztepe-jankat-yilmaz-i-gozune-kestirdi-SXHBQ1185324SXQ"
     },
     {
       "category": "Ceza",
@@ -252,12 +262,6 @@
       "text": "İstanbul 7. İdare Mahkemesi, Aslantepe Vadisi Projesi kapsamındaki yaklaşık 44 bin 600 metrekarelik Hazine arazisini yapılaşmaya açan imar planı değişikliklerini iptal etti.",
       "date": "2026-12-03",
       "source_url": "https://www.sporx.com/galatasaray-a-aslantepe-den-kotu-haber-SXHBQ1185122SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Dursun Özbek, Lesley Ugochukwu'nun satın alma şartı olan 18 maç sınırının artırılmasını Burnley'den istediklerini, Aleksey Batrakov ile de çıkış maddesi konusunda görüşmelerin sürdüğünü açıkladı.",
-      "date": "2026-12-03",
-      "source_url": "https://www.sporx.com/dursun-ozbek-ten-ugochukwu-ve-batrakov-aciklamasi-SXHBQ1185076SXQ"
     }
   ]
 }
