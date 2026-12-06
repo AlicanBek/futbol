@@ -22,9 +22,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -41,5 +41,10 @@ jobs:
             exit 0
           fi
           git commit -m "Veri güncellemesi"
-          git pull --rebase origin main
-          git push
+          # GitHub bazen geçici sunucu hatası veriyor; 3 kez dene
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            echo "Gönderilemedi ($i/3), tekrar denenecek"
+            sleep $((i * 15))
+          done
+          exit 1
