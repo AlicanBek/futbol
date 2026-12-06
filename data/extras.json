@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:13Z",
+  "updated": "2026-12-06T09:15Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -218,10 +218,10 @@
   ],
   "gs_news": [
     {
-      "category": "Transfer",
-      "text": "Basına yansıyan habere göre Galatasaray, Fenerbahçe ile sözleşmesi sezon sonunda bitecek Mert Müldür'ü haziranda kadrosuna katmak için yeni yılda oyuncunun menajeriyle görüşecek.",
-      "date": "2026-12-05",
-      "source_url": "https://www.sporx.com/galatasaray-dan-mert-muldur-atagi-SXHBQ1185320SXQ"
+      "category": "Sakatlık",
+      "text": "Basına yansıyan habere göre Victor Osimhen AEK maçında forma giymeyecek, Eyüpspor ve Alanyaspor maçlarında da düşünülmüyor; dönüşü için hedef ocak ortasında başlayacak ikinci yarı.",
+      "date": "2026-12-06",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-victor-osimhen-karari-sahalara-donus-tarihi-belli-oldu-2647123"
     },
     {
       "category": "Transfer",
@@ -230,16 +230,16 @@
       "source_url": "https://www.sporx.com/galatasaray-matvey-kislyak-icin-devrede-teklif-yapilacak-SXHBQ1185309SXQ"
     },
     {
+      "category": "Transfer",
+      "text": "Basına yansıyan habere göre Göztepe, Galatasaray ile sözleşmesi 30 Haziran 2027'de bitecek 22 yaşındaki kaleci Jankat Yılmaz'ı kadrosuna katmak için girişimlerini hızlandırdı.",
+      "date": "2026-12-05",
+      "source_url": "https://www.sporx.com/goztepe-jankat-yilmaz-i-gozune-kestirdi-SXHBQ1185324SXQ"
+    },
+    {
       "category": "Ceza",
       "text": "Davinson Sanchez, Çaykur Rizespor maçının 90. dakikasında gördüğü sarı kartla cezalı duruma düştü ve 15. haftadaki Eyüpspor maçında forma giyemeyecek.",
       "date": "2026-12-04",
       "source_url": "https://www.sporx.com/galatasaray-da-davinson-sanchez-soku-SXHBQ1185277SXQ"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Okan Buruk, ameliyatının dördüncü haftasındaki Victor Osimhen'in henüz antrenmanlara başlamadığını, doktor onayı ve oyuncunun hazır hissetmesiyle kadroya alınacağını söyledi.",
-      "date": "2026-12-04",
-      "source_url": "https://www.sporx.com/okan-buruk-tan-osimhen-aciklamasi-aek-macinda-oynayacak-mi-SXHBQ1185287SXQ"
     },
     {
       "category": "Yönetim",
