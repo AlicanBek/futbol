@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T15:10Z",
+  "updated": "2026-12-07T21:25Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -172,6 +172,10 @@
     "401888215": {
       "tr": "beIN SPORTS",
       "pt": ""
+    },
+    "401888220": {
+      "tr": "beIN SPORTS",
+      "pt": ""
     }
   },
   "cup": [
@@ -239,45 +243,39 @@
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Sakatlıkları süren Victor Osimhen ve Rafael Leao, 8 Aralık'taki AEK maçı için Atina'ya giden 22 kişilik kafileye alınmadı.",
+      "text": "Kulüp doktoru Yener İnce, AEK maçı kadrosunda yer almayan Victor Osimhen'in doktor kontrolü için Almanya'ya gideceğini, Doha'da tedavi gören Rafael Leao'nun ise 10 Aralık'ta İstanbul'a döneceğini açıkladı.",
       "date": "2026-12-07",
-      "source_url": "https://www.turktime.com/haber/galatasaray-in-aek-maci-kadrosu-belli-oldu/759925"
-    },
-    {
-      "category": "Transfer",
-      "text": "Basına yansıyan habere göre Galatasaray, sözleşmesi sezon sonunda bitecek Ismail Jakobs ile 3 yıllık yeni sözleşme için anlaştı ve imzanın devre arasında açıklanması bekleniyor.",
-      "date": "2026-12-07",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/07/galatasarayda-3-yillik-imza-anlasma-saglandi"
-    },
-    {
-      "category": "Transfer",
-      "text": "Basına yansıyan habere göre yönetim, sözleşmesi 2028'e kadar süren Leroy Sane için devre arasında gelecek teklifleri değerlendirmeye hazırlanıyor.",
-      "date": "2026-12-07",
-      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-sane-icin-teklif-bekliyor-SXHBQ1185580SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Basına yansıyan iddiaya göre Wolfsburg, bu sezon az forma giyen Kaan Ayhan ile ilgileniyor ve oyuncu Almanya'ya dönmeye sıcak bakıyor.",
-      "date": "2026-12-07",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/07/galatasarayda-beklenen-ayrilik-o-lige-donmek-istiyor"
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-yener-inceden-osimhen-ve-leao-aciklamasi-2647217"
     },
     {
       "category": "Kulüp",
-      "text": "Galatasaray Kürek takımları için Zade Vital ile göğüs sponsorluğu anlaşması imzalandı.",
-      "date": "2026-12-06",
-      "source_url": "https://turksporajansi.com/2026/12/06/galatasaray-kurege-yeni-sponsor/"
+      "text": "Süper Kupa programı açıklandı; Galatasaray yarı finalde Konyaspor ile 4 Ocak'ta Adana'da karşılaşacak.",
+      "date": "2026-12-07",
+      "source_url": "https://www.fanatik.com.tr/futbol/super-kupada-mac-tarihleri-belli-oldu-2647249"
+    },
+    {
+      "category": "Transfer",
+      "text": "Basına yansıyan habere göre Leipzig'den kiralanan El-Chadaille Bitshiabu ile devre arasında yolların ayrılması gündemde ve sol bek transferi öncelikli hedef.",
+      "date": "2026-12-07",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-ocak-ayinda-ayrilik-kapida-2647198"
+    },
+    {
+      "category": "Transfer",
+      "text": "Basına yansıyan habere göre yönetim, Leroy Sane için devre arasında gelecek teklifleri değerlendirmeye hazırlanıyor.",
+      "date": "2026-12-07",
+      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-sane-icin-teklif-bekliyor-SXHBQ1185580SXQ"
     },
     {
       "category": "Ceza",
       "text": "Davinson Sanchez, Çaykur Rizespor maçında gördüğü sarı kartla cezalı duruma düştü ve 12 Aralık'taki Eyüpspor maçında forma giyemeyecek.",
       "date": "2026-12-04",
-      "source_url": "https://www.sporx.com/galatasaray-da-davinson-sanchez-soku-SXHBQ1185277SXQ"
+      "source_url": "https://www.yenicaggazetesi.com/galatasarayda-davinson-sanchez-cezali-duruma-dustu-eyupspor-macinda-yok-1096075h.htm"
     },
     {
       "category": "Yönetim",
       "text": "Galatasaray Mağazacılık AŞ Başkan Vekili ve Yönetim Kurulu Üyesi Hakan Kemal Sarıöz yönetimdeki fikir ayrılıklarını gerekçe göstererek istifa etti, Stadyum ve Tesis Operasyonları Genel Koordinatörü Murat Ersoy da görevinden ayrıldı.",
       "date": "2026-12-04",
-      "source_url": "https://www.sporx.com/galatasaray-da-bir-gunde-iki-istifa-ayriliklar-pes-pese-geldi-SXHBQ1185182SXQ"
+      "source_url": "https://halktv.com.tr/spor/galatasarayda-deprem-art-arda-istifa-ettiler-1062581h"
     }
   ]
 }
