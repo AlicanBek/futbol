@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T09:14Z",
+  "updated": "2026-12-07T15:10Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -238,6 +238,12 @@
   ],
   "gs_news": [
     {
+      "category": "Sakatlık",
+      "text": "Sakatlıkları süren Victor Osimhen ve Rafael Leao, 8 Aralık'taki AEK maçı için Atina'ya giden 22 kişilik kafileye alınmadı.",
+      "date": "2026-12-07",
+      "source_url": "https://www.turktime.com/haber/galatasaray-in-aek-maci-kadrosu-belli-oldu/759925"
+    },
+    {
       "category": "Transfer",
       "text": "Basına yansıyan habere göre Galatasaray, sözleşmesi sezon sonunda bitecek Ismail Jakobs ile 3 yıllık yeni sözleşme için anlaştı ve imzanın devre arasında açıklanması bekleniyor.",
       "date": "2026-12-07",
@@ -250,22 +256,16 @@
       "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-sane-icin-teklif-bekliyor-SXHBQ1185580SXQ"
     },
     {
-      "category": "Sakatlık",
-      "text": "Basına yansıyan habere göre 7 Kasım'da ameliyat olan Victor Osimhen AEK maçında forma giymeyecek, Eyüpspor ve Alanyaspor maçlarında da düşünülmüyor ve dönüşü için ocak ortası hedefleniyor.",
-      "date": "2026-12-06",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-victor-osimhen-karari-sahalara-donus-tarihi-belli-oldu-2647123"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Tedavisi süren Rafael Leao'nun sahalara ne zaman döneceği belirsizliğini koruyor, kulüpten net bir tarih verilmedi.",
-      "date": "2026-12-06",
-      "source_url": "https://www.sporx.com/rafael-leao-dan-ronaldinho-paylasimi-geldi-SXHBQ1185489SXQ"
+      "category": "Transfer",
+      "text": "Basına yansıyan iddiaya göre Wolfsburg, bu sezon az forma giyen Kaan Ayhan ile ilgileniyor ve oyuncu Almanya'ya dönmeye sıcak bakıyor.",
+      "date": "2026-12-07",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/07/galatasarayda-beklenen-ayrilik-o-lige-donmek-istiyor"
     },
     {
       "category": "Kulüp",
-      "text": "Florya Metin Oktay Tesisleri'nde yıkım çalışmaları sürüyor.",
+      "text": "Galatasaray Kürek takımları için Zade Vital ile göğüs sponsorluğu anlaşması imzalandı.",
       "date": "2026-12-06",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/ozel-goruntu-florya-metin-oktay-tesisleri-yikiliyor-2647135"
+      "source_url": "https://turksporajansi.com/2026/12/06/galatasaray-kurege-yeni-sponsor/"
     },
     {
       "category": "Ceza",
