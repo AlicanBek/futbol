@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:19Z",
+  "updated": "2026-12-07T09:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -184,7 +184,11 @@
       "home": "Galatasaray",
       "away": "Muşspor",
       "tr": "",
-      "pt": ""
+      "pt": "",
+      "hs": "",
+      "as": "",
+      "pens": "",
+      "events": []
     },
     {
       "date": "",
@@ -195,7 +199,11 @@
       "home": "Fenerbahçe",
       "away": "Erzincan Futbol Yatırımları",
       "tr": "",
-      "pt": ""
+      "pt": "",
+      "hs": "",
+      "as": "",
+      "pens": "",
+      "events": []
     },
     {
       "date": "",
@@ -206,7 +214,11 @@
       "home": "Beşiktaş",
       "away": "Eskişehirspor",
       "tr": "",
-      "pt": ""
+      "pt": "",
+      "hs": "",
+      "as": "",
+      "pens": "",
+      "events": []
     },
     {
       "date": "",
@@ -217,15 +229,31 @@
       "home": "Trabzonspor",
       "away": "Sebatspor",
       "tr": "",
-      "pt": ""
+      "pt": "",
+      "hs": "",
+      "as": "",
+      "pens": "",
+      "events": []
     }
   ],
   "gs_news": [
     {
+      "category": "Transfer",
+      "text": "Basına yansıyan habere göre Galatasaray, sözleşmesi sezon sonunda bitecek Ismail Jakobs ile 3 yıllık yeni sözleşme için anlaştı ve imzanın devre arasında açıklanması bekleniyor.",
+      "date": "2026-12-07",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/07/galatasarayda-3-yillik-imza-anlasma-saglandi"
+    },
+    {
+      "category": "Transfer",
+      "text": "Basına yansıyan habere göre yönetim, sözleşmesi 2028'e kadar süren Leroy Sane için devre arasında gelecek teklifleri değerlendirmeye hazırlanıyor.",
+      "date": "2026-12-07",
+      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-sane-icin-teklif-bekliyor-SXHBQ1185580SXQ"
+    },
+    {
       "category": "Sakatlık",
-      "text": "Basına yansıyan habere göre Victor Osimhen rehabilitasyonunu sürdürmek için pazartesi günü kulübün bilgisi dahilinde Fransa'ya gidecek ve Feyenoord maçı öncesinde İstanbul'a dönmesi bekleniyor.",
+      "text": "Basına yansıyan habere göre 7 Kasım'da ameliyat olan Victor Osimhen AEK maçında forma giymeyecek, Eyüpspor ve Alanyaspor maçlarında da düşünülmüyor ve dönüşü için ocak ortası hedefleniyor.",
       "date": "2026-12-06",
-      "source_url": "https://www.sporx.com/osimhen-in-rehabilitasyon-rotasi-fransa-SXHBQ1185542SXQ"
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-victor-osimhen-karari-sahalara-donus-tarihi-belli-oldu-2647123"
     },
     {
       "category": "Sakatlık",
@@ -240,20 +268,8 @@
       "source_url": "https://www.fanatik.com.tr/galatasaray/ozel-goruntu-florya-metin-oktay-tesisleri-yikiliyor-2647135"
     },
     {
-      "category": "Transfer",
-      "text": "Basına yansıyan habere göre Galatasaray, CSKA Moskova'nın 21 yaşındaki orta sahası Matvey Kislyak için ocak ayında resmi teklif yapmaya hazırlanıyor.",
-      "date": "2026-12-05",
-      "source_url": "https://www.sporx.com/galatasaray-matvey-kislyak-icin-devrede-teklif-yapilacak-SXHBQ1185309SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Basına yansıyan habere göre Galatasaray, Fenerbahçe ile sözleşmesi sezon sonunda bitecek Mert Müldür'ü yeni sezon için kadrosuna katmak istiyor ve ocaktan sonra oyuncu tarafıyla görüşmelere başlayacak.",
-      "date": "2026-12-05",
-      "source_url": "https://www.sporx.com/galatasaray-dan-mert-muldur-atagi-SXHBQ1185320SXQ"
-    },
-    {
       "category": "Ceza",
-      "text": "Davinson Sanchez, Çaykur Rizespor maçının 90. dakikasında gördüğü sarı kartla cezalı duruma düştü ve 15. haftadaki Eyüpspor maçında forma giyemeyecek.",
+      "text": "Davinson Sanchez, Çaykur Rizespor maçında gördüğü sarı kartla cezalı duruma düştü ve 12 Aralık'taki Eyüpspor maçında forma giyemeyecek.",
       "date": "2026-12-04",
       "source_url": "https://www.sporx.com/galatasaray-da-davinson-sanchez-soku-SXHBQ1185277SXQ"
     },
