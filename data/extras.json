@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:25Z",
+  "updated": "2026-12-08T09:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -242,10 +242,22 @@
   ],
   "gs_news": [
     {
+      "category": "Transfer",
+      "text": "İngiliz basınından TEAMtalk'ın iddiasına göre Galatasaray, Manchester United'da geleceği belirsiz olan Bruno Fernandes'in temsilcileriyle görüştü.",
+      "date": "2026-12-08",
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/08/galatasaray-o-yildizla-transfer-gorusmelerine-basladi-fenerbahce-ve-trabzonspor-beklemede"
+    },
+    {
+      "category": "Transfer",
+      "text": "Basına yansıyan habere göre Başakşehir, Renato Nhaga'yı sezon sonuna kadar kiralamak için Galatasaray ile görüşmeye hazırlanıyor ve yönetim bu formüle sıcak bakıyor.",
+      "date": "2026-12-08",
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/08/basaksehirden-galatasaraya-renato-nhaga-teklifi-yonetimin-transfer-icin-dusuncesi"
+    },
+    {
       "category": "Sakatlık",
-      "text": "Kulüp doktoru Yener İnce, AEK maçı kadrosunda yer almayan Victor Osimhen'in doktor kontrolü için Almanya'ya gideceğini, Doha'da tedavi gören Rafael Leao'nun ise 10 Aralık'ta İstanbul'a döneceğini açıkladı.",
+      "text": "Sakatlıkları süren Victor Osimhen ve Rafael Leao AEK maçının kamp kadrosuna alınmadı; kulüp doktoru Yener İnce, Osimhen'in dönüşü için tarih vermezken Leao'nun 10 Aralık'ta İstanbul'a döneceğini açıkladı.",
       "date": "2026-12-07",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-yener-inceden-osimhen-ve-leao-aciklamasi-2647217"
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/07/galatasaraydan-sakatlik-aciklamasi-yener-ince-victor-osimhen-ve-rafael-leaonun-son-durumunu-duyurdu"
     },
     {
       "category": "Kulüp",
@@ -255,15 +267,9 @@
     },
     {
       "category": "Transfer",
-      "text": "Basına yansıyan habere göre Leipzig'den kiralanan El-Chadaille Bitshiabu ile devre arasında yolların ayrılması gündemde ve sol bek transferi öncelikli hedef.",
+      "text": "Basına yansıyan habere göre yönetim devre arasında Leroy Sane ile yolları ayırmayı planlıyor ve yerine Noa Lang'ın adı öne çıkıyor.",
       "date": "2026-12-07",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-ocak-ayinda-ayrilik-kapida-2647198"
-    },
-    {
-      "category": "Transfer",
-      "text": "Basına yansıyan habere göre yönetim, Leroy Sane için devre arasında gelecek teklifleri değerlendirmeye hazırlanıyor.",
-      "date": "2026-12-07",
-      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-sane-icin-teklif-bekliyor-SXHBQ1185580SXQ"
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/07/galatasarayda-12-milyon-euroluk-ayrilik-yonetim-zarar-etmeye-hazir"
     },
     {
       "category": "Ceza",
@@ -273,7 +279,7 @@
     },
     {
       "category": "Yönetim",
-      "text": "Galatasaray Mağazacılık AŞ Başkan Vekili ve Yönetim Kurulu Üyesi Hakan Kemal Sarıöz yönetimdeki fikir ayrılıklarını gerekçe göstererek istifa etti, Stadyum ve Tesis Operasyonları Genel Koordinatörü Murat Ersoy da görevinden ayrıldı.",
+      "text": "Galatasaray Mağazacılık AŞ Başkan Vekili ve Yönetim Kurulu Üyesi Hakan Kemal Sarıöz, yönetimdeki fikir ayrılıklarını gerekçe göstererek istifa etti.",
       "date": "2026-12-04",
       "source_url": "https://halktv.com.tr/spor/galatasarayda-deprem-art-arda-istifa-ettiler-1062581h"
     }
