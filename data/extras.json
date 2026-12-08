@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T09:14Z",
+  "updated": "2026-12-08T15:36Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -242,6 +242,12 @@
   ],
   "gs_news": [
     {
+      "category": "Kulüp",
+      "text": "Galatasaray, 19 Aralık'taki Alanyaspor maçının ardından RAMS Park zeminini bakıma alacağı için Türkiye Kupası'ndaki Muşspor maçının bir hafta öne çekilmesi amacıyla TFF'ye başvurdu.",
+      "date": "2026-12-08",
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/08/galatasaraydan-tffye-basvuru"
+    },
+    {
       "category": "Transfer",
       "text": "İngiliz basınından TEAMtalk'ın iddiasına göre Galatasaray, Manchester United'da geleceği belirsiz olan Bruno Fernandes'in temsilcileriyle görüştü.",
       "date": "2026-12-08",
@@ -249,15 +255,15 @@
     },
     {
       "category": "Transfer",
-      "text": "Basına yansıyan habere göre Başakşehir, Renato Nhaga'yı sezon sonuna kadar kiralamak için Galatasaray ile görüşmeye hazırlanıyor ve yönetim bu formüle sıcak bakıyor.",
+      "text": "Fotomaç'ın haberine göre Başakşehir, Renato Nhaga'yı sezon sonuna kadar kiralamak için Galatasaray'ın kapısını çalmaya hazırlanıyor.",
       "date": "2026-12-08",
       "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/08/basaksehirden-galatasaraya-renato-nhaga-teklifi-yonetimin-transfer-icin-dusuncesi"
     },
     {
       "category": "Sakatlık",
-      "text": "Sakatlıkları süren Victor Osimhen ve Rafael Leao AEK maçının kamp kadrosuna alınmadı; kulüp doktoru Yener İnce, Osimhen'in dönüşü için tarih vermezken Leao'nun 10 Aralık'ta İstanbul'a döneceğini açıkladı.",
+      "text": "Sakatlıkları süren Victor Osimhen ve Rafael Leao, bu akşamki AEK maçının kamp kadrosuna alınmadı.",
       "date": "2026-12-07",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/07/galatasaraydan-sakatlik-aciklamasi-yener-ince-victor-osimhen-ve-rafael-leaonun-son-durumunu-duyurdu"
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayin-yunanistan-kamp-kadrosu-belli-oldu-aek-macinda-iki-eksik-2647270"
     },
     {
       "category": "Kulüp",
@@ -266,16 +272,10 @@
       "source_url": "https://www.fanatik.com.tr/futbol/super-kupada-mac-tarihleri-belli-oldu-2647249"
     },
     {
-      "category": "Transfer",
-      "text": "Basına yansıyan habere göre yönetim devre arasında Leroy Sane ile yolları ayırmayı planlıyor ve yerine Noa Lang'ın adı öne çıkıyor.",
-      "date": "2026-12-07",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/07/galatasarayda-12-milyon-euroluk-ayrilik-yonetim-zarar-etmeye-hazir"
-    },
-    {
       "category": "Ceza",
       "text": "Davinson Sanchez, Çaykur Rizespor maçında gördüğü sarı kartla cezalı duruma düştü ve 12 Aralık'taki Eyüpspor maçında forma giyemeyecek.",
       "date": "2026-12-04",
-      "source_url": "https://www.yenicaggazetesi.com/galatasarayda-davinson-sanchez-cezali-duruma-dustu-eyupspor-macinda-yok-1096075h.htm"
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/04/davinson-sanchezden-galatasaraya-kotu-haber-eyupspor-macinda-yok"
     },
     {
       "category": "Yönetim",
