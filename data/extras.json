@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:14Z",
+  "updated": "2026-12-09T21:15Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -180,25 +180,10 @@
   },
   "cup": [
     {
-      "date": "",
-      "time_ist": "",
-      "date_note": "22-24 Ara",
-      "window_start": "2026-12-22",
-      "round": "5. tur",
-      "home": "Galatasaray",
-      "away": "Muşspor",
-      "tr": "",
-      "pt": "",
-      "hs": "",
-      "as": "",
-      "pens": "",
-      "events": []
-    },
-    {
-      "date": "",
-      "time_ist": "",
-      "date_note": "22-24 Ara",
-      "window_start": "2026-12-22",
+      "date": "2026-12-22",
+      "time_ist": "20:30",
+      "date_note": "",
+      "window_start": "",
       "round": "5. tur",
       "home": "Fenerbahçe",
       "away": "Erzincan Futbol Yatırımları",
@@ -210,13 +195,13 @@
       "events": []
     },
     {
-      "date": "",
-      "time_ist": "",
-      "date_note": "22-24 Ara",
-      "window_start": "2026-12-22",
+      "date": "2026-12-23",
+      "time_ist": "20:30",
+      "date_note": "",
+      "window_start": "",
       "round": "5. tur",
-      "home": "Beşiktaş",
-      "away": "Eskişehirspor",
+      "home": "Galatasaray",
+      "away": "Muşspor",
       "tr": "",
       "pt": "",
       "hs": "",
@@ -225,13 +210,28 @@
       "events": []
     },
     {
-      "date": "",
-      "time_ist": "",
-      "date_note": "22-24 Ara",
-      "window_start": "2026-12-22",
+      "date": "2026-12-24",
+      "time_ist": "19:00",
+      "date_note": "",
+      "window_start": "",
       "round": "5. tur",
       "home": "Trabzonspor",
       "away": "Sebatspor",
+      "tr": "",
+      "pt": "",
+      "hs": "",
+      "as": "",
+      "pens": "",
+      "events": []
+    },
+    {
+      "date": "2026-12-24",
+      "time_ist": "20:30",
+      "date_note": "",
+      "window_start": "",
+      "round": "5. tur",
+      "home": "Beşiktaş",
+      "away": "Eskişehirspor",
       "tr": "",
       "pt": "",
       "hs": "",
@@ -242,46 +242,46 @@
   ],
   "gs_news": [
     {
-      "category": "Yönetim",
-      "text": "Başkan Dursun Özbek, Divan Kurulu toplantısında AEK maçının hakemini taraflı kararlarla maçı çığırından çıkarmakla suçladı ve Okan Buruk ile oyunculara güveninin tam olduğunu söyledi.",
+      "category": "Kulüp",
+      "text": "TFF, Türkiye Kupası 5. tur programını açıkladı ve Galatasaray'ın maçı öne alma başvurusunu karşılamadı; Galatasaray-Muşspor maçı 23 Aralık Çarşamba 20.30'da oynanacak.",
       "date": "2026-12-09",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/09/galatasaray-baskani-dursun-ozbek-konusuyor-canli"
+      "source_url": "https://www.mynet.com/tarihler-aciklandi-tff-den-galatasaray-in-talebine-simdilik-ret-528974-myspor"
+    },
+    {
+      "category": "Yönetim",
+      "text": "Başkan Dursun Özbek, AEK maçının hakemi Sandro Schärer'i maçı çığırından çıkarmakla suçladı ve Okan Buruk ile oyunculara güveninin tam olduğunu söyledi.",
+      "date": "2026-12-09",
+      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaray-baskani-dursun-ozbek-hakem-maci-cigirindan-cikarmak-icin-elinden-geleni-yapti-43407820"
     },
     {
       "category": "Ceza",
-      "text": "AEK deplasmanının son dakikalarındaki gerginlikte Barış Alper Yılmaz direkt, Rota ise ikinci sarıdan kırmızı kart gördü; UEFA'nın vereceği ceza henüz açıklanmadı.",
+      "text": "AEK maçının sonundaki arbedede kırmızı kart gören Barış Alper Yılmaz, Şampiyonlar Ligi'ndeki Feyenoord maçında forma giyemeyecek; UEFA'nın ek bir ceza verip vermeyeceği henüz belli değil.",
       "date": "2026-12-09",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-macin-son-anlarinda-ortalik-karisti-baris-alper-ve-rota-kirmizi-kart-gordu-2647444"
+      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaray-aek-macinda-ortalik-karisti-okan-buruku-yere-dusurdu-iki-kirmizi-kart-cikti-43407145"
+    },
+    {
+      "category": "Kulüp",
+      "text": "TFF'nin maç programına göre 12 Aralık'taki Eyüpspor-Galatasaray maçı Esenyurt yerine Kasımpaşa Recep Tayyip Erdoğan Stadyumu'nda oynanacak.",
+      "date": "2026-12-09",
+      "source_url": "https://www.hurriyet.com.tr/sporarena/eyupspor-galatasaray-maci-recep-tayyip-erdogan-stadyumunda-oynanacak-43408132"
     },
     {
       "category": "Transfer",
-      "text": "Fotomaç'ın haberine göre Galatasaray, devre arası orta saha takviyesi için Juventus'tan Teun Koopmeiners'ı gündemine aldı ve önce kulüple temas kurmayı planlıyor.",
-      "date": "2026-12-09",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/09/galatasaray-eski-gozdesi-icin-yeniden-devrede-devre-arasinda"
-    },
-    {
-      "category": "Transfer",
-      "text": "Fotomaç'ın haberine göre Galatasaray, Tottenham'ın forveti Richarlison'u listesine aldı ve menajeriyle İstanbul'da görüştü; Fenerbahçe ile Trabzonspor'un da oyuncuyu istediği öne sürüldü.",
+      "text": "Fotomaç'ın haberine göre Galatasaray, Tottenham forveti Richarlison'u listesine aldı ve menajeriyle İstanbul'da görüştü; kulüpten resmi bir açıklama yok.",
       "date": "2026-12-09",
       "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/09/galatasaraydan-richarlison-bombasi-transferde-fenerbahce-ve-trabzonspor-detayi"
     },
     {
-      "category": "Kulüp",
-      "text": "Galatasaray, 19 Aralık'taki Alanyaspor maçının ardından RAMS Park zeminini bakıma alacağı için Türkiye Kupası'ndaki Muşspor maçının bir hafta öne çekilmesi amacıyla TFF'ye başvurdu; TFF'nin yanıtı henüz açıklanmadı.",
-      "date": "2026-12-08",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/08/galatasaraydan-tffye-basvuru"
-    },
-    {
-      "category": "Transfer",
-      "text": "Fotomaç'ın haberine göre Başakşehir, Renato Nhaga'yı sezon sonuna kadar kiralamak için Galatasaray'a teklif yapmaya hazırlanıyor ve yönetimin kiralamaya sıcak baktığı öne sürülüyor.",
-      "date": "2026-12-08",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/08/basaksehirden-galatasaraya-renato-nhaga-teklifi-yonetimin-transfer-icin-dusuncesi"
-    },
-    {
       "category": "Sakatlık",
-      "text": "Kulüp doktoru Yener İnce, Victor Osimhen'in dizindeki sorun için kesin dönüş tarihi vermedi; Rafael Leao'nun 10 Aralık'ta İstanbul'a döneceğini ve sahaya dönüşünün testlerden sonra netleşeceğini açıkladı.",
-      "date": "2026-12-07",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/07/galatasaraydan-sakatlik-aciklamasi-yener-ince-victor-osimhen-ve-rafael-leaonun-son-durumunu-duyurdu"
+      "text": "Dizindeki sakatlık nedeniyle tedavisi süren Victor Osimhen'in HT Spor'a göre ilk yarıda forma giymesi beklenmiyor ve hedefin Ocak'taki Süper Kupa olduğu belirtiliyor.",
+      "date": "2026-12-06",
+      "source_url": "https://www.mynet.com/galatasaray-da-victor-osimhen-soku-fransa-ya-gidiyor-donus-tarihi-belli-oldu-528596-myspor"
+    },
+    {
+      "category": "Ceza",
+      "text": "Rizespor maçında gördüğü sarı kartla cezalı duruma düşen Davinson Sanchez, Eyüpspor deplasmanında forma giyemeyecek.",
+      "date": "2026-12-04",
+      "source_url": "https://www.mynet.com/galatasaray-da-davinson-sanchez-eyupspor-macinda-yok-rizespor-karsisinda-gordugu-sari-kartla-cezali-duruma-dustu-528451-myspor"
     }
   ]
 }
