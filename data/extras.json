@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:07Z",
+  "updated": "2026-12-09T15:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -242,16 +242,22 @@
   ],
   "gs_news": [
     {
+      "category": "Yönetim",
+      "text": "Başkan Dursun Özbek, Divan Kurulu toplantısında AEK maçının hakemini taraflı kararlarla maçı çığırından çıkarmakla suçladı ve Okan Buruk ile oyunculara güveninin tam olduğunu söyledi.",
+      "date": "2026-12-09",
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/09/galatasaray-baskani-dursun-ozbek-konusuyor-canli"
+    },
+    {
       "category": "Ceza",
-      "text": "Barış Alper Yılmaz, 3-3 biten AEK deplasmanının 90+1. dakikasında çıkan olaylarda kırmızı kart gördü; UEFA'nın vereceği ceza henüz açıklanmadı.",
+      "text": "AEK deplasmanının son dakikalarındaki gerginlikte Barış Alper Yılmaz direkt, Rota ise ikinci sarıdan kırmızı kart gördü; UEFA'nın vereceği ceza henüz açıklanmadı.",
       "date": "2026-12-09",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-macin-son-anlarinda-ortalik-karisti-baris-alper-ve-rota-kirmizi-kart-gordu-2647444"
     },
     {
-      "category": "Yönetim",
-      "text": "Sportif AŞ Başkan Vekili Maruf Güneş, AEK maçının hakem yönetimini eleştirerek ofsayt çizgisinin teknoloji kullanılmadan çekildiğini, 2 puanlarının alındığını ve bir AEK yöneticisinin maç bitmeden sahaya girdiğini söyledi.",
+      "category": "Transfer",
+      "text": "Fotomaç'ın haberine göre Galatasaray, devre arası orta saha takviyesi için Juventus'tan Teun Koopmeiners'ı gündemine aldı ve önce kulüple temas kurmayı planlıyor.",
       "date": "2026-12-09",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-sportif-a-s-baskan-vekili-maruf-gunes-yunan-ligine-cevirdiler-2647453"
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/09/galatasaray-eski-gozdesi-icin-yeniden-devrede-devre-arasinda"
     },
     {
       "category": "Transfer",
@@ -276,12 +282,6 @@
       "text": "Kulüp doktoru Yener İnce, Victor Osimhen'in dizindeki sorun için kesin dönüş tarihi vermedi; Rafael Leao'nun 10 Aralık'ta İstanbul'a döneceğini ve sahaya dönüşünün testlerden sonra netleşeceğini açıkladı.",
       "date": "2026-12-07",
       "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/07/galatasaraydan-sakatlik-aciklamasi-yener-ince-victor-osimhen-ve-rafael-leaonun-son-durumunu-duyurdu"
-    },
-    {
-      "category": "Ceza",
-      "text": "Davinson Sanchez, Çaykur Rizespor maçında gördüğü sarı kartla cezalı duruma düştü ve 12 Aralık'taki Eyüpspor deplasmanında forma giyemeyecek.",
-      "date": "2026-12-04",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/04/davinson-sanchezden-galatasaraya-kotu-haber-eyupspor-macinda-yok"
     }
   ]
 }
