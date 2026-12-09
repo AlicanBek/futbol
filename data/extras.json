@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:36Z",
+  "updated": "2026-12-09T00:17Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -150,7 +150,7 @@
       "pt": ""
     },
     "401888223": {
-      "tr": "beIN SPORTS",
+      "tr": "beIN SPORTS 1",
       "pt": ""
     },
     "401888228": {
@@ -162,15 +162,15 @@
       "pt": ""
     },
     "401888219": {
-      "tr": "beIN SPORTS",
+      "tr": "beIN SPORTS 1",
       "pt": ""
     },
     "401888216": {
-      "tr": "beIN SPORTS",
+      "tr": "beIN SPORTS 1",
       "pt": ""
     },
     "401888215": {
-      "tr": "beIN SPORTS",
+      "tr": "beIN SPORTS 1",
       "pt": ""
     },
     "401888220": {
@@ -242,46 +242,46 @@
   ],
   "gs_news": [
     {
+      "category": "Ceza",
+      "text": "Barış Alper Yılmaz, AEK deplasmanındaki 3-3'lük maçın 90+1. dakikasında çıkan olaylarda kırmızı kart gördü; UEFA'nın vereceği ceza henüz açıklanmadı.",
+      "date": "2026-12-09",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-macin-son-anlarinda-ortalik-karisti-baris-alper-ve-rota-kirmizi-kart-gordu-2647444"
+    },
+    {
+      "category": "Yönetim",
+      "text": "Sportif AŞ Başkan Vekili Maruf Güneş, AEK maçının hakem yönetimini \"skandal\" olarak nitelendirdi ve rakip başkanın sahaya girmesi nedeniyle gerekli başvuruları yaptıklarını söyledi.",
+      "date": "2026-12-09",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-sportif-a-s-baskan-vekili-maruf-gunes-yunan-ligine-cevirdiler-2647453"
+    },
+    {
       "category": "Kulüp",
-      "text": "Galatasaray, 19 Aralık'taki Alanyaspor maçının ardından RAMS Park zeminini bakıma alacağı için Türkiye Kupası'ndaki Muşspor maçının bir hafta öne çekilmesi amacıyla TFF'ye başvurdu.",
+      "text": "Galatasaray, 19 Aralık'taki Alanyaspor maçının ardından RAMS Park zeminini bakıma alacağı için Türkiye Kupası'ndaki Muşspor maçının bir hafta öne çekilmesi amacıyla TFF'ye başvurdu; TFF henüz yanıt vermedi.",
       "date": "2026-12-08",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/08/galatasaraydan-tffye-basvuru"
+      "source_url": "https://www.fanatik.com.tr/futbol/eyupspor-galatasaray-macinin-stadi-degisti-2647395"
     },
     {
       "category": "Transfer",
-      "text": "İngiliz basınından TEAMtalk'ın iddiasına göre Galatasaray, Manchester United'da geleceği belirsiz olan Bruno Fernandes'in temsilcileriyle görüştü.",
-      "date": "2026-12-08",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/08/galatasaray-o-yildizla-transfer-gorusmelerine-basladi-fenerbahce-ve-trabzonspor-beklemede"
-    },
-    {
-      "category": "Transfer",
-      "text": "Fotomaç'ın haberine göre Başakşehir, Renato Nhaga'yı sezon sonuna kadar kiralamak için Galatasaray'ın kapısını çalmaya hazırlanıyor.",
+      "text": "Basındaki habere göre Başakşehir, Renato Nhaga için Galatasaray'a teklifte bulunmaya hazırlanıyor.",
       "date": "2026-12-08",
       "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/08/basaksehirden-galatasaraya-renato-nhaga-teklifi-yonetimin-transfer-icin-dusuncesi"
     },
     {
       "category": "Sakatlık",
-      "text": "Sakatlıkları süren Victor Osimhen ve Rafael Leao, bu akşamki AEK maçının kamp kadrosuna alınmadı.",
+      "text": "Kulüp doktoru Yener İnce, Victor Osimhen'in dizindeki sorun için kesin dönüş tarihi vermedi; Rafael Leao'nun 10 Aralık'ta İstanbul'a döneceğini ve sahaya dönüşünün testlerden sonra netleşeceğini açıkladı.",
       "date": "2026-12-07",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayin-yunanistan-kamp-kadrosu-belli-oldu-aek-macinda-iki-eksik-2647270"
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/07/galatasaraydan-sakatlik-aciklamasi-yener-ince-victor-osimhen-ve-rafael-leaonun-son-durumunu-duyurdu"
     },
     {
-      "category": "Kulüp",
-      "text": "Süper Kupa programı açıklandı; Galatasaray yarı finalde Konyaspor ile 4 Ocak'ta Adana'da karşılaşacak.",
+      "category": "Transfer",
+      "text": "Akşam'ın haberine göre Galatasaray, Ismail Jakobs ile 3 yıllık yeni sözleşme konusunda anlaştı; resmi duyuru henüz yapılmadı.",
       "date": "2026-12-07",
-      "source_url": "https://www.fanatik.com.tr/futbol/super-kupada-mac-tarihleri-belli-oldu-2647249"
+      "source_url": "https://yenisafak.com/galeri/spor/galatasaray-yildiz-isimle-anlasti-3-yillik-imza-4880713"
     },
     {
-      "category": "Ceza",
-      "text": "Davinson Sanchez, Çaykur Rizespor maçında gördüğü sarı kartla cezalı duruma düştü ve 12 Aralık'taki Eyüpspor maçında forma giyemeyecek.",
-      "date": "2026-12-04",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/04/davinson-sanchezden-galatasaraya-kotu-haber-eyupspor-macinda-yok"
-    },
-    {
-      "category": "Yönetim",
-      "text": "Galatasaray Mağazacılık AŞ Başkan Vekili ve Yönetim Kurulu Üyesi Hakan Kemal Sarıöz, yönetimdeki fikir ayrılıklarını gerekçe göstererek istifa etti.",
-      "date": "2026-12-04",
-      "source_url": "https://halktv.com.tr/spor/galatasarayda-deprem-art-arda-istifa-ettiler-1062581h"
+      "category": "Transfer",
+      "text": "A Spor'un haberine göre Galatasaray'da Leroy Sane için ayrılık planı devrede ve yerine Noa Lang düşünülüyor.",
+      "date": "2026-12-07",
+      "source_url": "https://aspor.com.tr/galatasaray/2026/12/07/galatasarayda-12-milyon-euroluk-ayrilik-yonetim-zarar-etmeye-hazir"
     }
   ]
 }
