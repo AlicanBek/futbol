@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:20Z",
+  "updated": "2026-12-10T23:56Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -242,46 +242,46 @@
   ],
   "gs_news": [
     {
-      "category": "Kulüp",
-      "text": "TFF, Türkiye Kupası 5. tur programını açıkladı ve Galatasaray'ın maçı öne alma başvurusunu karşılamadı; Galatasaray-Muşspor maçı 23 Aralık Çarşamba 20.30'da oynanacak.",
-      "date": "2026-12-09",
-      "source_url": "https://www.mynet.com/tarihler-aciklandi-tff-den-galatasaray-in-talebine-simdilik-ret-528974-myspor"
-    },
-    {
       "category": "Yönetim",
-      "text": "Başkan Dursun Özbek, AEK maçının hakemi Sandro Schärer'i maçı çığırından çıkarmakla suçladı ve Okan Buruk ile oyunculara güveninin tam olduğunu söyledi.",
-      "date": "2026-12-09",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaray-baskani-dursun-ozbek-hakem-maci-cigirindan-cikarmak-icin-elinden-geleni-yapti-43407820"
+      "text": "Yönetim kurulu üyesi Niyazi Yelkencioğlu görevinden istifa etti ve kulüp durumu KAP'a bildirdi.",
+      "date": "2026-12-10",
+      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaray-yonetiminde-istifa-kapa-bildirildi-43409493"
     },
     {
       "category": "Ceza",
-      "text": "AEK maçının sonundaki arbedede kırmızı kart gören Barış Alper Yılmaz, Şampiyonlar Ligi'ndeki Feyenoord maçında forma giyemeyecek; UEFA'nın ek bir ceza verip vermeyeceği henüz belli değil.",
-      "date": "2026-12-09",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaray-aek-macinda-ortalik-karisti-okan-buruku-yere-dusurdu-iki-kirmizi-kart-cikti-43407145"
-    },
-    {
-      "category": "Kulüp",
-      "text": "TFF'nin maç programına göre 12 Aralık'taki Eyüpspor-Galatasaray maçı Esenyurt yerine Kasımpaşa Recep Tayyip Erdoğan Stadyumu'nda oynanacak.",
-      "date": "2026-12-09",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/eyupspor-galatasaray-maci-recep-tayyip-erdogan-stadyumunda-oynanacak-43408132"
-    },
-    {
-      "category": "Transfer",
-      "text": "Fotomaç'ın haberine göre Galatasaray, Tottenham forveti Richarlison'u listesine aldı ve menajeriyle İstanbul'da görüştü; kulüpten resmi bir açıklama yok.",
-      "date": "2026-12-09",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/09/galatasaraydan-richarlison-bombasi-transferde-fenerbahce-ve-trabzonspor-detayi"
+      "text": "Galatasaray, AEK maçında Barış Alper Yılmaz'a gösterilen kırmızı karta itiraz ve organizasyon şikayeti için UEFA başvurusu hazırlıyor; başvurunun yapıldığı henüz açıklanmadı.",
+      "date": "2026-12-10",
+      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaray-uefaya-gidiyor-hem-kirmizi-karta-itiraz-edilecek-hem-aek-baskani-sikayet-edilecek-43409394"
     },
     {
       "category": "Sakatlık",
-      "text": "Dizindeki sakatlık nedeniyle tedavisi süren Victor Osimhen'in HT Spor'a göre ilk yarıda forma giymesi beklenmiyor ve hedefin Ocak'taki Süper Kupa olduğu belirtiliyor.",
-      "date": "2026-12-06",
-      "source_url": "https://www.mynet.com/galatasaray-da-victor-osimhen-soku-fransa-ya-gidiyor-donus-tarihi-belli-oldu-528596-myspor"
+      "text": "Ciddi kas sakatlığı yaşayan Rafael Leão, Doha'daki tedavisinin ardından İstanbul'a döndü; kulüp doktoru dönüş tarihi vermedi.",
+      "date": "2026-12-10",
+      "source_url": "https://www.sporx.com/rafael-leao-istanbul-a-geldi-SXHBQ1186075SXQ"
     },
     {
-      "category": "Ceza",
-      "text": "Rizespor maçında gördüğü sarı kartla cezalı duruma düşen Davinson Sanchez, Eyüpspor deplasmanında forma giyemeyecek.",
-      "date": "2026-12-04",
-      "source_url": "https://www.mynet.com/galatasaray-da-davinson-sanchez-eyupspor-macinda-yok-rizespor-karsisinda-gordugu-sari-kartla-cezali-duruma-dustu-528451-myspor"
+      "category": "Transfer",
+      "text": "Takvim'in haberine göre kulüp, kaptan Abdülkerim Bardakcı'nın sözleşmesini uzatmak için menajerini İstanbul'a davet etti; henüz imza yok.",
+      "date": "2026-12-10",
+      "source_url": "https://www.sporx.com/abdulkerim-bardakci-ya-yeni-kontrat-SXHBQ1186006SXQ"
+    },
+    {
+      "category": "Kulüp",
+      "text": "Başkan Dursun Özbek, Divan Kurulu'nda kulübün finansal borcunun Ağustos 2026 itibarıyla Aslantepe yatırım kredisi hariç 56 milyon euro olduğunu açıkladı.",
+      "date": "2026-12-09",
+      "source_url": "https://beinsports.com.tr/haber/dursun-ozbek-galatasarayin-toplam-borcunu-acikladi"
+    },
+    {
+      "category": "Kulüp",
+      "text": "Özbek, Aslantepe Vadisi projesinin imar planının mahkemece iptal edildiğini ancak inşaat ruhsatının geçerli olduğunu ve çalışmaların etkilenmediğini söyledi.",
+      "date": "2026-12-09",
+      "source_url": "https://www.sporx.com/dursun-ozbek-ten-aslantepe-vadisi-aciklamasi-SXHBQ1185899SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Sporx'un haberine göre Galatasaray, Ismail Jakobs ile yeni sözleşme için anlaştı ve imzanın devre arasında atılması bekleniyor; kulüpten resmi açıklama yok.",
+      "date": "2026-12-09",
+      "source_url": "https://www.sporx.com/galatasaray-da-jakobs-icin-imza-sureci-basladi-SXHBQ1185892SXQ"
     }
   ]
 }
