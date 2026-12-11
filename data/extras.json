@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:56Z",
+  "updated": "2026-12-11T09:03Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -242,46 +242,46 @@
   ],
   "gs_news": [
     {
+      "category": "Sakatlık",
+      "text": "Sabah'ın haberine göre sakatlığı süren Victor Osimhen'in 19 Ocak'taki Feyenoord maçına yetişmesi, 4 Ocak'taki Süper Kupa maçında ise oynaması zor görünüyor.",
+      "date": "2026-12-11",
+      "source_url": "https://www.sporx.com/galatasaray-da-victor-osimhen-in-sahalara-donus-tarihi-belli-oldu-SXHBQ1186134SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Sözleşmesi sezon sonunda bitecek kaleci Jankat Yılmaz ile henüz anlaşma sağlanamadı; Sabah'a göre görüşmeler devre arasında yeniden başlayacak.",
+      "date": "2026-12-11",
+      "source_url": "https://www.sporx.com/galatasaray-jankat-yilmaz-ile-yeniden-masaya-oturacak-SXHBQ1186136SXQ"
+    },
+    {
       "category": "Yönetim",
       "text": "Yönetim kurulu üyesi Niyazi Yelkencioğlu görevinden istifa etti ve kulüp durumu KAP'a bildirdi.",
       "date": "2026-12-10",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaray-yonetiminde-istifa-kapa-bildirildi-43409493"
-    },
-    {
-      "category": "Ceza",
-      "text": "Galatasaray, AEK maçında Barış Alper Yılmaz'a gösterilen kırmızı karta itiraz ve organizasyon şikayeti için UEFA başvurusu hazırlıyor; başvurunun yapıldığı henüz açıklanmadı.",
-      "date": "2026-12-10",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaray-uefaya-gidiyor-hem-kirmizi-karta-itiraz-edilecek-hem-aek-baskani-sikayet-edilecek-43409394"
+      "source_url": "https://www.sporx.com/galatasaray-da-istifa-niyazi-yelkencioglu-SXHBQ1186055SXQ"
     },
     {
       "category": "Sakatlık",
-      "text": "Ciddi kas sakatlığı yaşayan Rafael Leão, Doha'daki tedavisinin ardından İstanbul'a döndü; kulüp doktoru dönüş tarihi vermedi.",
+      "text": "Ciddi kas sakatlığı yaşayan Rafael Leão Doha'daki tedavisinin ardından İstanbul'a döndü; kulüp doktoru dönüş tarihi vermedi.",
       "date": "2026-12-10",
       "source_url": "https://www.sporx.com/rafael-leao-istanbul-a-geldi-SXHBQ1186075SXQ"
     },
     {
       "category": "Transfer",
-      "text": "Takvim'in haberine göre kulüp, kaptan Abdülkerim Bardakcı'nın sözleşmesini uzatmak için menajerini İstanbul'a davet etti; henüz imza yok.",
+      "text": "Yunan basınına göre Galatasaray, AEK'nin Angolalı forveti Zini'nin şartlarını sordu; kulüpten resmi açıklama yok.",
+      "date": "2026-12-10",
+      "source_url": "https://www.sporx.com/galatasaray-zini-nin-sartlarini-sordu-SXHBQ1186082SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Takvim'in haberine göre kulüp, kaptan Abdülkerim Bardakcı'nın sözleşmesini uzatmak için harekete geçti; henüz imza yok.",
       "date": "2026-12-10",
       "source_url": "https://www.sporx.com/abdulkerim-bardakci-ya-yeni-kontrat-SXHBQ1186006SXQ"
     },
     {
       "category": "Kulüp",
-      "text": "Başkan Dursun Özbek, Divan Kurulu'nda kulübün finansal borcunun Ağustos 2026 itibarıyla Aslantepe yatırım kredisi hariç 56 milyon euro olduğunu açıkladı.",
+      "text": "Başkan Dursun Özbek, Divan Kurulu'nda kulübün finansal borcunun Aslantepe yatırım kredisi hariç 56 milyon euro olduğunu açıkladı.",
       "date": "2026-12-09",
       "source_url": "https://beinsports.com.tr/haber/dursun-ozbek-galatasarayin-toplam-borcunu-acikladi"
-    },
-    {
-      "category": "Kulüp",
-      "text": "Özbek, Aslantepe Vadisi projesinin imar planının mahkemece iptal edildiğini ancak inşaat ruhsatının geçerli olduğunu ve çalışmaların etkilenmediğini söyledi.",
-      "date": "2026-12-09",
-      "source_url": "https://www.sporx.com/dursun-ozbek-ten-aslantepe-vadisi-aciklamasi-SXHBQ1185899SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Sporx'un haberine göre Galatasaray, Ismail Jakobs ile yeni sözleşme için anlaştı ve imzanın devre arasında atılması bekleniyor; kulüpten resmi açıklama yok.",
-      "date": "2026-12-09",
-      "source_url": "https://www.sporx.com/galatasaray-da-jakobs-icin-imza-sureci-basladi-SXHBQ1185892SXQ"
     }
   ]
 }
