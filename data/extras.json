@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:15Z",
+  "updated": "2026-12-11T21:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -249,9 +249,21 @@
     },
     {
       "category": "Sakatlık",
-      "text": "Sabah'ın haberine göre Victor Osimhen'in 4 Ocak'taki Süper Kupa maçında oynaması ve 19 Ocak'taki Feyenoord maçına yetişmesi zor görünüyor.",
+      "text": "Sabah'ın haberine göre sakatlığı süren Victor Osimhen'in 19 Ocak'taki Feyenoord maçına kadar hazır hale gelmesi bekleniyor.",
       "date": "2026-12-11",
       "source_url": "https://www.sporx.com/galatasaray-da-victor-osimhen-in-sahalara-donus-tarihi-belli-oldu-SXHBQ1186134SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Fanatik'e göre Amedspor, bu sezon 4 maçta 38 dakika süre alan Kazımcan Karataş'ı listesine aldı ve Galatasaray ile temasa geçmeye hazırlanıyor.",
+      "date": "2026-12-11",
+      "source_url": "https://www.sporx.com/amedspor-rotasini-galatasaray-a-cevirdi-hedef-kazimcan-karatas-SXHBQ1186192SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Fanatik'in iddiasına göre Galatasaray, Ankaragücü'nün 21 yaşındaki golcüsü Atakan Güner'i ara transfer gündemine aldı; Beşiktaş'ın da oyuncuyla ilgilendiği öne sürülüyor.",
+      "date": "2026-12-11",
+      "source_url": "https://www.sporx.com/galatasaray-in-transfer-gundeminde-atakan-guner-var-besiktas-da-ilgileniyor-SXHBQ1186175SXQ"
     },
     {
       "category": "Kulüp",
@@ -260,28 +272,16 @@
       "source_url": "https://www.sporx.com/uefa-dan-turk-takimlarina-96-milyon-euro-SXHBQ1186168SXQ"
     },
     {
-      "category": "Transfer",
-      "text": "Fanatik'e göre Başakşehir, takımda düzenli forma şansı bulamayan Renato Nhaga'yı bonservisiyle almak istiyor; son kararı Okan Buruk verecek.",
-      "date": "2026-12-11",
-      "source_url": "https://www.sporx.com/galatasaray-da-ayrilik-gundemde-basaksehir-nhaga-nin-pesinde-SXHBQ1186163SXQ"
+      "category": "Yönetim",
+      "text": "Yönetim kurulu üyesi Niyazi Yelkencioğlu, Galatasaray Sportif AŞ yönetim kurulu üyeliğinden istifa etti ve kulüp durumu KAP'a bildirdi.",
+      "date": "2026-12-10",
+      "source_url": "https://beinsports.com.tr/haber/galatasaray-yonetim-kurulunda-istifa-2"
     },
     {
       "category": "Ceza",
-      "text": "Akşam'ın haberine göre kulüp, AEK maçında kırmızı kart gören Barış Alper Yılmaz'ın 2 maçlık UEFA cezasının bire indirilmesi için başvuru yapacak.",
+      "text": "Kulüp, AEK maçında kırmızı kart gören Barış Alper Yılmaz'ın 2 maçlık UEFA cezasının indirilmesi için başvuru yapacak.",
       "date": "2026-12-10",
-      "source_url": "https://www.sporx.com/galatasaray-dan-uefa-ya-indirim-basvurusu-SXHBQ1186001SXQ"
-    },
-    {
-      "category": "Yönetim",
-      "text": "Yönetim kurulu üyesi Niyazi Yelkencioğlu görevinden istifa etti ve kulüp durumu KAP'a bildirdi.",
-      "date": "2026-12-10",
-      "source_url": "https://www.sporx.com/galatasaray-da-istifa-niyazi-yelkencioglu-SXHBQ1186055SXQ"
-    },
-    {
-      "category": "Kulüp",
-      "text": "Başkan Dursun Özbek, Divan Kurulu'nda kulübün finansal borcunun Aslantepe yatırım kredisi hariç 56 milyon euro olduğunu açıkladı.",
-      "date": "2026-12-09",
-      "source_url": "https://beinsports.com.tr/haber/dursun-ozbek-galatasarayin-toplam-borcunu-acikladi"
+      "source_url": "https://beinsports.com.tr/haber/galatasaray-uefaya-basvuru-yapacak-baris-alper-yilmaz-detayi"
     }
   ]
 }
