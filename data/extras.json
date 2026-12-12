@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:14Z",
+  "updated": "2026-12-12T09:13Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -243,21 +243,15 @@
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Cumartesi oynanacak Eyüpspor deplasmanında Victor Osimhen ve Rafael Leão sakatlık, Davinson Sánchez ise kart cezası nedeniyle forma giyemeyecek.",
+      "text": "Bugün oynanacak Eyüpspor deplasmanında Victor Osimhen ve Rafael Leão sakatlık, Davinson Sánchez ise kart cezası nedeniyle forma giyemeyecek.",
       "date": "2026-12-11",
       "source_url": "https://www.sporx.com/galatasaray-da-eyupspor-maci-oncesi-3-eksik-3-sinirda-SXHBQ1186159SXQ"
     },
     {
       "category": "Sakatlık",
-      "text": "Sabah'ın haberine göre sakatlığı süren Victor Osimhen'in 19 Ocak'taki Feyenoord maçına kadar hazır hale gelmesi bekleniyor.",
+      "text": "Sakatlığı süren Victor Osimhen'in sahalara ocak ayının ortasında, 19 Ocak'taki Feyenoord maçına kadar dönmesi bekleniyor.",
       "date": "2026-12-11",
       "source_url": "https://www.sporx.com/galatasaray-da-victor-osimhen-in-sahalara-donus-tarihi-belli-oldu-SXHBQ1186134SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Fanatik'e göre Amedspor, bu sezon 4 maçta 38 dakika süre alan Kazımcan Karataş'ı listesine aldı ve Galatasaray ile temasa geçmeye hazırlanıyor.",
-      "date": "2026-12-11",
-      "source_url": "https://www.sporx.com/amedspor-rotasini-galatasaray-a-cevirdi-hedef-kazimcan-karatas-SXHBQ1186192SXQ"
     },
     {
       "category": "Transfer",
@@ -267,13 +261,13 @@
     },
     {
       "category": "Kulüp",
-      "text": "AA'nın aktardığı UEFA verilerine göre Galatasaray'ın bu sezon Avrupa'dan elde edeceği gelirin, bir kısmı tahmin olmak üzere 38,5 milyon euro olması bekleniyor.",
+      "text": "UEFA verilerine göre Galatasaray'ın bu sezon Avrupa'dan elde edeceği gelirin, bir kısmı tahmin olmak üzere 38,5 milyon euro olması bekleniyor.",
       "date": "2026-12-11",
       "source_url": "https://www.sporx.com/uefa-dan-turk-takimlarina-96-milyon-euro-SXHBQ1186168SXQ"
     },
     {
       "category": "Yönetim",
-      "text": "Yönetim kurulu üyesi Niyazi Yelkencioğlu, Galatasaray Sportif AŞ yönetim kurulu üyeliğinden istifa etti ve kulüp durumu KAP'a bildirdi.",
+      "text": "Niyazi Yelkencioğlu, Galatasaray Sportif AŞ yönetim kurulu üyeliğinden istifa etti ve kulüp durumu KAP'a bildirdi.",
       "date": "2026-12-10",
       "source_url": "https://beinsports.com.tr/haber/galatasaray-yonetim-kurulunda-istifa-2"
     },
@@ -282,6 +276,12 @@
       "text": "Kulüp, AEK maçında kırmızı kart gören Barış Alper Yılmaz'ın 2 maçlık UEFA cezasının indirilmesi için başvuru yapacak.",
       "date": "2026-12-10",
       "source_url": "https://beinsports.com.tr/haber/galatasaray-uefaya-basvuru-yapacak-baris-alper-yilmaz-detayi"
+    },
+    {
+      "category": "Kulüp",
+      "text": "Galatasaray, RAMS Park zeminine yapılacak bakım nedeniyle 23 Aralık'taki Muşspor kupa maçının bir hafta öne çekilmesi için TFF'ye başvurdu; TFF'nin kararı henüz resmi olarak açıklanmadı.",
+      "date": "2026-12-08",
+      "source_url": "https://gazeteoksijen.com/spor/galatasaraydan-tffye-mus-maci-icin-zemin-basvurusu-298682"
     }
   ]
 }
