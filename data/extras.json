@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:13Z",
+  "updated": "2026-12-12T15:18Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -243,21 +243,21 @@
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Bugün oynanacak Eyüpspor deplasmanında Victor Osimhen ve Rafael Leão sakatlık, Davinson Sánchez ise kart cezası nedeniyle forma giyemeyecek.",
-      "date": "2026-12-11",
-      "source_url": "https://www.sporx.com/galatasaray-da-eyupspor-maci-oncesi-3-eksik-3-sinirda-SXHBQ1186159SXQ"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Sakatlığı süren Victor Osimhen'in sahalara ocak ayının ortasında, 19 Ocak'taki Feyenoord maçına kadar dönmesi bekleniyor.",
-      "date": "2026-12-11",
-      "source_url": "https://www.sporx.com/galatasaray-da-victor-osimhen-in-sahalara-donus-tarihi-belli-oldu-SXHBQ1186134SXQ"
+      "text": "Bu akşam oynanacak Eyüpspor deplasmanında Victor Osimhen ve Rafael Leão sakatlık, Davinson Sánchez ise sarı kart cezası nedeniyle kadroda yer almıyor.",
+      "date": "2026-12-12",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/12/eyupspor-galatasaray-mac-kadrosu-sakatlar-eksikler-ve-muhtemel-11ler"
     },
     {
       "category": "Transfer",
-      "text": "Fanatik'in iddiasına göre Galatasaray, Ankaragücü'nün 21 yaşındaki golcüsü Atakan Güner'i ara transfer gündemine aldı; Beşiktaş'ın da oyuncuyla ilgilendiği öne sürülüyor.",
+      "text": "Sporx'in haberine göre Galatasaray stoper için Lille'den Alexsandro'yu gündemine aldı, Fransız kulübünün 30 milyon euro istediği iddia ediliyor.",
+      "date": "2026-12-12",
+      "source_url": "https://www.sporx.com/galatasaray-da-stopere-alexsandro-plani-bonservisi-belli-oldu-SXHBQ1186225SXQ"
+    },
+    {
+      "category": "Sakatlık",
+      "text": "Sakatlığı süren Victor Osimhen'in sahalara ocak ortasında, 19 Ocak'taki Feyenoord maçına kadar dönmesi bekleniyor.",
       "date": "2026-12-11",
-      "source_url": "https://www.sporx.com/galatasaray-in-transfer-gundeminde-atakan-guner-var-besiktas-da-ilgileniyor-SXHBQ1186175SXQ"
+      "source_url": "https://www.sporx.com/galatasaray-da-victor-osimhen-in-sahalara-donus-tarihi-belli-oldu-SXHBQ1186134SXQ"
     },
     {
       "category": "Kulüp",
@@ -279,7 +279,7 @@
     },
     {
       "category": "Kulüp",
-      "text": "Galatasaray, RAMS Park zeminine yapılacak bakım nedeniyle 23 Aralık'taki Muşspor kupa maçının bir hafta öne çekilmesi için TFF'ye başvurdu; TFF'nin kararı henüz resmi olarak açıklanmadı.",
+      "text": "Galatasaray, RAMS Park zeminine yapılacak bakım nedeniyle 23 Aralık'taki Muşspor kupa maçının bir hafta öne çekilmesi için TFF'ye başvurdu; TFF'nin kararı henüz açıklanmadı.",
       "date": "2026-12-08",
       "source_url": "https://gazeteoksijen.com/spor/galatasaraydan-tffye-mus-maci-icin-zemin-basvurusu-298682"
     }
