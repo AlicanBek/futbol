@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:07Z",
+  "updated": "2026-12-13T15:15Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -243,21 +243,27 @@
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Okan Buruk, Eyüpspor'u 4-0 yendikleri maçın ardından Rafael Leão'nun antrenmanlara döndüğünü, Victor Osimhen'in de yakında döneceğini ancak kesin tarih veremeyeceğini söyledi.",
-      "date": "2026-12-12",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/okan-buruktan-eyupspor-maci-sonrasi-leao-ve-osimhen-aciklamasi-43412030"
+      "text": "Almanya'da tedavi gören Victor Osimhen İstanbul'a döndü; Okan Buruk, Rafael Leão'nun antrenmanlara döndüğünü ancak Osimhen için kesin tarih veremeyeceklerini söyledi.",
+      "date": "2026-12-13",
+      "source_url": "https://www.sporx.com/victor-osimhen-istanbul-a-dondu-SXHBQ1186407SXQ"
     },
     {
       "category": "Transfer",
-      "text": "Fotomaç'ın iddiasına göre Galatasaray, Teun Koopmeiners için Juventus ile yaklaşık 15 milyon euro bonservis üzerinden anlaşmayı hedefliyor, resmi bir görüşme açıklanmadı.",
-      "date": "2026-12-12",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/12/galatasaraydan-juventusun-yildizina-kanca-okan-buruk-cok-istiyor"
+      "text": "Sporx'in haberine göre Galatasaray, kiralık oynayan Lesley Ugochukwu'nun satın alma opsiyonu için Burnley'e yeni bir teklif yaptı, kulüpten resmi açıklama yok.",
+      "date": "2026-12-13",
+      "source_url": "https://www.sporx.com/galatasaray-dan-lesley-ugochukwu-icin-yeni-teklif-SXHBQ1186421SXQ"
     },
     {
-      "category": "Transfer",
-      "text": "Takvim'in haberine göre Galatasaray sol stoper için Lille'den Alexsandro'yu gündemine aldı, Fransız kulübünün 30 milyon euro istediği iddia ediliyor.",
+      "category": "Ceza",
+      "text": "TFF Tahkim Kurulu, Galatasaray'ın Beşiktaş derbisi sonrası aldığı toplam 950 bin TL'lik PFDK para cezalarına yaptığı itirazı reddetti.",
       "date": "2026-12-12",
-      "source_url": "https://takvim.com.tr/spor/galatasaray/2026/12/12/galatasaray-alexsandroyu-istiyor-transfer-icin-gabriel-sara-yolcu"
+      "source_url": "https://www.fanatik.com.tr/galatasaray/tahkim-kurulundan-galatasaraya-ret-2647842"
+    },
+    {
+      "category": "Yönetim",
+      "text": "Galatasaray Sportif AŞ başkan vekili Maruf Güneş, Osimhen'in devre arasında ayrılmayacağını, henüz bir teklif olmadığını ve Dušan Vlahović ile ilgilenmediklerini söyledi.",
+      "date": "2026-12-12",
+      "source_url": "https://www.sporx.com/galatasaray-dan-resmi-aciklama-osimhen-ve-vlahovic-SXHBQ1186347SXQ"
     },
     {
       "category": "Ceza",
@@ -276,12 +282,6 @@
       "text": "Başkan Dursun Özbek divan kurulunda kulübün toplam yükümlülüklerinin 737 milyon euro olduğunu açıkladı.",
       "date": "2026-12-09",
       "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/09/dursun-ozbekten-galatasarayin-mali-tablosuna-iliskin-aciklama-yukumluluklerimiz-737-milyon-euro"
-    },
-    {
-      "category": "Yönetim",
-      "text": "Dursun Özbek, AEK maçındaki hakem kararlarının açıkça taraflı olduğunu söyleyerek tepki gösterdi.",
-      "date": "2026-12-09",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/09/galatasaray-baskani-dursun-ozbekden-aek-maci-aciklamasi"
     }
   ]
 }
