@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T15:13Z",
+  "updated": "2026-12-14T22:27Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -243,6 +243,12 @@
   "gs_news": [
     {
       "category": "Transfer",
+      "text": "Sabah'ın haberine göre Burnley, Galatasaray'ın Lesley Ugochukwu'nun satın alma opsiyonundaki 18 maç şartının yeniden düzenlenmesi talebini reddetti; kulüpten resmi açıklama yok.",
+      "date": "2026-12-14",
+      "source_url": "https://www.sporx.com/galatasaray-in-ugochukwu-plani-suya-dustu-SXHBQ1186520SXQ"
+    },
+    {
+      "category": "Transfer",
       "text": "TRT Spor'un haberine göre Galatasaray devre arasında Kazımcan Karataş, Renato Nhaga, Arda Ünyay ve Eyüp Aydın'ı kiralık göndermeyi, Bitshiabu ile de erken ayrılmayı planlıyor; kulüpten resmi açıklama yok.",
       "date": "2026-12-14",
       "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-da-5-yolcu-dordu-kiralik-biri-erken-veda-SXHBQ1186536SXQ"
@@ -252,12 +258,6 @@
       "text": "Almanya'da tedavi gören Victor Osimhen İstanbul'a döndü; Okan Buruk, Rafael Leão'nun antrenmanlara döndüğünü ancak Osimhen için kesin tarih veremeyeceklerini söyledi.",
       "date": "2026-12-13",
       "source_url": "https://www.sporx.com/victor-osimhen-istanbul-a-dondu-SXHBQ1186407SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Sporx'in haberine göre Galatasaray, kiralık oynayan Lesley Ugochukwu'nun satın alma opsiyonu için Burnley'e yeni bir teklif yaptı, kulüpten resmi açıklama yok.",
-      "date": "2026-12-13",
-      "source_url": "https://www.sporx.com/galatasaray-dan-lesley-ugochukwu-icin-yeni-teklif-SXHBQ1186421SXQ"
     },
     {
       "category": "Ceza",
