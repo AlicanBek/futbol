@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:13Z",
+  "updated": "2026-12-14T09:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -242,6 +242,12 @@
   ],
   "gs_news": [
     {
+      "category": "Transfer",
+      "text": "TRT Spor'un haberine göre Galatasaray devre arasında Kazımcan Karataş, Renato Nhaga, Arda Ünyay ve Eyüp Aydın'ı kiralık göndermeyi, Bitshiabu ile de erken ayrılmayı planlıyor; kulüpten resmi açıklama yok.",
+      "date": "2026-12-14",
+      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-da-5-yolcu-dordu-kiralik-biri-erken-veda-SXHBQ1186536SXQ"
+    },
+    {
       "category": "Sakatlık",
       "text": "Almanya'da tedavi gören Victor Osimhen İstanbul'a döndü; Okan Buruk, Rafael Leão'nun antrenmanlara döndüğünü ancak Osimhen için kesin tarih veremeyeceklerini söyledi.",
       "date": "2026-12-13",
@@ -258,12 +264,6 @@
       "text": "TFF Tahkim Kurulu, Galatasaray'ın Beşiktaş derbisi sonrası aldığı toplam 950 bin TL'lik PFDK para cezalarına yaptığı itirazı reddetti.",
       "date": "2026-12-12",
       "source_url": "https://www.fanatik.com.tr/galatasaray/tahkim-kurulundan-galatasaraya-ret-2647842"
-    },
-    {
-      "category": "Yönetim",
-      "text": "Galatasaray Sportif AŞ başkan vekili Maruf Güneş, Osimhen'in devre arasında ayrılmayacağını, henüz bir teklif olmadığını ve Dušan Vlahović ile ilgilenmediklerini söyledi.",
-      "date": "2026-12-12",
-      "source_url": "https://www.sporx.com/galatasaray-dan-resmi-aciklama-osimhen-ve-vlahovic-SXHBQ1186347SXQ"
     },
     {
       "category": "Ceza",
