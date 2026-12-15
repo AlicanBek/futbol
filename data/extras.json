@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:27Z",
+  "updated": "2026-12-15T09:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -243,15 +243,21 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "Sabah'ın haberine göre Burnley, Galatasaray'ın Lesley Ugochukwu'nun satın alma opsiyonundaki 18 maç şartının yeniden düzenlenmesi talebini reddetti; kulüpten resmi açıklama yok.",
-      "date": "2026-12-14",
-      "source_url": "https://www.sporx.com/galatasaray-in-ugochukwu-plani-suya-dustu-SXHBQ1186520SXQ"
+      "text": "Sporx'un haberine göre Galatasaray, ocak ayında sahalara dönmesi beklenen Victor Osimhen için bir İngiliz kulübünden gelen teklifi geri çevirdi; kulüpten resmi açıklama yok.",
+      "date": "2026-12-15",
+      "source_url": "https://www.sporx.com/osimhen-e-teklif-var-gitmek-yok-SXHBQ1186673SXQ"
     },
     {
       "category": "Transfer",
-      "text": "TRT Spor'un haberine göre Galatasaray devre arasında Kazımcan Karataş, Renato Nhaga, Arda Ünyay ve Eyüp Aydın'ı kiralık göndermeyi, Bitshiabu ile de erken ayrılmayı planlıyor; kulüpten resmi açıklama yok.",
-      "date": "2026-12-14",
-      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-da-5-yolcu-dordu-kiralik-biri-erken-veda-SXHBQ1186536SXQ"
+      "text": "Basında çıkan haberlere göre Galatasaray devre arasında Renato Nhaga, Kazımcan Karataş ve Arda Ünyay'ı bonservisli teklifler yerine Süper Lig ekiplerine kiralamayı planlıyor; resmi açıklama yok.",
+      "date": "2026-12-15",
+      "source_url": "https://www.sporx.com/galatasaray-pismeye-gonderiyor-SXHBQ1186660SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Basında Leroy Sane'nin ayrılması halinde yerine Noa Lang ve Carlos Forbs'un adı geçiyor; bu iddialar için kulüpten resmi bir adım yok.",
+      "date": "2026-12-15",
+      "source_url": "https://www.sporx.com/noa-lang-geri-donus-icin-valizlerini-hazirladi-SXHBQ1186681SXQ"
     },
     {
       "category": "Sakatlık",
@@ -264,12 +270,6 @@
       "text": "TFF Tahkim Kurulu, Galatasaray'ın Beşiktaş derbisi sonrası aldığı toplam 950 bin TL'lik PFDK para cezalarına yaptığı itirazı reddetti.",
       "date": "2026-12-12",
       "source_url": "https://www.fanatik.com.tr/galatasaray/tahkim-kurulundan-galatasaraya-ret-2647842"
-    },
-    {
-      "category": "Ceza",
-      "text": "Galatasaray, AEK maçında kırmızı kart gören Barış Alper Yılmaz'ın 2 maçlık cezasının 1 maça indirilmesi için UEFA'ya başvurdu, karar henüz açıklanmadı.",
-      "date": "2026-12-10",
-      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-dan-uefa-ya-indirim-basvurusu-SXHBQ1186001SXQ"
     },
     {
       "category": "Yönetim",
