@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:13Z",
+  "updated": "2026-12-15T21:15Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -243,9 +243,15 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "Sporx'un haberine göre Galatasaray, ocak ayında sahalara dönmesi beklenen Victor Osimhen için bir İngiliz kulübünden gelen teklifi geri çevirdi; kulüpten resmi açıklama yok.",
+      "text": "Sabah'ın haberine göre Galatasaray, sakatlığından dönmesi beklenen Victor Osimhen için İngiltere ve İspanya'dan gelen teklifleri geri çevirdi; kulüpten resmi açıklama yok.",
       "date": "2026-12-15",
       "source_url": "https://www.sporx.com/osimhen-e-teklif-var-gitmek-yok-SXHBQ1186673SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "HT Spor'un haberine göre Galatasaray, Aleksey Batrakov'un serbest kalma bedelini 55 milyon eurodan en az 70 milyon euroya çıkarmayı planlıyor.",
+      "date": "2026-12-15",
+      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-batrakovun-yeni-serbest-kalma-bedeli-belirlendi-43415023"
     },
     {
       "category": "Transfer",
@@ -255,15 +261,9 @@
     },
     {
       "category": "Transfer",
-      "text": "Hürriyet'in aktardığına göre Galatasaray, Aleksey Batrakov'un serbest kalma bedelini en az 70 milyon euroya çıkarmayı planlıyor; resmi açıklama yok.",
+      "text": "Türkiye gazetesinin haberine göre Galatasaray, Renato Nhaga, Kazımcan Karataş ve Arda Ünyay'ı devre arasında Süper Lig kulüplerine kiralamayı planlıyor.",
       "date": "2026-12-15",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-batrakovun-yeni-serbest-kalma-bedeli-belirlendi-43415023"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Almanya'da tedavi gören Victor Osimhen İstanbul'a döndü; Okan Buruk, Rafael Leão'nun antrenmanlara döndüğünü ancak Osimhen için kesin tarih veremeyeceklerini söyledi.",
-      "date": "2026-12-13",
-      "source_url": "https://www.sporx.com/victor-osimhen-istanbul-a-dondu-SXHBQ1186407SXQ"
+      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-pismeye-gonderiyor-SXHBQ1186660SXQ"
     },
     {
       "category": "Ceza",
@@ -272,16 +272,16 @@
       "source_url": "https://www.fanatik.com.tr/galatasaray/tahkim-kurulundan-galatasaraya-ret-2647842"
     },
     {
+      "category": "Ceza",
+      "text": "Hürriyet'in haberine göre Galatasaray, AEK maçında kırmızı kart gören Barış Alper Yılmaz'ın beklenen 2 maçlık UEFA cezasının 1 maça indirilmesini talep edecek.",
+      "date": "2026-12-11",
+      "source_url": "https://www.hurriyet.com.tr/sporarena/baris-alper-yilmaz-icin-indirim-talebi-43409854"
+    },
+    {
       "category": "Yönetim",
       "text": "Niyazi Yelkencioğlu, Galatasaray Sportif AŞ yönetim kurulu üyeliğinden istifa etti ve kulüp durumu KAP'a bildirdi.",
       "date": "2026-12-10",
       "source_url": "https://beinsports.com.tr/haber/galatasaray-yonetim-kurulunda-istifa-2"
-    },
-    {
-      "category": "Kulüp",
-      "text": "Başkan Dursun Özbek divan kurulunda kulübün toplam yükümlülüklerinin 737 milyon euro olduğunu açıkladı.",
-      "date": "2026-12-09",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/09/dursun-ozbekten-galatasarayin-mali-tablosuna-iliskin-aciklama-yukumluluklerimiz-737-milyon-euro"
     }
   ]
 }
