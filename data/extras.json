@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T21:15Z",
+  "updated": "2026-12-16T09:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -242,46 +242,34 @@
   ],
   "gs_news": [
     {
-      "category": "Transfer",
-      "text": "Sabah'ın haberine göre Galatasaray, sakatlığından dönmesi beklenen Victor Osimhen için İngiltere ve İspanya'dan gelen teklifleri geri çevirdi; kulüpten resmi açıklama yok.",
-      "date": "2026-12-15",
-      "source_url": "https://www.sporx.com/osimhen-e-teklif-var-gitmek-yok-SXHBQ1186673SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "HT Spor'un haberine göre Galatasaray, Aleksey Batrakov'un serbest kalma bedelini 55 milyon eurodan en az 70 milyon euroya çıkarmayı planlıyor.",
-      "date": "2026-12-15",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-batrakovun-yeni-serbest-kalma-bedeli-belirlendi-43415023"
-    },
-    {
-      "category": "Transfer",
-      "text": "Fotomaç'ın haberine göre Galatasaray, sözleşmesi sezon sonunda bitecek Abdülkerim Bardakcı, İsmail Jakobs ve Jankat Yılmaz ile uzatma görüşmelerine başlayacak.",
-      "date": "2026-12-15",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/15/galatasarayda-sicak-gelisme-3-isim-imzayi-atiyor"
-    },
-    {
-      "category": "Transfer",
-      "text": "Türkiye gazetesinin haberine göre Galatasaray, Renato Nhaga, Kazımcan Karataş ve Arda Ünyay'ı devre arasında Süper Lig kulüplerine kiralamayı planlıyor.",
-      "date": "2026-12-15",
-      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-pismeye-gonderiyor-SXHBQ1186660SXQ"
-    },
-    {
-      "category": "Ceza",
-      "text": "TFF Tahkim Kurulu, Galatasaray'ın Beşiktaş derbisi sonrası aldığı toplam 950 bin TL'lik PFDK para cezalarına yaptığı itirazı reddetti.",
-      "date": "2026-12-12",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/tahkim-kurulundan-galatasaraya-ret-2647842"
-    },
-    {
-      "category": "Ceza",
-      "text": "Hürriyet'in haberine göre Galatasaray, AEK maçında kırmızı kart gören Barış Alper Yılmaz'ın beklenen 2 maçlık UEFA cezasının 1 maça indirilmesini talep edecek.",
-      "date": "2026-12-11",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/baris-alper-yilmaz-icin-indirim-talebi-43409854"
-    },
-    {
       "category": "Yönetim",
-      "text": "Niyazi Yelkencioğlu, Galatasaray Sportif AŞ yönetim kurulu üyeliğinden istifa etti ve kulüp durumu KAP'a bildirdi.",
-      "date": "2026-12-10",
-      "source_url": "https://beinsports.com.tr/haber/galatasaray-yonetim-kurulunda-istifa-2"
+      "text": "Başkan Dursun Özbek, Turkuvaz Medya Spor Zirvesi'nde hedeflerinin üst üste beşinci şampiyonluk olduğunu ve ara transfer döneminde takviye yapacaklarını söyledi.",
+      "date": "2026-12-16",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/16/hedefimiz-5-sampiyonluk"
+    },
+    {
+      "category": "Transfer",
+      "text": "Fotomaç'ın haberine göre Galatasaray, Lille'in Brezilyalı stoperi Alexsandro için girişim başlattı; Lille'in 20 milyon euro istediği, Galatasaray'ın 15 milyon euroya indirmek istediği yazıldı.",
+      "date": "2026-12-16",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/16/galatasaray-brezilyali-stoperin-pesinde-iste-ilk-ara-transfer-hamlesi"
+    },
+    {
+      "category": "Transfer",
+      "text": "Fanatik'in haberine göre Galatasaray, sözleşmesi sezon sonunda bitecek Abdülkerim Bardakcı'ya maaş zammıyla 2+1 yıllık yeni sözleşme hazırlıyor.",
+      "date": "2026-12-16",
+      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-son-karar-verildi-3-yillik-imza-43415682"
+    },
+    {
+      "category": "Transfer",
+      "text": "Milliyet'in haberine göre Galatasaray, Ismail Jakobs'un 5 milyon euroluk serbest kalma maddesini devre dışı bırakmak için ona 1 yıllık zamlı sözleşme teklif edecek.",
+      "date": "2026-12-16",
+      "source_url": "https://www.sozcu.com.tr/yildiz-oyuncunun-serbest-kalma-maddesi-galatasarayi-endiselendirdi-yonetim-aninda-harekete-gecti-p390021"
+    },
+    {
+      "category": "Transfer",
+      "text": "Fotomaç'ın haberine göre Galatasaray, Avrupa'dan talipleri olan ve sözleşmesi 2028'e kadar süren Barış Alper Yılmaz için zamlı yeni sözleşme hazırlığında.",
+      "date": "2026-12-16",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/16/galatasaraydan-baris-alper-yilmaz-karari-transferi"
     }
   ]
 }
