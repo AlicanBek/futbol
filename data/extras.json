@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:14Z",
+  "updated": "2026-12-16T15:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -249,21 +249,33 @@
     },
     {
       "category": "Transfer",
+      "text": "Fotomaç, Arjantin basınına dayanarak Galatasaray'ın River Plate'in stoperi Lautaro Rivero için girişimde bulunduğunu, River'ın yaklaşık 10 milyon euro istediğini yazdı.",
+      "date": "2026-12-16",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/16/galatasaray-o-transferi-bitiriyor-resmi-teklif"
+    },
+    {
+      "category": "Transfer",
       "text": "Fotomaç'ın haberine göre Galatasaray, Lille'in Brezilyalı stoperi Alexsandro için girişim başlattı; Lille'in 20 milyon euro istediği, Galatasaray'ın 15 milyon euroya indirmek istediği yazıldı.",
       "date": "2026-12-16",
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/16/galatasaray-brezilyali-stoperin-pesinde-iste-ilk-ara-transfer-hamlesi"
     },
     {
       "category": "Transfer",
-      "text": "Fanatik'in haberine göre Galatasaray, sözleşmesi sezon sonunda bitecek Abdülkerim Bardakcı'ya maaş zammıyla 2+1 yıllık yeni sözleşme hazırlıyor.",
+      "text": "HT Spor'un haberine göre Galatasaray'ın göndermek istediği İlkay Gündoğan, Kaan Ayhan, Leroy Sane ve El Chadaille Bitshiabu mevcut şartlarda ayrılığa sıcak bakmıyor.",
       "date": "2026-12-16",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-son-karar-verildi-3-yillik-imza-43415682"
+      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-transfer-cikmazi-4-futbolcu-ayrilmak-istemiyor-43415895"
     },
     {
       "category": "Transfer",
-      "text": "Milliyet'in haberine göre Galatasaray, Ismail Jakobs'un 5 milyon euroluk serbest kalma maddesini devre dışı bırakmak için ona 1 yıllık zamlı sözleşme teklif edecek.",
+      "text": "Fotomaç'ın haberine göre Galatasaray, Aleksey Batrakov'un maaşına zam yaparak 55 milyon euroluk serbest kalma bedelini 70 milyon euroya çıkarmayı planlıyor.",
       "date": "2026-12-16",
-      "source_url": "https://www.sozcu.com.tr/yildiz-oyuncunun-serbest-kalma-maddesi-galatasarayi-endiselendirdi-yonetim-aninda-harekete-gecti-p390021"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/16/revize-edilecek"
+    },
+    {
+      "category": "Transfer",
+      "text": "Fanatik'in haberine göre Galatasaray, sözleşmesi sezon sonunda bitecek Abdülkerim Bardakcı'ya maaş zammıyla 2+1 yıllık yeni sözleşme hazırlıyor.",
+      "date": "2026-12-16",
+      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-son-karar-verildi-3-yillik-imza-43415682"
     },
     {
       "category": "Transfer",
