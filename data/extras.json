@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:04Z",
+  "updated": "2026-12-18T15:13Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -243,33 +243,21 @@
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Tedavileri süren Victor Osimhen ve Rafael Leao yarınki Alanyaspor maçında forma giymeyecek, Barış Alper Yılmaz ile Roland Sallai ise sarı kart sınırında.",
+      "text": "Sakatlıkları süren Victor Osimhen ve Rafael Leao, yarın RAMS Park'ta oynanacak Alanyaspor maçında forma giyemeyecek.",
       "date": "2026-12-18",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-alanyaspor-macinda-2-yildiz-yok-2-yildiz-sinirda-2648576"
+      "source_url": "https://www.sabah.com.tr/spor/futbol/2026/12/18/galatasaray-super-ligde-alanyasporu-agirlayacak"
     },
     {
       "category": "Transfer",
-      "text": "Fanatik'in haberine göre yönetim, Barış Alper Yılmaz ve Yunus Akgün'ün menajerlerine devre arasında teklif getirmemelerini, iki oyuncunun takımda kalacağını iletti.",
+      "text": "Haberlere göre yönetim, Barış Alper Yılmaz ve Yunus Akgün için menajerlere devre arasında teklif getirmemelerini iletti; kulüpten resmi açıklama yok.",
       "date": "2026-12-18",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraydan-baris-ve-yunusa-yasak-baskan-ozbek-menajerlerine-haber-saldi-2648546"
+      "source_url": "https://www.cnnturk.com/spor/futbol/galatasaraydan-menajerlere-uyari-baris-alper-ve-yunus-akgune-yasak-3508742"
     },
     {
       "category": "Transfer",
-      "text": "Fanatik'in haberine göre Galatasaray, Ajax'tan Youri Baas'ı opsiyonlu kiralamak istiyor ancak Ajax kiralamaya sıcak bakmıyor ve yaklaşık 30 milyon euro bekliyor.",
-      "date": "2026-12-18",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasaraydan-u23-kontenjani-icin-transfer-atagi-sol-stopere-youri-baas-2648545"
-    },
-    {
-      "category": "Transfer",
-      "text": "Fanatik'in haberine göre Everton'ın ilgilendiği Gabriel Sara için yönetim 30 milyon euronun altındaki teklifleri değerlendirmeyecek.",
+      "text": "Haberlere göre Everton'ın ilgilendiği Gabriel Sara için yönetim 30 milyon euronun altındaki teklifleri değerlendirmeyecek.",
       "date": "2026-12-17",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/gabriel-sara-premier-lige-mi-gidiyor-transferde-surpriz-gelisme-2648533"
-    },
-    {
-      "category": "Transfer",
-      "text": "İtalyan gazeteci Matteo Moretto'ya göre Galatasaray ve Beşiktaş, Sevilla'nın stoperi Kike Salas'ın temsilcisiyle temas kurdu ancak henüz resmi teklif yapılmadı.",
-      "date": "2026-12-17",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/besiktas-ve-galatasaraydan-stoper-operasyonu-kike-salas-icin-ilk-temas-kuruldu-2648517"
+      "source_url": "https://www.milliyet.com.tr/skorer/premier-ligden-gabriel-saraya-talip-galatasaray-bonservisini-belirledi-7723930"
     },
     {
       "category": "Yönetim",
@@ -279,7 +267,7 @@
     },
     {
       "category": "Kulüp",
-      "text": "Fanatik'in haberine göre yönetim, sözleşmesi sezon sonunda bitecek kaptan Abdülkerim Bardakcı'ya zamlı 2+1 yıllık yeni sözleşme teklif etmeye hazırlanıyor.",
+      "text": "Haberlere göre yönetim, sözleşmesi sezon sonunda bitecek kaptan Abdülkerim Bardakcı'ya zamlı yeni sözleşme teklif etmeye hazırlanıyor; henüz resmi imza yok.",
       "date": "2026-12-16",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayda-kaptan-abdulkerim-bardakciya-yeni-sozlesme-karari-2648323"
     }
