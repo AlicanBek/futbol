@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:10Z",
+  "updated": "2026-12-18T09:04Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -242,40 +242,40 @@
   ],
   "gs_news": [
     {
+      "category": "Sakatlık",
+      "text": "Tedavileri süren Victor Osimhen ve Rafael Leao yarınki Alanyaspor maçında forma giymeyecek, Barış Alper Yılmaz ile Roland Sallai ise sarı kart sınırında.",
+      "date": "2026-12-18",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-alanyaspor-macinda-2-yildiz-yok-2-yildiz-sinirda-2648576"
+    },
+    {
+      "category": "Transfer",
+      "text": "Fanatik'in haberine göre yönetim, Barış Alper Yılmaz ve Yunus Akgün'ün menajerlerine devre arasında teklif getirmemelerini, iki oyuncunun takımda kalacağını iletti.",
+      "date": "2026-12-18",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraydan-baris-ve-yunusa-yasak-baskan-ozbek-menajerlerine-haber-saldi-2648546"
+    },
+    {
+      "category": "Transfer",
+      "text": "Fanatik'in haberine göre Galatasaray, Ajax'tan Youri Baas'ı opsiyonlu kiralamak istiyor ancak Ajax kiralamaya sıcak bakmıyor ve yaklaşık 30 milyon euro bekliyor.",
+      "date": "2026-12-18",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasaraydan-u23-kontenjani-icin-transfer-atagi-sol-stopere-youri-baas-2648545"
+    },
+    {
+      "category": "Transfer",
+      "text": "Fanatik'in haberine göre Everton'ın ilgilendiği Gabriel Sara için yönetim 30 milyon euronun altındaki teklifleri değerlendirmeyecek.",
+      "date": "2026-12-17",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/gabriel-sara-premier-lige-mi-gidiyor-transferde-surpriz-gelisme-2648533"
+    },
+    {
+      "category": "Transfer",
+      "text": "İtalyan gazeteci Matteo Moretto'ya göre Galatasaray ve Beşiktaş, Sevilla'nın stoperi Kike Salas'ın temsilcisiyle temas kurdu ancak henüz resmi teklif yapılmadı.",
+      "date": "2026-12-17",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/besiktas-ve-galatasaraydan-stoper-operasyonu-kike-salas-icin-ilk-temas-kuruldu-2648517"
+    },
+    {
       "category": "Yönetim",
       "text": "Erken seçim iddialarının ardından Adnan Polat, Metin Öztürk ve Abdürrahim Albayrak seçim hazırlığında olmadıklarını söyleyerek Başkan Dursun Özbek'e destek verdi.",
       "date": "2026-12-17",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-secim-iddialarina-nokta-uc-onemli-isimden-dursun-ozbeke-destek-2648440"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Ortopedi uzmanı Prof. Dr. Mehmet Erdil, Victor Osimhen'in yeniden ameliyata ihtiyacı olmadığını ve devre arasından sonra güçlü döneceğini düşündüğünü söyledi.",
-      "date": "2026-12-17",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-osimhen-ve-galatasaray-taraftarini-rahatlatan-aciklama-geldi-her-sey-yolunda-2648438"
-    },
-    {
-      "category": "Transfer",
-      "text": "Fotomaç'ın haberine göre Okan Buruk ara transfer için yönetimden iki takviye istedi ve listenin başına orta sahayı yazdı.",
-      "date": "2026-12-17",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/17/galatasarayda-kritik-zirve-yonetimden-2-transfer-talep-etti"
-    },
-    {
-      "category": "Transfer",
-      "text": "Fotomaç'ın haberine göre Galatasaray, sözleşmesi sezon sonunda bitecek Jankat Yılmaz ile büyük ölçüde anlaştı ve imzaların yakında atılması bekleniyor.",
-      "date": "2026-12-17",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/17/galatasarayda-anlasma-tamam-takimda-kalacak"
-    },
-    {
-      "category": "Transfer",
-      "text": "Fotomaç'ın haberine göre Galatasaray'da İlkay Gündoğan ile yolların ayrılması için bir plan hazırlanıyor.",
-      "date": "2026-12-17",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/17/galatasarayda-ilkay-gundogan-defteri-kapaniyor-iste-ayrilik-plani"
-    },
-    {
-      "category": "Transfer",
-      "text": "Takvim'e dayanan habere göre yönetim, Premier Lig kulüplerinin ilgilendiği Gabriel Sara için 30 milyon euronun altındaki teklifleri değerlendirmeyecek.",
-      "date": "2026-12-17",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/17/galatasaraydan-flas-gabriel-sara-karari-dev-bonservis"
     },
     {
       "category": "Kulüp",
