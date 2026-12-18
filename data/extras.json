@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:13Z",
+  "updated": "2026-12-18T21:30Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -202,7 +202,7 @@
       "round": "5. tur",
       "home": "Galatasaray",
       "away": "Muşspor",
-      "tr": "",
+      "tr": "ATV",
       "pt": "",
       "hs": "",
       "as": "",
@@ -246,6 +246,18 @@
       "text": "Sakatlıkları süren Victor Osimhen ve Rafael Leao, yarın RAMS Park'ta oynanacak Alanyaspor maçında forma giyemeyecek.",
       "date": "2026-12-18",
       "source_url": "https://www.sabah.com.tr/spor/futbol/2026/12/18/galatasaray-super-ligde-alanyasporu-agirlayacak"
+    },
+    {
+      "category": "Transfer",
+      "text": "Haberlere göre Wolfsburg ve Schalke 04, devre arasında ayrılmaya en yakın isim olarak görülen Kaan Ayhan ile ilgileniyor; resmi bir teklif açıklanmadı.",
+      "date": "2026-12-18",
+      "source_url": "https://www.haberturk.com/spor/galatasaray-da-ayrilik-gelismesi-kaan-ayhan-icin-wolfsburg-ve-schalke-04-devreye-girdi-3935951"
+    },
+    {
+      "category": "Transfer",
+      "text": "Haberlere göre yönetim devre arası için sol stoper arıyor ve Ajax'tan Youri Baas ile Villarreal'den Logan Costa'nın kulüpleriyle temas kurdu.",
+      "date": "2026-12-18",
+      "source_url": "https://fotomac.com.tr/galatasaray/2026/12/18/galatasarayda-stopere-cifte-aday-temasa-gecildi"
     },
     {
       "category": "Transfer",
