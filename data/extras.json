@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:30Z",
+  "updated": "2026-12-19T10:15Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -243,15 +243,27 @@
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Sakatlıkları süren Victor Osimhen ve Rafael Leao, yarın RAMS Park'ta oynanacak Alanyaspor maçında forma giyemeyecek.",
+      "text": "Kasımda dizinden ameliyat olan Victor Osimhen ile Rafael Leao bugünkü Alanyaspor maçında forma giyemeyecek; Osimhen'in ocakta dönmesi bekleniyor ama kesin tarih açıklanmadı.",
+      "date": "2026-12-19",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/19/osimhen-alanyaspor-macinda-oynayacak-mi-kadroda-var-mi"
+    },
+    {
+      "category": "Ceza",
+      "text": "PFDK, Eyüpspor deplasmanındaki çirkin tezahüratlar nedeniyle Galatasaray'a 800 bin TL para cezası verdi ve bir sonraki deplasman maçı için bilet blokesi uyguladı.",
       "date": "2026-12-18",
-      "source_url": "https://www.sabah.com.tr/spor/futbol/2026/12/18/galatasaray-super-ligde-alanyasporu-agirlayacak"
+      "source_url": "https://www.haberler.com/spor/pfdkdan-besiktas-fenerbahce-galatasaray-ve-20539442-haberi/"
+    },
+    {
+      "category": "Yönetim",
+      "text": "Haberlere göre Başkan Dursun Özbek, yönetimde nakit sıkıntısı gerekçesiyle transferin durdurulması önerisine karşı çıktı ve Barış Alper Yılmaz ile Yunus Akgün için menajerlere teklif getirilmemesini iletti; kulüpten resmi açıklama yok.",
+      "date": "2026-12-18",
+      "source_url": "https://www.cnnturk.com/spor/futbol/galatasaraydan-menajerlere-uyari-baris-alper-ve-yunus-akgune-yasak-3508742"
     },
     {
       "category": "Transfer",
-      "text": "Haberlere göre Wolfsburg ve Schalke 04, devre arasında ayrılmaya en yakın isim olarak görülen Kaan Ayhan ile ilgileniyor; resmi bir teklif açıklanmadı.",
-      "date": "2026-12-18",
-      "source_url": "https://www.haberturk.com/spor/galatasaray-da-ayrilik-gelismesi-kaan-ayhan-icin-wolfsburg-ve-schalke-04-devreye-girdi-3935951"
+      "text": "Yorumcu Volkan Kılıç'ın aktardığına göre Galatasaray'ın ocak listesinde Alexsandro, Zeze, Yusuf Akçiçek ve Kislyak bulunuyor; resmi bir görüşme açıklanmadı.",
+      "date": "2026-12-19",
+      "source_url": "https://yenisafak.com/spor/fenerbahceden-22-milyon-euroya-ayrilmisti-galatasaray-aliyor-4884136"
     },
     {
       "category": "Transfer",
@@ -261,27 +273,15 @@
     },
     {
       "category": "Transfer",
-      "text": "Haberlere göre yönetim, Barış Alper Yılmaz ve Yunus Akgün için menajerlere devre arasında teklif getirmemelerini iletti; kulüpten resmi açıklama yok.",
+      "text": "Haberlere göre Wolfsburg ve Schalke 04, devre arasında ayrılmaya en yakın isim olarak görülen Kaan Ayhan ile ilgileniyor; resmi bir teklif açıklanmadı.",
       "date": "2026-12-18",
-      "source_url": "https://www.cnnturk.com/spor/futbol/galatasaraydan-menajerlere-uyari-baris-alper-ve-yunus-akgune-yasak-3508742"
-    },
-    {
-      "category": "Transfer",
-      "text": "Haberlere göre Everton'ın ilgilendiği Gabriel Sara için yönetim 30 milyon euronun altındaki teklifleri değerlendirmeyecek.",
-      "date": "2026-12-17",
-      "source_url": "https://www.milliyet.com.tr/skorer/premier-ligden-gabriel-saraya-talip-galatasaray-bonservisini-belirledi-7723930"
+      "source_url": "https://www.haberturk.com/spor/galatasaray-da-ayrilik-gelismesi-kaan-ayhan-icin-wolfsburg-ve-schalke-04-devreye-girdi-3935951"
     },
     {
       "category": "Yönetim",
       "text": "Erken seçim iddialarının ardından Adnan Polat, Metin Öztürk ve Abdürrahim Albayrak seçim hazırlığında olmadıklarını söyleyerek Başkan Dursun Özbek'e destek verdi.",
       "date": "2026-12-17",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-secim-iddialarina-nokta-uc-onemli-isimden-dursun-ozbeke-destek-2648440"
-    },
-    {
-      "category": "Kulüp",
-      "text": "Haberlere göre yönetim, sözleşmesi sezon sonunda bitecek kaptan Abdülkerim Bardakcı'ya zamlı yeni sözleşme teklif etmeye hazırlanıyor; henüz resmi imza yok.",
-      "date": "2026-12-16",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayda-kaptan-abdulkerim-bardakciya-yeni-sozlesme-karari-2648323"
     }
   ]
 }
