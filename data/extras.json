@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:18Z",
+  "updated": "2026-12-20T09:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -187,7 +187,7 @@
       "round": "5. tur",
       "home": "Fenerbahçe",
       "away": "Erzincan Futbol Yatırımları",
-      "tr": "",
+      "tr": "ATV",
       "pt": "",
       "hs": "",
       "as": "",
@@ -217,7 +217,7 @@
       "round": "5. tur",
       "home": "Trabzonspor",
       "away": "Sebatspor",
-      "tr": "",
+      "tr": "A Spor",
       "pt": "",
       "hs": "",
       "as": "",
@@ -232,7 +232,7 @@
       "round": "5. tur",
       "home": "Beşiktaş",
       "away": "Eskişehirspor",
-      "tr": "",
+      "tr": "ATV",
       "pt": "",
       "hs": "",
       "as": "",
@@ -241,6 +241,12 @@
     }
   ],
   "gs_news": [
+    {
+      "category": "Transfer",
+      "text": "Sabah'ın haberine göre Galatasaray ocak için Manchester United kaptanı Bruno Fernandes'i yeniden gündemine aldı; oyuncunun 65 milyon euroluk serbest kalma maddesi bulunuyor ve kulüplerden resmi bir açıklama yok.",
+      "date": "2026-12-20",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/20/galatasaraydan-bruno-fernandes-operasyonu-bu-hamle-cok-konusulur"
+    },
     {
       "category": "Sakatlık",
       "text": "Okan Buruk, 1-1 biten Alanyaspor maçında Lucas Torreira'nın sakatlandığını söyledi; sakatlığın ciddiyeti ve süresi açıklanmadı.",
@@ -261,15 +267,9 @@
     },
     {
       "category": "Sakatlık",
-      "text": "Uzun süredir sakat olan Victor Osimhen Kemerburgaz'da bireysel çalışmalara başladı; hedefin 19 Ocak'taki Feyenoord maçında dönmesi olduğu yazıldı.",
+      "text": "7 Kasım'da dizinden ameliyat olan Victor Osimhen'i Almanya'da muayene eden doktorun ameliyatın başarılı olduğunu ve dizinde şu an sorun bulunmadığını söylediği yazıldı; dönüş tarihi resmi olarak açıklanmadı.",
       "date": "2026-12-19",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/19/osimhen-mujdesi"
-    },
-    {
-      "category": "Transfer",
-      "text": "Haberlere göre Galatasaray ocakta Stuttgart'tan Bilal El Khannouss için harekete geçmeyi planlıyor ve Stuttgart'ın 30-40 milyon euro bonservis istemesi bekleniyor; resmi bir görüşme açıklanmadı.",
-      "date": "2026-12-19",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/19/galatasarayda-hedef-yeniden-el-khannouss-stuttgartin-bonservis-talebi"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/19/victor-osimhenden-galatasaraya-mujdeli-haber-almanyadaki-doktoru-acikladi"
     },
     {
       "category": "Ceza",
