@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:14Z",
+  "updated": "2026-12-21T21:17Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -243,15 +243,21 @@
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "7 Kasım'daki Amedspor maçında sakatlanan Rafael Leao'nun ocak ayından itibaren yeniden hazır olması bekleniyor; kulüpten resmi bir dönüş tarihi açıklanmadı.",
+      "text": "7 Kasım'daki Amedspor maçında arka adalesinde ciddi zorlanma ve kanama tespit edilen Rafael Leao'nun ocak ayından itibaren hazır olması bekleniyor; sağlık ekibi dönüşü aceleye getirmiyor.",
       "date": "2026-12-21",
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/galatasarayda-leao-sevinci-donus-tarihi-belli-oldu"
     },
     {
       "category": "Kulüp",
-      "text": "Eylül başındaki yenileme beklenen sonucu vermeyince RAMS Park'ın zemini İtalya'dan getirilen çimlerle yeniden değiştiriliyor; Muşspor kupa maçı Esenler Erokspor Stadyumu'nda oynanacak.",
+      "text": "RAMS Park'ın zemini Alanyaspor maçının ardından tamamen sökülerek yenileniyor; bu nedenle 23 Aralık'taki Muşspor kupa maçı Esenler Erokspor Stadyumu'nda oynanacak.",
       "date": "2026-12-21",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/zemin-degisiyor"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/rams-parkin-zemini-havadan-goruntulendi-iste-yenileme-calismalari"
+    },
+    {
+      "category": "Yönetim",
+      "text": "Başkan Dursun Özbek, Gazze konulu basın toplantısında kulübün bu amaçla düzenlenecek her türlü etkinliğe katkı vereceğini söyledi.",
+      "date": "2026-12-21",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/dursun-ozbekten-gazze-mesaji-her-turlu-aktiviteye-katki-verecegiz-2648971"
     },
     {
       "category": "Transfer",
@@ -266,14 +272,8 @@
       "source_url": "https://www.takvim.com.tr/spor/galatasaray/2026/12/19/galatasarayin-yildizi-sakatlandi-maca-devam-edemedi"
     },
     {
-      "category": "Sakatlık",
-      "text": "Okan Buruk, kas ağrısı yaşayan Mario Lemina'nın yeni yılın ilk maçlarına yetişip yetişmeyeceğinin devre arasından sonra belli olacağını söyledi.",
-      "date": "2026-12-19",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/19/okan-buruktan-alanyaspor-maci-oncesi-lemina-aciklamasi-sakatligi-nedeniyle-yok"
-    },
-    {
       "category": "Ceza",
-      "text": "Alanyaspor maçında sarı kart gören Roland Sallai kart sınırına ulaştı ve 17. haftadaki Gaziantep FK deplasmanında forma giyemeyecek.",
+      "text": "Alanyaspor maçında sarı kart gören Roland Sallai kart sınırına ulaştı ve 15 Ocak'taki Gaziantep FK deplasmanında forma giyemeyecek.",
       "date": "2026-12-19",
       "source_url": "https://www.haberler.com/spor/galatasaraya-kotu-haber-cezali-duruma-dustu-20542507-haberi/"
     },
