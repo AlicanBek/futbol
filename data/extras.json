@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T09:15Z",
+  "updated": "2026-12-21T15:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -242,22 +242,22 @@
   ],
   "gs_news": [
     {
+      "category": "Sakatlık",
+      "text": "7 Kasım'daki Amedspor maçında sakatlanan Rafael Leao'nun ocak ayından itibaren yeniden hazır olması bekleniyor; kulüpten resmi bir dönüş tarihi açıklanmadı.",
+      "date": "2026-12-21",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/galatasarayda-leao-sevinci-donus-tarihi-belli-oldu"
+    },
+    {
       "category": "Kulüp",
-      "text": "Eylül başındaki yenileme beklenen sonucu vermeyince RAMS Park'ın zemini İtalya'dan getirilen çimlerle yeniden değiştiriliyor; Muşspor kupa maçı Esenler Erokspor Stadyumu'nda oynanacak ve zeminin ligin ikinci yarısına hazır olması hedefleniyor.",
+      "text": "Eylül başındaki yenileme beklenen sonucu vermeyince RAMS Park'ın zemini İtalya'dan getirilen çimlerle yeniden değiştiriliyor; Muşspor kupa maçı Esenler Erokspor Stadyumu'nda oynanacak.",
       "date": "2026-12-21",
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/zemin-degisiyor"
     },
     {
       "category": "Transfer",
-      "text": "Fotomaç'a göre Osimhen'in yokluğunda santrfor sıkıntısı yaşayan Galatasaray'da yönetim ara transferde golcü almak için harekete geçti; somut bir isim açıklanmadı.",
+      "text": "Fotomaç'a göre Osimhen'in sakatlığı ve hücumdaki verim düşüşü nedeniyle yönetim ara transferde bir golcü almak için çalışıyor; somut bir isim açıklanmadı.",
       "date": "2026-12-21",
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/galatasarayda-golcu-alarmi-yonetim-harekete-gecti"
-    },
-    {
-      "category": "Transfer",
-      "text": "Fotomaç'ın aktardığı iddiaya göre bir Alman kulübü Leroy Sane'yi devre arasında kiralamak istiyor; kulüplerden resmi bir açıklama yok.",
-      "date": "2026-12-21",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/leroy-sanenin-yeni-adresi-belli-oldu-alman-devi-kiralik-istiyor"
     },
     {
       "category": "Sakatlık",
