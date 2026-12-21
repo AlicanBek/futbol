@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:45Z",
+  "updated": "2026-12-21T09:15Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -243,39 +243,39 @@
   "gs_news": [
     {
       "category": "Kulüp",
-      "text": "Eylül başındaki yenileme beklenen verimi vermeyince RAMS Park'ın zemini İtalya'dan getirilen çimlerle yeniden değiştiriliyor; Galatasaray 23 Aralık'taki Muşspor kupa maçını Esenler Erokspor Stadyumu'nda oynayacak.",
+      "text": "Eylül başındaki yenileme beklenen sonucu vermeyince RAMS Park'ın zemini İtalya'dan getirilen çimlerle yeniden değiştiriliyor; Muşspor kupa maçı Esenler Erokspor Stadyumu'nda oynanacak ve zeminin ligin ikinci yarısına hazır olması hedefleniyor.",
       "date": "2026-12-21",
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/zemin-degisiyor"
     },
     {
       "category": "Transfer",
-      "text": "Fotomaç'a göre Osimhen'in sakatlığıyla santrfor hattı zayıflayan Galatasaray'da yönetim ara transfer döneminde öncelikle forvet almak için harekete geçti; somut bir isim açıklanmadı.",
+      "text": "Fotomaç'a göre Osimhen'in yokluğunda santrfor sıkıntısı yaşayan Galatasaray'da yönetim ara transferde golcü almak için harekete geçti; somut bir isim açıklanmadı.",
       "date": "2026-12-21",
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/galatasarayda-golcu-alarmi-yonetim-harekete-gecti"
     },
     {
       "category": "Transfer",
-      "text": "Takvim'in iddiasına göre Borussia Dortmund, bu sezon çoğunlukla yedek kalan Leroy Sane'yi devre arasında kiralamak istiyor; kulüplerden resmi bir açıklama yok.",
+      "text": "Fotomaç'ın aktardığı iddiaya göre bir Alman kulübü Leroy Sane'yi devre arasında kiralamak istiyor; kulüplerden resmi bir açıklama yok.",
       "date": "2026-12-21",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/21/transfer-haberi-galatasaraya-leroy-sane-piyangosu"
-    },
-    {
-      "category": "Transfer",
-      "text": "Sabah'ın haberine göre Galatasaray ocak için Manchester United kaptanı Bruno Fernandes'i yeniden gündemine aldı; kulüplerden resmi bir açıklama yok.",
-      "date": "2026-12-20",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/20/galatasaraydan-bruno-fernandes-operasyonu-bu-hamle-cok-konusulur"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/leroy-sanenin-yeni-adresi-belli-oldu-alman-devi-kiralik-istiyor"
     },
     {
       "category": "Sakatlık",
-      "text": "Lucas Torreira 1-1 biten Alanyaspor maçında sakatlanarak 84. dakikada oyundan çıktı; sakatlığın ciddiyeti ve süresi açıklanmadı.",
+      "text": "Alanyaspor'a karşı Galatasaray'ın golünü atan Lucas Torreira 84. dakikada sakatlanarak oyundan çıktı; sakatlığın türü ve süresi açıklanmadı.",
       "date": "2026-12-19",
       "source_url": "https://www.takvim.com.tr/spor/galatasaray/2026/12/19/galatasarayin-yildizi-sakatlandi-maca-devam-edemedi"
     },
     {
       "category": "Sakatlık",
-      "text": "Baldırında ağrı olan Mario Lemina'nın Muşspor kupa maçında da oynamayacağı, yeni yılın ilk maçlarına yetişip yetişmeyeceğinin ara sonrası belli olacağı açıklandı.",
+      "text": "Okan Buruk, kas ağrısı yaşayan Mario Lemina'nın yeni yılın ilk maçlarına yetişip yetişmeyeceğinin devre arasından sonra belli olacağını söyledi.",
       "date": "2026-12-19",
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/19/okan-buruktan-alanyaspor-maci-oncesi-lemina-aciklamasi-sakatligi-nedeniyle-yok"
+    },
+    {
+      "category": "Ceza",
+      "text": "Alanyaspor maçında sarı kart gören Roland Sallai kart sınırına ulaştı ve 17. haftadaki Gaziantep FK deplasmanında forma giyemeyecek.",
+      "date": "2026-12-19",
+      "source_url": "https://www.haberler.com/spor/galatasaraya-kotu-haber-cezali-duruma-dustu-20542507-haberi/"
     },
     {
       "category": "Ceza",
