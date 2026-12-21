@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:13Z",
+  "updated": "2026-12-21T08:45Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -243,9 +243,21 @@
   "gs_news": [
     {
       "category": "Kulüp",
-      "text": "RAMS Park'taki zemin yenileme çalışmaları nedeniyle Galatasaray'ın 23 Aralık'taki Muşspor kupa maçı Esenler Erokspor Stadyumu'nda oynanacak; takım hazırlıklara başladı.",
-      "date": "2026-12-20",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/20/galatasaray-musspor-macinin-hazirliklarina-basladi"
+      "text": "Eylül başındaki yenileme beklenen verimi vermeyince RAMS Park'ın zemini İtalya'dan getirilen çimlerle yeniden değiştiriliyor; Galatasaray 23 Aralık'taki Muşspor kupa maçını Esenler Erokspor Stadyumu'nda oynayacak.",
+      "date": "2026-12-21",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/zemin-degisiyor"
+    },
+    {
+      "category": "Transfer",
+      "text": "Fotomaç'a göre Osimhen'in sakatlığıyla santrfor hattı zayıflayan Galatasaray'da yönetim ara transfer döneminde öncelikle forvet almak için harekete geçti; somut bir isim açıklanmadı.",
+      "date": "2026-12-21",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/galatasarayda-golcu-alarmi-yonetim-harekete-gecti"
+    },
+    {
+      "category": "Transfer",
+      "text": "Takvim'in iddiasına göre Borussia Dortmund, bu sezon çoğunlukla yedek kalan Leroy Sane'yi devre arasında kiralamak istiyor; kulüplerden resmi bir açıklama yok.",
+      "date": "2026-12-21",
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/21/transfer-haberi-galatasaraya-leroy-sane-piyangosu"
     },
     {
       "category": "Transfer",
@@ -254,28 +266,16 @@
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/20/galatasaraydan-bruno-fernandes-operasyonu-bu-hamle-cok-konusulur"
     },
     {
-      "category": "Transfer",
-      "text": "A Spor'a göre Galatasaray, Fenerbahçe'nin de ilgilendiği Dinamo Kiev'in 20 yaşındaki forveti için çalışma başlattı; resmi bir adım açıklanmadı.",
-      "date": "2026-12-20",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/20/galatasarayda-alanyaspor-beraberligi-sonrasi-forvet-transferi-fenerbahce-de-devrede"
-    },
-    {
       "category": "Sakatlık",
-      "text": "Okan Buruk, 1-1 biten Alanyaspor maçında Lucas Torreira'nın sakatlandığını söyledi; sakatlığın ciddiyeti ve süresi açıklanmadı.",
+      "text": "Lucas Torreira 1-1 biten Alanyaspor maçında sakatlanarak 84. dakikada oyundan çıktı; sakatlığın ciddiyeti ve süresi açıklanmadı.",
       "date": "2026-12-19",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/okan-buruktan-alanyaspor-maci-sonrasi-transfer-aciklamasi-43420275"
+      "source_url": "https://www.takvim.com.tr/spor/galatasaray/2026/12/19/galatasarayin-yildizi-sakatlandi-maca-devam-edemedi"
     },
     {
       "category": "Sakatlık",
       "text": "Baldırında ağrı olan Mario Lemina'nın Muşspor kupa maçında da oynamayacağı, yeni yılın ilk maçlarına yetişip yetişmeyeceğinin ara sonrası belli olacağı açıklandı.",
       "date": "2026-12-19",
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/19/okan-buruktan-alanyaspor-maci-oncesi-lemina-aciklamasi-sakatligi-nedeniyle-yok"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Kasımda dizinden ameliyat olan Victor Osimhen'i Almanya'da muayene eden doktorun dizde sorun olmadığını söylediği yazıldı; dönüş tarihi resmi olarak açıklanmadı.",
-      "date": "2026-12-19",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/19/victor-osimhenden-galatasaraya-mujdeli-haber-almanyadaki-doktoru-acikladi"
     },
     {
       "category": "Ceza",
