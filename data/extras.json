@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:13Z",
+  "updated": "2026-12-22T21:38Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -189,10 +189,53 @@
       "away": "Erzincan Futbol Yatırımları",
       "tr": "ATV",
       "pt": "",
-      "hs": "",
-      "as": "",
+      "hs": "6",
+      "as": "1",
       "pens": "",
-      "events": []
+      "events": [
+        {
+          "min": "5'",
+          "kind": "goal",
+          "name": "Dorgeles Nene",
+          "side": "h"
+        },
+        {
+          "min": "25'",
+          "kind": "goal",
+          "name": "Atabey Çiçek",
+          "side": "a"
+        },
+        {
+          "min": "31'",
+          "kind": "goal",
+          "name": "Dorgeles Nene",
+          "side": "h"
+        },
+        {
+          "min": "40'",
+          "kind": "goal",
+          "name": "Kerem Aktürkoğlu",
+          "side": "h"
+        },
+        {
+          "min": "48'",
+          "kind": "goal",
+          "name": "Dorgeles Nene",
+          "side": "h"
+        },
+        {
+          "min": "58'",
+          "kind": "goal",
+          "name": "İrfan Can Kahveci",
+          "side": "h"
+        },
+        {
+          "min": "69'",
+          "kind": "goal",
+          "name": "Romelu Lukaku",
+          "side": "h"
+        }
+      ]
     },
     {
       "date": "2026-12-23",
@@ -243,15 +286,15 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "Başkan Dursun Özbek ile Okan Buruk, ara transfer dönemindeki planlamayı ve kadroda düşünülmeyen oyuncuları görüşmek için bir araya gelecek.",
+      "text": "İtalyan Sport Mediaset ve Hürriyet'in iddiasına göre Galatasaray, Real Madrid'e Endrick için sezon sonuna kadar satın alma opsiyonsuz kiralık teklif yaptı; kulüpten resmi açıklama yok.",
       "date": "2026-12-22",
-      "source_url": "https://www.sporx.com/galatasaray-da-transfer-zirvesi-dursun-ozbek-ve-okan-buruk-bulusuyor-SXHBQ1187605SXQ"
+      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-transferde-surpriz-atak-real-madridin-yildizi-icin-teklif-yapildi-43422931"
     },
     {
       "category": "Transfer",
-      "text": "Hürriyet'in iddiasına göre Galatasaray, Real Madrid'den Endrick için satın alma opsiyonu içermeyen kiralık teklif yaptı; kulüpten resmi açıklama yok.",
+      "text": "Başkan Dursun Özbek ile Okan Buruk, ara transfer dönemindeki planlamayı ve kadroda düşünülmeyen oyuncuları görüşmek için bir araya gelecek.",
       "date": "2026-12-22",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-transferde-surpriz-atak-real-madridin-yildizi-icin-teklif-yapildi-43422931"
+      "source_url": "https://www.sporx.com/galatasaray-da-transfer-zirvesi-dursun-ozbek-ve-okan-buruk-bulusuyor-SXHBQ1187605SXQ"
     },
     {
       "category": "Kulüp",
