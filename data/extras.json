@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:15Z",
+  "updated": "2026-12-23T15:20Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -285,28 +285,34 @@
   ],
   "gs_news": [
     {
+      "category": "Sakatlık",
+      "text": "Habere göre sakatlığı süren Victor Osimhen kuvvet çalışmalarına başladı, ocakta koşulara geçip Feyenoord maçında dönmeyi hedefliyor.",
+      "date": "2026-12-23",
+      "source_url": "https://www.haberler.com/spor/galatasarayda-osimhen-mujdesi-sahalara-donecegi-20554711-haberi/"
+    },
+    {
+      "category": "Kulüp",
+      "text": "Galatasaray, sezon içinde bozulan RAMS Park zeminini İtalya'dan getirilen özel çimlerle yeniliyor; bu nedenle Muşspor kupa maçı Esenler Erokspor Stadı'na alınmıştı.",
+      "date": "2026-12-23",
+      "source_url": "https://www.haberler.com/spor/galatasaray-rams-park-in-bozulan-zeminini-italya-20554869-haberi/"
+    },
+    {
       "category": "Transfer",
-      "text": "Türkiye Gazetesi'nin haberine göre kiralık oyuncular Lesley Ugochukwu ve El Chadaille Bitshiabu ile Muşspor kupa maçının ardından yolların ayrılması bekleniyor; kulüpten resmi açıklama yok.",
+      "text": "İddiaya göre sözleşmesi Haziran 2027'de bitecek Fenerbahçeli Mert Müldür menajerleri aracılığıyla Galatasaray'a önerildi; resmi bir açıklama yok.",
+      "date": "2026-12-23",
+      "source_url": "https://www.haberler.com/spor/fenerbahcenin-yildizi-adim-adim-galatasaraya-20555012-haberi/"
+    },
+    {
+      "category": "Transfer",
+      "text": "Basında kiralık oyuncular Lesley Ugochukwu ve El Chadaille Bitshiabu ile Muşspor maçının ardından yolların ayrılmasının beklendiği yazılıyor; kulüpten resmi açıklama yok.",
       "date": "2026-12-23",
       "source_url": "https://haberler.com/spor/galatasarayda-cifte-ayrilik-musspor-maci-bittigi-20552528-haberi"
     },
     {
       "category": "Transfer",
-      "text": "Basında Galatasaray'ın Real Madrid'den Endrick'i kiralamak istediği iddia edilirken, Fabrizio Romano bu görüşmelerin doğru olmadığını ve oyuncunun yalnızca Milan'a odaklandığını söyledi.",
-      "date": "2026-12-23",
-      "source_url": "https://www.gzt.com/spor/endrick-galatasaray-transfer-hamlesi-galatasaray-ve-real-madrid-endrick-icin-transfer-pazarliginda-italyan-gazeteci-kararini-acikladi-4292393"
-    },
-    {
-      "category": "Transfer",
-      "text": "Kulis haberlerine göre Leroy Sane'nin devre arasında kalıp kalmayacağı kararı oyuncuya bırakıldı, Nhaga'nın ise kiralık gönderilmesi değerlendiriliyor.",
-      "date": "2026-12-22",
-      "source_url": "https://www.tgrthaber.com/spor/galatasarayda-ara-transfer-operasyonu-4-isim-pes-pese-gidecek-leroy-sane-icin-kritik-3378553"
-    },
-    {
-      "category": "Kulüp",
-      "text": "Galatasaray, bu akşam 20.30'daki Muşspor kupa maçının hazırlıklarını Okan Buruk yönetiminde tamamladı; karşılaşma Esenler Erokspor Stadı'nda oynanacak.",
-      "date": "2026-12-22",
-      "source_url": "https://www.haberler.com/spor/galatasaray-musspor-maci-oncesi-son-antrenmanini-20551693-haberi/"
+      "text": "İtalyan basınına göre Napoli, Gabriel Sara ile ilgileniyor ve Galatasaray'ın oyuncu için 25 milyon euro beklediği yazılıyor.",
+      "date": "2026-12-21",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayin-yildizina-italyadan-dev-talip-25-milyon-euroluk-beklenti-2649048"
     },
     {
       "category": "Sakatlık",
@@ -319,12 +325,6 @@
       "text": "Alanyaspor maçında sarı kart gören Roland Sallai kart sınırına ulaştı ve 15 Ocak'taki Gaziantep FK deplasmanında forma giyemeyecek.",
       "date": "2026-12-19",
       "source_url": "https://www.haberler.com/spor/galatasaraya-kotu-haber-cezali-duruma-dustu-20542507-haberi/"
-    },
-    {
-      "category": "Ceza",
-      "text": "PFDK, Eyüpspor deplasmanındaki çirkin tezahüratlar nedeniyle Galatasaray'a 800 bin TL para cezası ve bir sonraki deplasman maçı için bilet blokesi verdi.",
-      "date": "2026-12-18",
-      "source_url": "https://www.haberler.com/spor/pfdkdan-besiktas-fenerbahce-galatasaray-ve-20539442-haberi/"
     }
   ]
 }
