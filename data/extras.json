@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:38Z",
+  "updated": "2026-12-23T09:15Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -286,33 +286,33 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "İtalyan Sport Mediaset ve Hürriyet'in iddiasına göre Galatasaray, Real Madrid'e Endrick için sezon sonuna kadar satın alma opsiyonsuz kiralık teklif yaptı; kulüpten resmi açıklama yok.",
-      "date": "2026-12-22",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-transferde-surpriz-atak-real-madridin-yildizi-icin-teklif-yapildi-43422931"
+      "text": "Türkiye Gazetesi'nin haberine göre kiralık oyuncular Lesley Ugochukwu ve El Chadaille Bitshiabu ile Muşspor kupa maçının ardından yolların ayrılması bekleniyor; kulüpten resmi açıklama yok.",
+      "date": "2026-12-23",
+      "source_url": "https://haberler.com/spor/galatasarayda-cifte-ayrilik-musspor-maci-bittigi-20552528-haberi"
     },
     {
       "category": "Transfer",
-      "text": "Başkan Dursun Özbek ile Okan Buruk, ara transfer dönemindeki planlamayı ve kadroda düşünülmeyen oyuncuları görüşmek için bir araya gelecek.",
+      "text": "Basında Galatasaray'ın Real Madrid'den Endrick'i kiralamak istediği iddia edilirken, Fabrizio Romano bu görüşmelerin doğru olmadığını ve oyuncunun yalnızca Milan'a odaklandığını söyledi.",
+      "date": "2026-12-23",
+      "source_url": "https://www.gzt.com/spor/endrick-galatasaray-transfer-hamlesi-galatasaray-ve-real-madrid-endrick-icin-transfer-pazarliginda-italyan-gazeteci-kararini-acikladi-4292393"
+    },
+    {
+      "category": "Transfer",
+      "text": "Kulis haberlerine göre Leroy Sane'nin devre arasında kalıp kalmayacağı kararı oyuncuya bırakıldı, Nhaga'nın ise kiralık gönderilmesi değerlendiriliyor.",
       "date": "2026-12-22",
-      "source_url": "https://www.sporx.com/galatasaray-da-transfer-zirvesi-dursun-ozbek-ve-okan-buruk-bulusuyor-SXHBQ1187605SXQ"
+      "source_url": "https://www.tgrthaber.com/spor/galatasarayda-ara-transfer-operasyonu-4-isim-pes-pese-gidecek-leroy-sane-icin-kritik-3378553"
     },
     {
       "category": "Kulüp",
-      "text": "RAMS Park'taki zemin çalışmaları nedeniyle 23 Aralık'taki Muşspor kupa maçı RAMS Esenler Erokspor Stadı'nda oynanacak.",
+      "text": "Galatasaray, bu akşam 20.30'daki Muşspor kupa maçının hazırlıklarını Okan Buruk yönetiminde tamamladı; karşılaşma Esenler Erokspor Stadı'nda oynanacak.",
       "date": "2026-12-22",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/22/galatasarayin-ziraat-turkiye-kupasindaki-konugu-mus-spor"
+      "source_url": "https://www.haberler.com/spor/galatasaray-musspor-maci-oncesi-son-antrenmanini-20551693-haberi/"
     },
     {
       "category": "Sakatlık",
       "text": "Arka adalesindeki zorlanma nedeniyle sahalardan uzak kalan Rafael Leao'nun ocak ayından itibaren hazır olması bekleniyor.",
       "date": "2026-12-21",
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/galatasarayda-leao-sevinci-donus-tarihi-belli-oldu"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Alanyaspor maçında 84. dakikada sakatlanıp sekerek oyundan çıkan Lucas Torreira'nın sakatlığının türü ve süresi açıklanmadı.",
-      "date": "2026-12-19",
-      "source_url": "https://beinsports.com.tr/haber/galatasarayda-sakatlik-lucas-torreira-sekerek-oyundan-cikti"
     },
     {
       "category": "Ceza",
