@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:20Z",
+  "updated": "2026-12-23T21:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -247,10 +247,53 @@
       "away": "Muşspor",
       "tr": "ATV",
       "pt": "",
-      "hs": "",
-      "as": "",
+      "hs": "7",
+      "as": "0",
       "pens": "",
-      "events": []
+      "events": [
+        {
+          "min": "12'",
+          "kind": "goal",
+          "name": "Berat Luş",
+          "side": "h"
+        },
+        {
+          "min": "26'",
+          "kind": "goal",
+          "name": "Lesley Ugochukwu",
+          "side": "h"
+        },
+        {
+          "min": "34'",
+          "kind": "goal",
+          "name": "Renato Nhaga",
+          "side": "h"
+        },
+        {
+          "min": "44'",
+          "kind": "goal",
+          "name": "İlkay Gündoğan",
+          "side": "h"
+        },
+        {
+          "min": "56'",
+          "kind": "goal",
+          "name": "Berat Luş",
+          "side": "h"
+        },
+        {
+          "min": "69'",
+          "kind": "goal",
+          "name": "Renato Nhaga",
+          "side": "h"
+        },
+        {
+          "min": "81'",
+          "kind": "goal",
+          "name": "Ada Yüzgeç",
+          "side": "h"
+        }
+      ]
     },
     {
       "date": "2026-12-24",
@@ -275,7 +318,7 @@
       "round": "5. tur",
       "home": "Beşiktaş",
       "away": "Eskişehirspor",
-      "tr": "ATV",
+      "tr": "A Haber",
       "pt": "",
       "hs": "",
       "as": "",
@@ -285,46 +328,46 @@
   ],
   "gs_news": [
     {
+      "category": "Transfer",
+      "text": "Okan Buruk, yabancı kontenjanının dolu olduğunu, takviye için önce yer açılması gerektiğini ve birçok oyuncuyu takip ettiklerini söyledi.",
+      "date": "2026-12-23",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/23/okan-buruktan-transfer-sozleri"
+    },
+    {
+      "category": "Transfer",
+      "text": "Habere göre kiralık Lesley Ugochukwu ve El Chadaille Bitshiabu ile devre arasında yolların ayrılması, Kaan Ayhan'ın da veda etmesi bekleniyor; kulüpten resmi açıklama yok.",
+      "date": "2026-12-23",
+      "source_url": "https://hurriyet.com.tr/sporarena/galatasarayda-3-ayrilik-musspor-maci-sonrasi-aciklanacak-43423779"
+    },
+    {
       "category": "Sakatlık",
-      "text": "Habere göre sakatlığı süren Victor Osimhen kuvvet çalışmalarına başladı, ocakta koşulara geçip Feyenoord maçında dönmeyi hedefliyor.",
+      "text": "Habere göre kuvvet çalışmalarına başlayan Victor Osimhen ocakta düz koşulara geçmeyi planlıyor ve Feyenoord maçında sahada olmayı hedefliyor.",
       "date": "2026-12-23",
       "source_url": "https://www.haberler.com/spor/galatasarayda-osimhen-mujdesi-sahalara-donecegi-20554711-haberi/"
     },
     {
       "category": "Kulüp",
-      "text": "Galatasaray, sezon içinde bozulan RAMS Park zeminini İtalya'dan getirilen özel çimlerle yeniliyor; bu nedenle Muşspor kupa maçı Esenler Erokspor Stadı'na alınmıştı.",
+      "text": "RAMS Park'ın zemini yenileniyor; Okan Buruk değişim için önemli bir bedel ödendiğini ve ilk iç saha maçının yeni zeminde oynanacağını söyledi.",
       "date": "2026-12-23",
-      "source_url": "https://www.haberler.com/spor/galatasaray-rams-park-in-bozulan-zeminini-italya-20554869-haberi/"
+      "source_url": "https://www.haberler.com/spor/bedel-odeniyor-diyerek-mujdeyi-verdi-okan-20555695-haberi/"
     },
     {
       "category": "Transfer",
-      "text": "İddiaya göre sözleşmesi Haziran 2027'de bitecek Fenerbahçeli Mert Müldür menajerleri aracılığıyla Galatasaray'a önerildi; resmi bir açıklama yok.",
+      "text": "Fabrizio Romano, Endrick iddialarını yalanladı ve Galatasaray'ın Real Madridli futbolcu için şu anda herhangi bir görüşme yürütmediğini söyledi.",
       "date": "2026-12-23",
-      "source_url": "https://www.haberler.com/spor/fenerbahcenin-yildizi-adim-adim-galatasaraya-20555012-haberi/"
-    },
-    {
-      "category": "Transfer",
-      "text": "Basında kiralık oyuncular Lesley Ugochukwu ve El Chadaille Bitshiabu ile Muşspor maçının ardından yolların ayrılmasının beklendiği yazılıyor; kulüpten resmi açıklama yok.",
-      "date": "2026-12-23",
-      "source_url": "https://haberler.com/spor/galatasarayda-cifte-ayrilik-musspor-maci-bittigi-20552528-haberi"
-    },
-    {
-      "category": "Transfer",
-      "text": "İtalyan basınına göre Napoli, Gabriel Sara ile ilgileniyor ve Galatasaray'ın oyuncu için 25 milyon euro beklediği yazılıyor.",
-      "date": "2026-12-21",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayin-yildizina-italyadan-dev-talip-25-milyon-euroluk-beklenti-2649048"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Arka adalesindeki zorlanma nedeniyle sahalardan uzak kalan Rafael Leao'nun ocak ayından itibaren hazır olması bekleniyor.",
-      "date": "2026-12-21",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/21/galatasarayda-leao-sevinci-donus-tarihi-belli-oldu"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/23/galatasarayda-flas-endrick-gelismesi-transfer-kararini-verdi"
     },
     {
       "category": "Ceza",
-      "text": "Alanyaspor maçında sarı kart gören Roland Sallai kart sınırına ulaştı ve 15 Ocak'taki Gaziantep FK deplasmanında forma giyemeyecek.",
-      "date": "2026-12-19",
-      "source_url": "https://www.haberler.com/spor/galatasaraya-kotu-haber-cezali-duruma-dustu-20542507-haberi/"
+      "text": "Galatasaray, Alanyaspor maçındaki çirkin ve kötü tezahürat nedeniyle PFDK'ya sevk edildi.",
+      "date": "2026-12-22",
+      "source_url": "https://sondakika.com/spor/haber-tff-hukuk-musavirligi-super-lig-de-6-kulubun-pfdk-20551402"
+    },
+    {
+      "category": "Kulüp",
+      "text": "Kulüp, kadın basketbol takımının başantrenörü Frédéric Dusart ile yolların ayrıldığını duyurdu.",
+      "date": "2026-12-23",
+      "source_url": "https://www.galatasaray.org/haber/basketbol/kadin-basketbol/kamuoyuna-duyuru/61703"
     }
   ]
 }
