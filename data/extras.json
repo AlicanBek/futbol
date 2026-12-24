@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:14Z",
+  "updated": "2026-12-24T09:03Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -329,45 +329,45 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "Okan Buruk, yabancı kontenjanının dolu olduğunu, takviye için önce yer açılması gerektiğini ve birçok oyuncuyu takip ettiklerini söyledi.",
-      "date": "2026-12-23",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/23/okan-buruktan-transfer-sozleri"
+      "text": "Habere göre Galatasaray, resmi ilgi mektubu gönderen Napoli'ye Gabriel Sara için görüşme izni vermedi ve Brezilyalı oyuncuyu en azından yaza kadar takımda tutma kararı aldı.",
+      "date": "2026-12-24",
+      "source_url": "https://milliyet.com.tr/skorer/galatasaray-gabriel-sara-icin-son-noktayi-koydu-transfer-gorusmesine-ret-7729130"
     },
     {
       "category": "Transfer",
-      "text": "Habere göre kiralık Lesley Ugochukwu ve El Chadaille Bitshiabu ile devre arasında yolların ayrılması, Kaan Ayhan'ın da veda etmesi bekleniyor; kulüpten resmi açıklama yok.",
-      "date": "2026-12-23",
-      "source_url": "https://hurriyet.com.tr/sporarena/galatasarayda-3-ayrilik-musspor-maci-sonrasi-aciklanacak-43423779"
+      "text": "Habere göre Bitshiabu ve Ugochukwu ile yolların ayrılması beklenirken yerlerine PSG'den stoper Lucas Beraldo ve Sion'dan santrfor Winsley Boteli hedefleniyor; resmi açıklama yok.",
+      "date": "2026-12-24",
+      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-transferde-u23-operasyonu-43424877"
+    },
+    {
+      "category": "Transfer",
+      "text": "İspanyol basınına göre Real Madrid Teknik Direktörü Jose Mourinho, Endrick'in Galatasaray'a kiralanmasına onay vermedi.",
+      "date": "2026-12-24",
+      "source_url": "https://www.sporx.com/galatasaray-in-endrick-transferinde-mourinho-surprizi-SXHBQ1187976SXQ"
     },
     {
       "category": "Sakatlık",
-      "text": "Habere göre kuvvet çalışmalarına başlayan Victor Osimhen ocakta düz koşulara geçmeyi planlıyor ve Feyenoord maçında sahada olmayı hedefliyor.",
+      "text": "Habere göre kuvvet çalışmalarına başlayan Victor Osimhen, ocakta düz koşulara geçmeyi planlıyor ve 19 Ocak'taki Feyenoord maçında sahada olmayı hedefliyor.",
       "date": "2026-12-23",
       "source_url": "https://www.haberler.com/spor/galatasarayda-osimhen-mujdesi-sahalara-donecegi-20554711-haberi/"
     },
     {
-      "category": "Kulüp",
-      "text": "RAMS Park'ın zemini yenileniyor; Okan Buruk değişim için önemli bir bedel ödendiğini ve ilk iç saha maçının yeni zeminde oynanacağını söyledi.",
+      "category": "Transfer",
+      "text": "Habere göre Galatasaray, sözleşmesi sezon sonunda bitecek Kazımcan Karataş'a yeni kontrat teklif etti; oyuncu henüz yanıt vermedi.",
       "date": "2026-12-23",
-      "source_url": "https://www.haberler.com/spor/bedel-odeniyor-diyerek-mujdeyi-verdi-okan-20555695-haberi/"
+      "source_url": "https://www.sporx.com/galatasaray-dan-kazimcan-karatas-a-yeni-sozlesme-teklifi-SXHBQ1187765SXQ"
     },
     {
-      "category": "Transfer",
-      "text": "Fabrizio Romano, Endrick iddialarını yalanladı ve Galatasaray'ın Real Madridli futbolcu için şu anda herhangi bir görüşme yürütmediğini söyledi.",
+      "category": "Kulüp",
+      "text": "RAMS Park'ın bozulan zemini Alanyaspor maçının ardından söküldü, İtalya'dan getirilen yeni çimler seriliyor.",
       "date": "2026-12-23",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/23/galatasarayda-flas-endrick-gelismesi-transfer-kararini-verdi"
+      "source_url": "https://www.sporx.com/iste-rams-park-ta-son-durum-SXHBQ1187883SXQ"
     },
     {
       "category": "Ceza",
       "text": "Galatasaray, Alanyaspor maçındaki çirkin ve kötü tezahürat nedeniyle PFDK'ya sevk edildi.",
       "date": "2026-12-22",
       "source_url": "https://sondakika.com/spor/haber-tff-hukuk-musavirligi-super-lig-de-6-kulubun-pfdk-20551402"
-    },
-    {
-      "category": "Kulüp",
-      "text": "Kulüp, kadın basketbol takımının başantrenörü Frédéric Dusart ile yolların ayrıldığını duyurdu.",
-      "date": "2026-12-23",
-      "source_url": "https://www.galatasaray.org/haber/basketbol/kadin-basketbol/kamuoyuna-duyuru/61703"
     }
   ]
 }
