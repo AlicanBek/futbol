@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:03Z",
+  "updated": "2026-12-24T15:11Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -328,46 +328,46 @@
   ],
   "gs_news": [
     {
+      "category": "Yönetim",
+      "text": "Galatasaray Sportif A.Ş. Bağımsız Yönetim Kurulu Üyesi Emin İmanov görevinden istifa etti; kulüp ayrılığı KAP'a bildirdi.",
+      "date": "2026-12-24",
+      "source_url": "https://www.sozcu.com.tr/galatasaray-da-istifa-kap-a-bildirildi-p393349"
+    },
+    {
       "category": "Transfer",
-      "text": "Habere göre Galatasaray, resmi ilgi mektubu gönderen Napoli'ye Gabriel Sara için görüşme izni vermedi ve Brezilyalı oyuncuyu en azından yaza kadar takımda tutma kararı aldı.",
+      "text": "Okan Buruk, ara transferde kadroyu güçlendirmek istediklerini ancak önce oyuncu gönderip yabancı kontenjanında yer açmaları gerektiğini söyledi.",
+      "date": "2026-12-23",
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/23/okan-buruktan-transfer-aciklamasi-oncelikle-yabanci-kontenjaninda-yer-acmamiz-gerekiyor"
+    },
+    {
+      "category": "Transfer",
+      "text": "Habere göre Crystal Palace, Barış Alper Yılmaz için Türkiye'ye temsilci göndermeye hazırlanıyor; Dursun Özbek satışa sıcak bakmıyor.",
+      "date": "2026-12-24",
+      "source_url": "https://www.sozcu.com.tr/galatasaray-in-yildizina-talip-cikti-turkiye-ye-temsilci-yollayacaklar-p393210"
+    },
+    {
+      "category": "Transfer",
+      "text": "Habere göre Aston Villa'nın santrforu Tammy Abraham kiralık olarak önerildi ve Galatasaray bu seçeneğe sıcak bakıyor; resmi açıklama yok.",
+      "date": "2026-12-24",
+      "source_url": "https://www.sporx.com/galatasaray-dan-tammy-abraham-a-yesil-isik-SXHBQ1188042SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "İtalyan basınına göre Fiorentina'nın ilgilendiği Lucas Torreira, Galatasaray'dan ayrılmak istiyor.",
+      "date": "2026-12-24",
+      "source_url": "https://www.sporx.com/lucas-torreira-icin-ayrilik-iddiasi-SXHBQ1188023SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Habere göre Galatasaray, Napoli'ye Gabriel Sara için görüşme izni vermedi.",
       "date": "2026-12-24",
       "source_url": "https://milliyet.com.tr/skorer/galatasaray-gabriel-sara-icin-son-noktayi-koydu-transfer-gorusmesine-ret-7729130"
     },
     {
-      "category": "Transfer",
-      "text": "Habere göre Bitshiabu ve Ugochukwu ile yolların ayrılması beklenirken yerlerine PSG'den stoper Lucas Beraldo ve Sion'dan santrfor Winsley Boteli hedefleniyor; resmi açıklama yok.",
-      "date": "2026-12-24",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-transferde-u23-operasyonu-43424877"
-    },
-    {
-      "category": "Transfer",
-      "text": "İspanyol basınına göre Real Madrid Teknik Direktörü Jose Mourinho, Endrick'in Galatasaray'a kiralanmasına onay vermedi.",
-      "date": "2026-12-24",
-      "source_url": "https://www.sporx.com/galatasaray-in-endrick-transferinde-mourinho-surprizi-SXHBQ1187976SXQ"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Habere göre kuvvet çalışmalarına başlayan Victor Osimhen, ocakta düz koşulara geçmeyi planlıyor ve 19 Ocak'taki Feyenoord maçında sahada olmayı hedefliyor.",
-      "date": "2026-12-23",
-      "source_url": "https://www.haberler.com/spor/galatasarayda-osimhen-mujdesi-sahalara-donecegi-20554711-haberi/"
-    },
-    {
-      "category": "Transfer",
-      "text": "Habere göre Galatasaray, sözleşmesi sezon sonunda bitecek Kazımcan Karataş'a yeni kontrat teklif etti; oyuncu henüz yanıt vermedi.",
-      "date": "2026-12-23",
-      "source_url": "https://www.sporx.com/galatasaray-dan-kazimcan-karatas-a-yeni-sozlesme-teklifi-SXHBQ1187765SXQ"
-    },
-    {
       "category": "Kulüp",
-      "text": "RAMS Park'ın bozulan zemini Alanyaspor maçının ardından söküldü, İtalya'dan getirilen yeni çimler seriliyor.",
-      "date": "2026-12-23",
-      "source_url": "https://www.sporx.com/iste-rams-park-ta-son-durum-SXHBQ1187883SXQ"
-    },
-    {
-      "category": "Ceza",
-      "text": "Galatasaray, Alanyaspor maçındaki çirkin ve kötü tezahürat nedeniyle PFDK'ya sevk edildi.",
-      "date": "2026-12-22",
-      "source_url": "https://sondakika.com/spor/haber-tff-hukuk-musavirligi-super-lig-de-6-kulubun-pfdk-20551402"
+      "text": "RAMS Park'ın zemini İtalya'dan getirilen hibrit çimle yenileniyor; Galatasaray stada kupada ev sahibi olursa 12-14 Ocak'ta, olmazsa 19 Ocak'taki Feyenoord maçıyla dönecek.",
+      "date": "2026-12-24",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayin-rams-parka-lay-play-sistemi-donus-tarihi-belli-oldu-2649406"
     }
   ]
 }
