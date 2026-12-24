@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:11Z",
+  "updated": "2026-12-24T21:38Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -305,10 +305,41 @@
       "away": "Sebatspor",
       "tr": "A Spor",
       "pt": "",
-      "hs": "",
-      "as": "",
+      "hs": "4",
+      "as": "1",
       "pens": "",
-      "events": []
+      "events": [
+        {
+          "min": "16'",
+          "kind": "pen",
+          "name": "Ruslan Malinovskyi",
+          "side": "h"
+        },
+        {
+          "min": "19'",
+          "kind": "goal",
+          "name": "Franculino Djú",
+          "side": "h"
+        },
+        {
+          "min": "76'",
+          "kind": "goal",
+          "name": "Tim Jabol-Folcarelli",
+          "side": "h"
+        },
+        {
+          "min": "88'",
+          "kind": "goal",
+          "name": "Harun Özcan",
+          "side": "a"
+        },
+        {
+          "min": "90'+4'",
+          "kind": "pen",
+          "name": "Umut Nayir",
+          "side": "h"
+        }
+      ]
     },
     {
       "date": "2026-12-24",
@@ -320,18 +351,61 @@
       "away": "Eskişehirspor",
       "tr": "A Haber",
       "pt": "",
-      "hs": "",
-      "as": "",
+      "hs": "5",
+      "as": "0",
       "pens": "",
-      "events": []
+      "events": [
+        {
+          "min": "25'",
+          "kind": "goal",
+          "name": "Kartal Kayra Yılmaz",
+          "side": "h"
+        },
+        {
+          "min": "44'",
+          "kind": "goal",
+          "name": "Oh Hyeon-gyu",
+          "side": "h"
+        },
+        {
+          "min": "72'",
+          "kind": "goal",
+          "name": "Milot Rashica",
+          "side": "h"
+        },
+        {
+          "min": "88'",
+          "kind": "goal",
+          "name": "Milot Rashica",
+          "side": "h"
+        },
+        {
+          "min": "89'",
+          "kind": "goal",
+          "name": "Milot Rashica",
+          "side": "h"
+        }
+      ]
     }
   ],
   "gs_news": [
+    {
+      "category": "Sakatlık",
+      "text": "Kulüp, Victor Osimhen ve Rafael Leão'nun tedavi ve sahaya dönüş çalışmalarının planlandığı gibi sürdüğünü açıkladı; dönüş tarihi verilmedi.",
+      "date": "2026-12-24",
+      "source_url": "https://www.milliyet.com.tr/skorer/galatasaraydan-victor-osimhen-ve-rafael-leao-icin-sakatlik-durumu-aciklamasi-7730025"
+    },
     {
       "category": "Yönetim",
       "text": "Galatasaray Sportif A.Ş. Bağımsız Yönetim Kurulu Üyesi Emin İmanov görevinden istifa etti; kulüp ayrılığı KAP'a bildirdi.",
       "date": "2026-12-24",
       "source_url": "https://www.sozcu.com.tr/galatasaray-da-istifa-kap-a-bildirildi-p393349"
+    },
+    {
+      "category": "Kulüp",
+      "text": "RAMS Park'ın zemini İtalya'dan getirilen hibrit çimle yenileniyor; Galatasaray stada kupada ev sahibi olursa 12-14 Ocak'ta, olmazsa 19 Ocak'taki Feyenoord maçıyla dönecek.",
+      "date": "2026-12-24",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayin-rams-parka-lay-play-sistemi-donus-tarihi-belli-oldu-2649406"
     },
     {
       "category": "Transfer",
@@ -347,27 +421,15 @@
     },
     {
       "category": "Transfer",
-      "text": "Habere göre Aston Villa'nın santrforu Tammy Abraham kiralık olarak önerildi ve Galatasaray bu seçeneğe sıcak bakıyor; resmi açıklama yok.",
+      "text": "Habere göre Galatasaray, Napoli'ye Gabriel Sara için görüşme izni vermedi.",
       "date": "2026-12-24",
-      "source_url": "https://www.sporx.com/galatasaray-dan-tammy-abraham-a-yesil-isik-SXHBQ1188042SXQ"
+      "source_url": "https://milliyet.com.tr/skorer/galatasaray-gabriel-sara-icin-son-noktayi-koydu-transfer-gorusmesine-ret-7729130"
     },
     {
       "category": "Transfer",
       "text": "İtalyan basınına göre Fiorentina'nın ilgilendiği Lucas Torreira, Galatasaray'dan ayrılmak istiyor.",
       "date": "2026-12-24",
       "source_url": "https://www.sporx.com/lucas-torreira-icin-ayrilik-iddiasi-SXHBQ1188023SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Habere göre Galatasaray, Napoli'ye Gabriel Sara için görüşme izni vermedi.",
-      "date": "2026-12-24",
-      "source_url": "https://milliyet.com.tr/skorer/galatasaray-gabriel-sara-icin-son-noktayi-koydu-transfer-gorusmesine-ret-7729130"
-    },
-    {
-      "category": "Kulüp",
-      "text": "RAMS Park'ın zemini İtalya'dan getirilen hibrit çimle yenileniyor; Galatasaray stada kupada ev sahibi olursa 12-14 Ocak'ta, olmazsa 19 Ocak'taki Feyenoord maçıyla dönecek.",
-      "date": "2026-12-24",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayin-rams-parka-lay-play-sistemi-donus-tarihi-belli-oldu-2649406"
     }
   ]
 }
