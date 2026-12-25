@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:38Z",
+  "updated": "2026-12-25T09:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -390,46 +390,46 @@
   ],
   "gs_news": [
     {
+      "category": "Kulüp",
+      "text": "RAMS Park'ta İtalya'dan getirilen hibrit çimin serimi perşembe günü tamamlandı; zeminin kullanılabilmesi için en fazla bir hafta beklenmesi istendi.",
+      "date": "2026-12-25",
+      "source_url": "https://www.sporx.com/rams-park-ta-yeni-zemin-icin-geri-sayim-SXHBQ1188242SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Habere göre Okan Buruk, Başakşehir'e kiralanması beklenen Renato Nhaga'nın ayrılığından kupadaki performansının ardından vazgeçti.",
+      "date": "2026-12-25",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-okan-buruk-ayriligi-son-anda-iptal-etti-galatasarayda-surpriz-gelisme-2649550"
+    },
+    {
+      "category": "Transfer",
+      "text": "Habere göre Leroy Sané menajerlerine ayrılmayı düşünmediğini bildirdi; teknik heyet ve yönetim ise gelecek teklifleri değerlendirmeye açık.",
+      "date": "2026-12-25",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/saneden-olay-galatasaray-karari-menajeri-ile-gorustu-2649560"
+    },
+    {
+      "category": "Kulüp",
+      "text": "Florya Metin Oktay Tesisleri'nde yıkım ve hafriyat çalışmaları sürüyor; altyapı takımları bir süre daha Florya'da çalışıp sonra Kemerburgaz'a taşınacak.",
+      "date": "2026-12-25",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayin-tarihe-taniklik-eden-florya-metin-oktay-tesisleri-yikiliyor-2649552"
+    },
+    {
       "category": "Sakatlık",
-      "text": "Kulüp, Victor Osimhen ve Rafael Leão'nun tedavi ve sahaya dönüş çalışmalarının planlandığı gibi sürdüğünü açıkladı; dönüş tarihi verilmedi.",
+      "text": "Kulüp, Victor Osimhen'in Kemerburgaz'da, Rafael Leão'nun ise izinli olduğu Portekiz'de fizyoterapistler eşliğinde salonda ve sahada çalıştığını, dönüş programlarının planlandığı gibi sürdüğünü açıkladı.",
       "date": "2026-12-24",
-      "source_url": "https://www.milliyet.com.tr/skorer/galatasaraydan-victor-osimhen-ve-rafael-leao-icin-sakatlik-durumu-aciklamasi-7730025"
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraydan-victor-osimhen-ve-rafael-leao-aciklamasi-calismalara-basladilar-2649495"
     },
     {
       "category": "Yönetim",
       "text": "Galatasaray Sportif A.Ş. Bağımsız Yönetim Kurulu Üyesi Emin İmanov görevinden istifa etti; kulüp ayrılığı KAP'a bildirdi.",
       "date": "2026-12-24",
-      "source_url": "https://www.sozcu.com.tr/galatasaray-da-istifa-kap-a-bildirildi-p393349"
-    },
-    {
-      "category": "Kulüp",
-      "text": "RAMS Park'ın zemini İtalya'dan getirilen hibrit çimle yenileniyor; Galatasaray stada kupada ev sahibi olursa 12-14 Ocak'ta, olmazsa 19 Ocak'taki Feyenoord maçıyla dönecek.",
-      "date": "2026-12-24",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayin-rams-parka-lay-play-sistemi-donus-tarihi-belli-oldu-2649406"
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-istifa-kapa-bildirildi-2649425"
     },
     {
       "category": "Transfer",
-      "text": "Okan Buruk, ara transferde kadroyu güçlendirmek istediklerini ancak önce oyuncu gönderip yabancı kontenjanında yer açmaları gerektiğini söyledi.",
-      "date": "2026-12-23",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/23/okan-buruktan-transfer-aciklamasi-oncelikle-yabanci-kontenjaninda-yer-acmamiz-gerekiyor"
-    },
-    {
-      "category": "Transfer",
-      "text": "Habere göre Crystal Palace, Barış Alper Yılmaz için Türkiye'ye temsilci göndermeye hazırlanıyor; Dursun Özbek satışa sıcak bakmıyor.",
+      "text": "Lucas Torreira'nın menajeri Pablo Bentancur, oyuncu için kendisini arayan kulüpler olduğunu ve Türkiye'den de teklif yapmaya hazır olanların bulunduğunu söyledi.",
       "date": "2026-12-24",
-      "source_url": "https://www.sozcu.com.tr/galatasaray-in-yildizina-talip-cikti-turkiye-ye-temsilci-yollayacaklar-p393210"
-    },
-    {
-      "category": "Transfer",
-      "text": "Habere göre Galatasaray, Napoli'ye Gabriel Sara için görüşme izni vermedi.",
-      "date": "2026-12-24",
-      "source_url": "https://milliyet.com.tr/skorer/galatasaray-gabriel-sara-icin-son-noktayi-koydu-transfer-gorusmesine-ret-7729130"
-    },
-    {
-      "category": "Transfer",
-      "text": "İtalyan basınına göre Fiorentina'nın ilgilendiği Lucas Torreira, Galatasaray'dan ayrılmak istiyor.",
-      "date": "2026-12-24",
-      "source_url": "https://www.sporx.com/lucas-torreira-icin-ayrilik-iddiasi-SXHBQ1188023SXQ"
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-lucas-torreiranin-menajerinden-transfer-aciklamasi-turkiyeden-teklif-var-2649394"
     }
   ]
 }
