@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:14Z",
+  "updated": "2026-12-25T15:13Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -386,9 +386,75 @@
           "side": "h"
         }
       ]
+    },
+    {
+      "date": "",
+      "time_ist": "",
+      "date_note": "12-14 Oca",
+      "window_start": "2027-01-12",
+      "round": "Son 16",
+      "home": "Fenerbahçe",
+      "away": "Kocaelispor",
+      "tr": "",
+      "pt": "",
+      "hs": "",
+      "as": "",
+      "pens": "",
+      "events": []
+    },
+    {
+      "date": "",
+      "time_ist": "",
+      "date_note": "12-14 Oca",
+      "window_start": "2027-01-12",
+      "round": "Son 16",
+      "home": "Gaziantep FK",
+      "away": "Galatasaray",
+      "tr": "",
+      "pt": "",
+      "hs": "",
+      "as": "",
+      "pens": "",
+      "events": []
+    },
+    {
+      "date": "",
+      "time_ist": "",
+      "date_note": "12-14 Oca",
+      "window_start": "2027-01-12",
+      "round": "Son 16",
+      "home": "Kasımpaşa",
+      "away": "Beşiktaş",
+      "tr": "",
+      "pt": "",
+      "hs": "",
+      "as": "",
+      "pens": "",
+      "events": []
+    },
+    {
+      "date": "",
+      "time_ist": "",
+      "date_note": "12-14 Oca",
+      "window_start": "2027-01-12",
+      "round": "Son 16",
+      "home": "Çorum FK",
+      "away": "Trabzonspor",
+      "tr": "",
+      "pt": "",
+      "hs": "",
+      "as": "",
+      "pens": "",
+      "events": []
     }
   ],
   "gs_news": [
+    {
+      "category": "Transfer",
+      "text": "İtalyan basınına göre Sassuolo ve Monza, İlkay Gündoğan'ı transfer listesine aldı; yönetimin de sezon sonunu beklemeden ayrılık seçeneğini değerlendirdiği öne sürüldü.",
+      "date": "2026-12-25",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/serie-adan-ilkay-gundogan-surprizi-iki-talip-cikti-2649571"
+    },
     {
       "category": "Kulüp",
       "text": "RAMS Park'ta İtalya'dan getirilen hibrit çimin serimi perşembe günü tamamlandı; zeminin kullanılabilmesi için en fazla bir hafta beklenmesi istendi.",
@@ -424,12 +490,6 @@
       "text": "Galatasaray Sportif A.Ş. Bağımsız Yönetim Kurulu Üyesi Emin İmanov görevinden istifa etti; kulüp ayrılığı KAP'a bildirdi.",
       "date": "2026-12-24",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-istifa-kapa-bildirildi-2649425"
-    },
-    {
-      "category": "Transfer",
-      "text": "Lucas Torreira'nın menajeri Pablo Bentancur, oyuncu için kendisini arayan kulüpler olduğunu ve Türkiye'den de teklif yapmaya hazır olanların bulunduğunu söyledi.",
-      "date": "2026-12-24",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-lucas-torreiranin-menajerinden-transfer-aciklamasi-turkiyeden-teklif-var-2649394"
     }
   ]
 }
