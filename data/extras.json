@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:13Z",
+  "updated": "2026-12-25T21:13Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -450,22 +450,22 @@
   ],
   "gs_news": [
     {
+      "category": "Yönetim",
+      "text": "Başkan Dursun Özbek, devre arası transfer çalışmalarına 2-3 ay önce başladıklarını, eksikleri bildiklerini ve yabancı kuralı çerçevesinde kadro planlaması yaptıklarını söyledi.",
+      "date": "2026-12-25",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-baskani-dursun-ozbekten-transfer-mesaji-kimse-merak-etmesin-2649618"
+    },
+    {
+      "category": "Transfer",
+      "text": "A Spor'un haberine göre Galatasaray, 21 yaşındaki Rus orta saha Matvey Kislyak'ın transfer şartlarını öğrenmek için ilk temasları kurdu.",
+      "date": "2026-12-25",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayda-kislyak-operasyonu-fenerbahce-ve-besiktas-ile-de-anilmisti-2649612"
+    },
+    {
       "category": "Transfer",
       "text": "İtalyan basınına göre Sassuolo ve Monza, İlkay Gündoğan'ı transfer listesine aldı; yönetimin de sezon sonunu beklemeden ayrılık seçeneğini değerlendirdiği öne sürüldü.",
       "date": "2026-12-25",
       "source_url": "https://www.fanatik.com.tr/galatasaray/serie-adan-ilkay-gundogan-surprizi-iki-talip-cikti-2649571"
-    },
-    {
-      "category": "Kulüp",
-      "text": "RAMS Park'ta İtalya'dan getirilen hibrit çimin serimi perşembe günü tamamlandı; zeminin kullanılabilmesi için en fazla bir hafta beklenmesi istendi.",
-      "date": "2026-12-25",
-      "source_url": "https://www.sporx.com/rams-park-ta-yeni-zemin-icin-geri-sayim-SXHBQ1188242SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Habere göre Okan Buruk, Başakşehir'e kiralanması beklenen Renato Nhaga'nın ayrılığından kupadaki performansının ardından vazgeçti.",
-      "date": "2026-12-25",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-okan-buruk-ayriligi-son-anda-iptal-etti-galatasarayda-surpriz-gelisme-2649550"
     },
     {
       "category": "Transfer",
@@ -475,9 +475,9 @@
     },
     {
       "category": "Kulüp",
-      "text": "Florya Metin Oktay Tesisleri'nde yıkım ve hafriyat çalışmaları sürüyor; altyapı takımları bir süre daha Florya'da çalışıp sonra Kemerburgaz'a taşınacak.",
+      "text": "RAMS Park'ta İtalya'dan getirilen hibrit çimin serimi perşembe günü tamamlandı; zeminin kullanılabilmesi için en fazla bir hafta beklenmesi istendi.",
       "date": "2026-12-25",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayin-tarihe-taniklik-eden-florya-metin-oktay-tesisleri-yikiliyor-2649552"
+      "source_url": "https://www.sporx.com/rams-park-ta-yeni-zemin-icin-geri-sayim-SXHBQ1188242SXQ"
     },
     {
       "category": "Sakatlık",
