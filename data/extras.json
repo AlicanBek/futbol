@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:13Z",
+  "updated": "2026-12-26T11:40Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -450,46 +450,46 @@
   ],
   "gs_news": [
     {
+      "category": "Transfer",
+      "text": "Milliyet'in haberine göre Galatasaray, CSKA Moskova'nın 21 yaşındaki orta sahası Matvey Kislyak için kiralık ve zorunlu satın alma opsiyonlu, toplamı 25 milyon euroyu bulan ilk teklifini sundu.",
+      "date": "2026-12-26",
+      "source_url": "https://www.sporx.com/galatasaray-25-milyon-euro-yu-gozden-cikardi-SXHBQ1188484SXQ"
+    },
+    {
+      "category": "Transfer",
+      "text": "Habere göre yönetim, El Chadaille Bitshiabu ile sözleşme feshi konusunda anlaştı ve Leipzig'in onayını bekliyor; Lesley Ugochukwu'nun ise Everton'a gitmek üzere İngiltere'ye dönmesi bekleniyor.",
+      "date": "2026-12-26",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-yonetim-nesteri-vurdu-bitshiabu-ve-ugochukwunun-kaderi-belli-oldu-2649633"
+    },
+    {
+      "category": "Transfer",
+      "text": "Genç stoper Arda Ünyay'ın bonservisiyle Başakşehir'e gitmek üzere prensipte anlaştığı, resmi adımların kısa süre içinde atılmasının beklendiği bildirildi.",
+      "date": "2026-12-26",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayli-arda-unyay-basaksehir-yolunda-transferde-anlasma-tamam-2649631"
+    },
+    {
+      "category": "Transfer",
+      "text": "Sözleşmesi sezon sonunda bitecek Ismail Jakobs ile yola devam kararı alındığı ve prensip anlaşmasına varıldığı, mali detayların yeni yıldan sonra görüşüleceği öğrenildi.",
+      "date": "2026-12-26",
+      "source_url": "https://www.sporx.com/galatasaray-da-imza-an-meselesi-SXHBQ1188480SXQ"
+    },
+    {
       "category": "Yönetim",
-      "text": "Başkan Dursun Özbek, devre arası transfer çalışmalarına 2-3 ay önce başladıklarını, eksikleri bildiklerini ve yabancı kuralı çerçevesinde kadro planlaması yaptıklarını söyledi.",
-      "date": "2026-12-25",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-baskani-dursun-ozbekten-transfer-mesaji-kimse-merak-etmesin-2649618"
-    },
-    {
-      "category": "Transfer",
-      "text": "A Spor'un haberine göre Galatasaray, 21 yaşındaki Rus orta saha Matvey Kislyak'ın transfer şartlarını öğrenmek için ilk temasları kurdu.",
-      "date": "2026-12-25",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayda-kislyak-operasyonu-fenerbahce-ve-besiktas-ile-de-anilmisti-2649612"
-    },
-    {
-      "category": "Transfer",
-      "text": "İtalyan basınına göre Sassuolo ve Monza, İlkay Gündoğan'ı transfer listesine aldı; yönetimin de sezon sonunu beklemeden ayrılık seçeneğini değerlendirdiği öne sürüldü.",
-      "date": "2026-12-25",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/serie-adan-ilkay-gundogan-surprizi-iki-talip-cikti-2649571"
-    },
-    {
-      "category": "Transfer",
-      "text": "Habere göre Leroy Sané menajerlerine ayrılmayı düşünmediğini bildirdi; teknik heyet ve yönetim ise gelecek teklifleri değerlendirmeye açık.",
-      "date": "2026-12-25",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/saneden-olay-galatasaray-karari-menajeri-ile-gorustu-2649560"
+      "text": "Başkan Dursun Özbek yeni yıl etkinliğinde kulüp bütçesinin 2022'deki 130 milyon eurodan yaklaşık 480 milyon euroya çıktığını ve Kemerburgaz'da inşaatına başlanan akademi binasının yaklaşık 6 ayda biteceğini söyledi.",
+      "date": "2026-12-26",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-baskani-dursun-ozbek-satasmalar-durmaksizin-suruyor-2649637"
     },
     {
       "category": "Kulüp",
-      "text": "RAMS Park'ta İtalya'dan getirilen hibrit çimin serimi perşembe günü tamamlandı; zeminin kullanılabilmesi için en fazla bir hafta beklenmesi istendi.",
+      "text": "Dursun Özbek, RAMS Park'ta tüm çimlerin yenilendiğini ve yeni zeminin en ekstrem iklim koşulları dikkate alınarak hazırlandığını açıkladı.",
       "date": "2026-12-25",
-      "source_url": "https://www.sporx.com/rams-park-ta-yeni-zemin-icin-geri-sayim-SXHBQ1188242SXQ"
+      "source_url": "https://www.sporx.com/dursun-ozbek-ten-rams-park-in-zemini-icin-aciklama-SXHBQ1188406SXQ"
     },
     {
       "category": "Sakatlık",
       "text": "Kulüp, Victor Osimhen'in Kemerburgaz'da, Rafael Leão'nun ise izinli olduğu Portekiz'de fizyoterapistler eşliğinde salonda ve sahada çalıştığını, dönüş programlarının planlandığı gibi sürdüğünü açıkladı.",
       "date": "2026-12-24",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraydan-victor-osimhen-ve-rafael-leao-aciklamasi-calismalara-basladilar-2649495"
-    },
-    {
-      "category": "Yönetim",
-      "text": "Galatasaray Sportif A.Ş. Bağımsız Yönetim Kurulu Üyesi Emin İmanov görevinden istifa etti; kulüp ayrılığı KAP'a bildirdi.",
-      "date": "2026-12-24",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-istifa-kapa-bildirildi-2649425"
     }
   ]
 }
