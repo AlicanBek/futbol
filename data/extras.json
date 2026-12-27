@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T09:13Z",
+  "updated": "2026-12-27T15:52Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -451,45 +451,45 @@
   "gs_news": [
     {
       "category": "Transfer",
+      "text": "La Gazzetta dello Sport'a dayandırılan habere göre Napoli, Barış Alper Yılmaz ile temaslarını sıklaştırdı ve uygun şartlar oluşursa teklif yapabilir.",
+      "date": "2026-12-27",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayin-yildizi-baris-alper-yilmaza-dev-talip-italyadan-bomba-iddia-2649787"
+    },
+    {
+      "category": "Transfer",
       "text": "Il Mattino'ya dayandırılan habere göre Napoli, Gabriel Sara için Galatasaray'a 25 milyon euroluk resmi teklif sunmaya hazırlanıyor.",
       "date": "2026-12-27",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-napoliden-gabriel-saraya-servet-italyan-basini-bonservisini-duyurdu-2649739"
     },
     {
       "category": "Transfer",
-      "text": "Galatasaray'ın Matvey Kislyak için CSKA Moskova'ya 25 milyon euro satın alma opsiyonlu kiralama teklifi sunduğu, Rus kulübünün devre arası ayrılığına soğuk baksa da görüşmelere kapıyı kapatmadığı bildirildi.",
+      "text": "Galatasaray'ın Matvey Kislyak için CSKA Moskova'ya 25 milyon euro satın alma opsiyonlu kiralama teklifi sunduğu ve görüşmelerin başladığı bildirildi.",
       "date": "2026-12-27",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraydan-kislyak-icin-resmi-teklif-pazarliklar-basladi-2649722"
     },
     {
       "category": "Transfer",
-      "text": "İddiaya göre Zenit'in Yunus Akgün için yaptığı 30 milyon euroluk teklifi hem yönetim hem de oyuncu reddetti.",
+      "text": "İddiaya göre Zenit'in Yunus Akgün için yaptığı 30 milyon euroluk teklifi yönetim reddetti.",
       "date": "2026-12-27",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-yunus-akgune-surpriz-teklif-yonetim-bir-saniye-bile-dusunmedi-2649711"
     },
     {
       "category": "Transfer",
-      "text": "Habere göre yönetim, El Chadaille Bitshiabu ile sözleşme feshi konusunda anlaştı ve Leipzig'in onayını bekliyor; Lesley Ugochukwu'nun ise Everton'a gitmek üzere İngiltere'ye dönmesi bekleniyor.",
+      "text": "Habere göre yönetim, El Chadaille Bitshiabu ile sözleşme feshi konusunda anlaştı ve Leipzig'in onayını bekliyor; Lesley Ugochukwu ile de yolların ayrılması planlanıyor.",
       "date": "2026-12-26",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-yonetim-nesteri-vurdu-bitshiabu-ve-ugochukwunun-kaderi-belli-oldu-2649633"
     },
     {
-      "category": "Transfer",
-      "text": "Genç stoper Arda Ünyay'ın bonservisiyle Başakşehir'e gitmek üzere prensipte anlaştığı, resmi adımların kısa süre içinde atılmasının beklendiği bildirildi.",
-      "date": "2026-12-26",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayli-arda-unyay-basaksehir-yolunda-transferde-anlasma-tamam-2649631"
-    },
-    {
       "category": "Yönetim",
-      "text": "Başkan Dursun Özbek yeni yıl etkinliğinde kulüp bütçesinin 2022'deki 130 milyon eurodan yaklaşık 480 milyon euroya çıktığını ve Kemerburgaz'da inşaatına başlanan akademi binasının yaklaşık 6 ayda biteceğini söyledi.",
+      "text": "Başkan Dursun Özbek yeni yıl etkinliğinde kulübün bütçesindeki artışı ve tesisleşme projelerini anlattı, kulübe yönelik eleştirilere tepki göstererek camiaya birlik çağrısı yaptı.",
       "date": "2026-12-26",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-baskani-dursun-ozbek-satasmalar-durmaksizin-suruyor-2649637"
     },
     {
       "category": "Sakatlık",
-      "text": "Kulüp, Victor Osimhen'in Kemerburgaz'da, Rafael Leão'nun ise izinli olduğu Portekiz'de fizyoterapistler eşliğinde salonda ve sahada çalıştığını, dönüş programlarının planlandığı gibi sürdüğünü açıkladı.",
+      "text": "Kulüp, Victor Osimhen ve Rafael Leão'nun tedavi ve sahaya dönüş çalışmalarının fizyoterapistler eşliğinde özel programla planlandığı gibi sürdüğünü açıkladı.",
       "date": "2026-12-24",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraydan-victor-osimhen-ve-rafael-leao-aciklamasi-calismalara-basladilar-2649495"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/24/galatasaraydan-iki-yildiz-oyuncu-hakkinda-sakatlik-aciklamasi"
     }
   ]
 }
