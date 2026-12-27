@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:18Z",
+  "updated": "2026-12-27T09:13Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -451,15 +451,21 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "Tivibu Spor'a dayandırılan iddiaya göre Galatasaray, Trabzonspor'dan ayrılması beklenen Paul Onuachu'yu transfer gündemine aldı ve Nijeryalı golcü de bu transfere sıcak bakıyor.",
-      "date": "2026-12-26",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasaraydan-paul-onuachu-surprizi-trabzonspor-transfere-sicak-2649708"
+      "text": "Il Mattino'ya dayandırılan habere göre Napoli, Gabriel Sara için Galatasaray'a 25 milyon euroluk resmi teklif sunmaya hazırlanıyor.",
+      "date": "2026-12-27",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-napoliden-gabriel-saraya-servet-italyan-basini-bonservisini-duyurdu-2649739"
     },
     {
       "category": "Transfer",
-      "text": "Milliyet'in haberine göre Galatasaray, CSKA Moskova'nın 21 yaşındaki orta sahası Matvey Kislyak için kiralık ve zorunlu satın alma opsiyonlu, toplamı 25 milyon euroyu bulan ilk teklifini sundu.",
-      "date": "2026-12-26",
-      "source_url": "https://www.sporx.com/galatasaray-25-milyon-euro-yu-gozden-cikardi-SXHBQ1188484SXQ"
+      "text": "Galatasaray'ın Matvey Kislyak için CSKA Moskova'ya 25 milyon euro satın alma opsiyonlu kiralama teklifi sunduğu, Rus kulübünün devre arası ayrılığına soğuk baksa da görüşmelere kapıyı kapatmadığı bildirildi.",
+      "date": "2026-12-27",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraydan-kislyak-icin-resmi-teklif-pazarliklar-basladi-2649722"
+    },
+    {
+      "category": "Transfer",
+      "text": "İddiaya göre Zenit'in Yunus Akgün için yaptığı 30 milyon euroluk teklifi hem yönetim hem de oyuncu reddetti.",
+      "date": "2026-12-27",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-yunus-akgune-surpriz-teklif-yonetim-bir-saniye-bile-dusunmedi-2649711"
     },
     {
       "category": "Transfer",
@@ -478,12 +484,6 @@
       "text": "Başkan Dursun Özbek yeni yıl etkinliğinde kulüp bütçesinin 2022'deki 130 milyon eurodan yaklaşık 480 milyon euroya çıktığını ve Kemerburgaz'da inşaatına başlanan akademi binasının yaklaşık 6 ayda biteceğini söyledi.",
       "date": "2026-12-26",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-baskani-dursun-ozbek-satasmalar-durmaksizin-suruyor-2649637"
-    },
-    {
-      "category": "Kulüp",
-      "text": "Dursun Özbek, RAMS Park'ta tüm çimlerin yenilendiğini ve yeni zeminin en ekstrem iklim koşulları dikkate alınarak hazırlandığını açıkladı.",
-      "date": "2026-12-25",
-      "source_url": "https://www.sporx.com/dursun-ozbek-ten-rams-park-in-zemini-icin-aciklama-SXHBQ1188406SXQ"
     },
     {
       "category": "Sakatlık",
