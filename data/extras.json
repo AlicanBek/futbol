@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T15:52Z",
+  "updated": "2026-12-27T21:36Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -451,43 +451,43 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "La Gazzetta dello Sport'a dayandırılan habere göre Napoli, Barış Alper Yılmaz ile temaslarını sıklaştırdı ve uygun şartlar oluşursa teklif yapabilir.",
+      "text": "Başakşehir'in Arda Ünyay transferinde sona yaklaştığı ve Galatasaray'dan iki ismi daha gündemine aldığı bildirildi.",
+      "date": "2026-12-27",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-basaksehir-fk-transferde-galatasarayin-kapisina-dayandi-arda-unyay-tamam-listede-iki-isim-daha-var-2649790"
+    },
+    {
+      "category": "Transfer",
+      "text": "La Gazzetta dello Sport'a dayandırılan habere göre Napoli, Barış Alper Yılmaz'a yeniden ilgi gösteriyor; kulüpler arasında henüz resmi temas yok.",
       "date": "2026-12-27",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayin-yildizi-baris-alper-yilmaza-dev-talip-italyadan-bomba-iddia-2649787"
     },
     {
+      "category": "Ceza",
+      "text": "Alanyaspor maçında sezonun dördüncü sarı kartını gören Roland Sallai, ligde Gaziantep FK karşılaşmasında cezalı olacak.",
+      "date": "2026-12-27",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-kart-raporu-aciklandi-iki-yildiz-zirvede-5-futbolcu-ceza-aldi-2649743"
+    },
+    {
       "category": "Transfer",
-      "text": "Il Mattino'ya dayandırılan habere göre Napoli, Gabriel Sara için Galatasaray'a 25 milyon euroluk resmi teklif sunmaya hazırlanıyor.",
+      "text": "Il Mattino'ya dayandırılan habere göre Napoli, Gabriel Sara için 25 milyon euroluk teklif hazırlığında.",
       "date": "2026-12-27",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-napoliden-gabriel-saraya-servet-italyan-basini-bonservisini-duyurdu-2649739"
     },
     {
       "category": "Transfer",
-      "text": "Galatasaray'ın Matvey Kislyak için CSKA Moskova'ya 25 milyon euro satın alma opsiyonlu kiralama teklifi sunduğu ve görüşmelerin başladığı bildirildi.",
+      "text": "Galatasaray'ın Matvey Kislyak için CSKA Moskova'ya satın alma opsiyonlu kiralama teklifi sunduğu ve pazarlıkların başladığı bildirildi.",
       "date": "2026-12-27",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraydan-kislyak-icin-resmi-teklif-pazarliklar-basladi-2649722"
     },
     {
-      "category": "Transfer",
-      "text": "İddiaya göre Zenit'in Yunus Akgün için yaptığı 30 milyon euroluk teklifi yönetim reddetti.",
-      "date": "2026-12-27",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-yunus-akgune-surpriz-teklif-yonetim-bir-saniye-bile-dusunmedi-2649711"
-    },
-    {
-      "category": "Transfer",
-      "text": "Habere göre yönetim, El Chadaille Bitshiabu ile sözleşme feshi konusunda anlaştı ve Leipzig'in onayını bekliyor; Lesley Ugochukwu ile de yolların ayrılması planlanıyor.",
-      "date": "2026-12-26",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-yonetim-nesteri-vurdu-bitshiabu-ve-ugochukwunun-kaderi-belli-oldu-2649633"
-    },
-    {
       "category": "Yönetim",
-      "text": "Başkan Dursun Özbek yeni yıl etkinliğinde kulübün bütçesindeki artışı ve tesisleşme projelerini anlattı, kulübe yönelik eleştirilere tepki göstererek camiaya birlik çağrısı yaptı.",
+      "text": "Başkan Dursun Özbek yeni yıl etkinliğinde tesisleşme projelerini anlattı ve kulübe yönelik sataşmaların durmaksızın sürdüğünü söyledi.",
       "date": "2026-12-26",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-baskani-dursun-ozbek-satasmalar-durmaksizin-suruyor-2649637"
     },
     {
       "category": "Sakatlık",
-      "text": "Kulüp, Victor Osimhen ve Rafael Leão'nun tedavi ve sahaya dönüş çalışmalarının fizyoterapistler eşliğinde özel programla planlandığı gibi sürdüğünü açıkladı.",
+      "text": "Kulüp, Victor Osimhen ve Rafael Leão'nun tedavi ve sahaya dönüş çalışmalarının fizyoterapistler eşliğinde özel programla sürdüğünü açıkladı.",
       "date": "2026-12-24",
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/24/galatasaraydan-iki-yildiz-oyuncu-hakkinda-sakatlik-aciklamasi"
     }
