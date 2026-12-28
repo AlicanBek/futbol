@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:36Z",
+  "updated": "2026-12-28T09:04Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -450,28 +450,28 @@
   ],
   "gs_news": [
     {
-      "category": "Transfer",
-      "text": "Başakşehir'in Arda Ünyay transferinde sona yaklaştığı ve Galatasaray'dan iki ismi daha gündemine aldığı bildirildi.",
-      "date": "2026-12-27",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-basaksehir-fk-transferde-galatasarayin-kapisina-dayandi-arda-unyay-tamam-listede-iki-isim-daha-var-2649790"
+      "category": "Sakatlık",
+      "text": "Amedspor maçından beri sakat olan Rafael Leão'nun dönüşünün uzadığı ve Şampiyonlar Ligi'nde kalan iki maçta forma giymesinin zor olduğu bildirildi.",
+      "date": "2026-12-28",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-rafael-leaodan-galatasarayi-kahreden-haber-geri-donus-maci-moralleri-bozdu-2649841"
     },
     {
       "category": "Transfer",
-      "text": "La Gazzetta dello Sport'a dayandırılan habere göre Napoli, Barış Alper Yılmaz'a yeniden ilgi gösteriyor; kulüpler arasında henüz resmi temas yok.",
-      "date": "2026-12-27",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayin-yildizi-baris-alper-yilmaza-dev-talip-italyadan-bomba-iddia-2649787"
-    },
-    {
-      "category": "Ceza",
-      "text": "Alanyaspor maçında sezonun dördüncü sarı kartını gören Roland Sallai, ligde Gaziantep FK karşılaşmasında cezalı olacak.",
-      "date": "2026-12-27",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-kart-raporu-aciklandi-iki-yildiz-zirvede-5-futbolcu-ceza-aldi-2649743"
+      "text": "Leroy Sané'nin devre arasında ayrılmayı düşünmediği, Okan Buruk'un da oyuncunun gitmesini istemediği öğrenildi.",
+      "date": "2026-12-28",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-leroy-sanenin-gelecegi-netlesti-okan-buruk-kararini-verdi-2649821"
     },
     {
       "category": "Transfer",
-      "text": "Il Mattino'ya dayandırılan habere göre Napoli, Gabriel Sara için 25 milyon euroluk teklif hazırlığında.",
-      "date": "2026-12-27",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-napoliden-gabriel-saraya-servet-italyan-basini-bonservisini-duyurdu-2649739"
+      "text": "Adı yeniden Fiorentina ile anılan Lucas Torreira için yönetimin yeni sözleşme görüşmesi yapmaya hazırlandığı bildirildi.",
+      "date": "2026-12-28",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasaraydan-lucas-torreira-plani-fiorentina-iddialari-sonrasi-hareketli-saatler-2649843"
+    },
+    {
+      "category": "Transfer",
+      "text": "Aston Villa'da geleceği belirsiz olan Tammy Abraham'ın Galatasaray'a önerildiği, kulübün henüz resmi temasa geçmediği ve kararı teknik heyetin vereceği belirtildi.",
+      "date": "2026-12-28",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraya-tammy-abraham-onerildi-transferde-son-karari-teknik-heyet-verecek-2649816"
     },
     {
       "category": "Transfer",
@@ -480,16 +480,16 @@
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraydan-kislyak-icin-resmi-teklif-pazarliklar-basladi-2649722"
     },
     {
+      "category": "Ceza",
+      "text": "Alanyaspor maçında sezonun dördüncü sarı kartını gören Roland Sallai, ligde Gaziantep FK karşılaşmasında cezalı olacak.",
+      "date": "2026-12-27",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-kart-raporu-aciklandi-iki-yildiz-zirvede-5-futbolcu-ceza-aldi-2649743"
+    },
+    {
       "category": "Yönetim",
       "text": "Başkan Dursun Özbek yeni yıl etkinliğinde tesisleşme projelerini anlattı ve kulübe yönelik sataşmaların durmaksızın sürdüğünü söyledi.",
       "date": "2026-12-26",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-baskani-dursun-ozbek-satasmalar-durmaksizin-suruyor-2649637"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Kulüp, Victor Osimhen ve Rafael Leão'nun tedavi ve sahaya dönüş çalışmalarının fizyoterapistler eşliğinde özel programla sürdüğünü açıkladı.",
-      "date": "2026-12-24",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/24/galatasaraydan-iki-yildiz-oyuncu-hakkinda-sakatlik-aciklamasi"
     }
   ]
 }
