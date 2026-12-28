@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:04Z",
+  "updated": "2026-12-28T17:30Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -388,25 +388,10 @@
       ]
     },
     {
-      "date": "",
-      "time_ist": "",
-      "date_note": "12-14 Oca",
-      "window_start": "2027-01-12",
-      "round": "Son 16",
-      "home": "Fenerbahçe",
-      "away": "Kocaelispor",
-      "tr": "",
-      "pt": "",
-      "hs": "",
-      "as": "",
-      "pens": "",
-      "events": []
-    },
-    {
-      "date": "",
-      "time_ist": "",
-      "date_note": "12-14 Oca",
-      "window_start": "2027-01-12",
+      "date": "2027-01-12",
+      "time_ist": "20:30",
+      "date_note": "",
+      "window_start": "",
       "round": "Son 16",
       "home": "Gaziantep FK",
       "away": "Galatasaray",
@@ -418,13 +403,13 @@
       "events": []
     },
     {
-      "date": "",
-      "time_ist": "",
-      "date_note": "12-14 Oca",
-      "window_start": "2027-01-12",
+      "date": "2027-01-13",
+      "time_ist": "18:00",
+      "date_note": "",
+      "window_start": "",
       "round": "Son 16",
-      "home": "Kasımpaşa",
-      "away": "Beşiktaş",
+      "home": "Çorum FK",
+      "away": "Trabzonspor",
       "tr": "",
       "pt": "",
       "hs": "",
@@ -433,13 +418,28 @@
       "events": []
     },
     {
-      "date": "",
-      "time_ist": "",
-      "date_note": "12-14 Oca",
-      "window_start": "2027-01-12",
+      "date": "2027-01-13",
+      "time_ist": "20:30",
+      "date_note": "",
+      "window_start": "",
       "round": "Son 16",
-      "home": "Çorum FK",
-      "away": "Trabzonspor",
+      "home": "Fenerbahçe",
+      "away": "Kocaelispor",
+      "tr": "",
+      "pt": "",
+      "hs": "",
+      "as": "",
+      "pens": "",
+      "events": []
+    },
+    {
+      "date": "2027-01-14",
+      "time_ist": "20:30",
+      "date_note": "",
+      "window_start": "",
+      "round": "Son 16",
+      "home": "Kasımpaşa",
+      "away": "Beşiktaş",
       "tr": "",
       "pt": "",
       "hs": "",
@@ -451,27 +451,27 @@
   "gs_news": [
     {
       "category": "Sakatlık",
-      "text": "Amedspor maçından beri sakat olan Rafael Leão'nun dönüşünün uzadığı ve Şampiyonlar Ligi'nde kalan iki maçta forma giymesinin zor olduğu bildirildi.",
+      "text": "Rafael Leão'nun Şampiyonlar Ligi'ndeki Feyenoord ve PSG maçlarını da kaçıracağı, sağlık heyetinin oyuncuyu 31 Ocak'taki Erzurumspor maçına yetiştirmeyi hedeflediği öne sürüldü.",
       "date": "2026-12-28",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-rafael-leaodan-galatasarayi-kahreden-haber-geri-donus-maci-moralleri-bozdu-2649841"
+      "source_url": "https://www.ahaber.com.tr/spor/galatasaray/2026/12/28/osimhen-ve-leao-sakatliklariyla-ugrasan-galatasaraya-bir-kotu-haber-daha-feyenoord-ve-psg-maclarinda-olmayacak"
     },
     {
       "category": "Transfer",
-      "text": "Leroy Sané'nin devre arasında ayrılmayı düşünmediği, Okan Buruk'un da oyuncunun gitmesini istemediği öğrenildi.",
+      "text": "Galatasaray'ın, yabancı kontenjanında yer açılması halinde eski oyuncusu Noa Lang için Napoli'ye yeniden adım atmayı düşündüğü öne sürüldü.",
       "date": "2026-12-28",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-leroy-sanenin-gelecegi-netlesti-okan-buruk-kararini-verdi-2649821"
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-napoliden-noa-langa-sarti-izin-galatasaraya-italyadan-haber-var-transferde-hareketli-dakikalar-2649886"
     },
     {
       "category": "Transfer",
-      "text": "Adı yeniden Fiorentina ile anılan Lucas Torreira için yönetimin yeni sözleşme görüşmesi yapmaya hazırlandığı bildirildi.",
+      "text": "Yönetimin, sözleşmesi 2028'de bitecek Lucas Torreira'ya maaş iyileştirmesiyle birlikte 2030'a kadar uzatma teklif etmeye hazırlandığı bildirildi.",
       "date": "2026-12-28",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasaraydan-lucas-torreira-plani-fiorentina-iddialari-sonrasi-hareketli-saatler-2649843"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/28/galatasaraya-mujdeli-haber-taraftarin-sevgilisi-imzayi-atiyor"
     },
     {
       "category": "Transfer",
-      "text": "Aston Villa'da geleceği belirsiz olan Tammy Abraham'ın Galatasaray'a önerildiği, kulübün henüz resmi temasa geçmediği ve kararı teknik heyetin vereceği belirtildi.",
+      "text": "Bu sezon süre bulamayan genç oyuncular Can Armando Güner ve Eyüp Aydın'ın ocak ayında takımdan ayrılması bekleniyor.",
       "date": "2026-12-28",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraya-tammy-abraham-onerildi-transferde-son-karari-teknik-heyet-verecek-2649816"
+      "source_url": "https://www.sporx.com/galatasaray-iki-genc-ismi-gonderiyor-SXHBQ1188919SXQ"
     },
     {
       "category": "Transfer",
@@ -487,9 +487,9 @@
     },
     {
       "category": "Yönetim",
-      "text": "Başkan Dursun Özbek yeni yıl etkinliğinde tesisleşme projelerini anlattı ve kulübe yönelik sataşmaların durmaksızın sürdüğünü söyledi.",
-      "date": "2026-12-26",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-baskani-dursun-ozbek-satasmalar-durmaksizin-suruyor-2649637"
+      "text": "Başkan Dursun Özbek, Ekol TV'de kulübün mali durumunu anlattı ve ara transfer döneminde takviye yapılacağını söyledi.",
+      "date": "2026-12-25",
+      "source_url": "https://www.fotospor.com.tr/galatasaray/dursun-ozbekten-taraftara-transfer-mujdesi-720165"
     }
   ]
 }
