@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:02Z",
+  "updated": "2026-12-29T19:20Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -451,21 +451,21 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "RB Leipzig'den kiralık olan stoper El Chadaille Bitshiabu'nun kiralık sözleşmesinin erken sonlandırılması için Alman kulübüyle görüşüldüğü ve oyuncunun Leipzig'e döneceği bildirildi.",
+      "text": "RB Leipzig'den kiralanan stoper El Chadaille Bitshiabu'nun kiralık sözleşmesinin sonlandırılması için Alman kulübüyle görüşmelerin sürdüğü ve oyuncunun Leipzig'e döneceği bildirildi.",
       "date": "2026-12-29",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/29/galatasarayda-ilk-ayrilik-gerceklesiyor-okan-buruk-biletini-kesti"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/29/bitshiabu-donuyor"
     },
     {
       "category": "Transfer",
-      "text": "Galatasaray'ın Al Ittihad'ın 20 yaşındaki Nijeryalı forveti George Ilenikhena için satın alma opsiyonlu kiralama teklifi hazırladığı öne sürüldü.",
+      "text": "Sözleşmesi sezon sonunda bitecek Kazımcan Karataş'ın uzatma istemediği, yönetimin ocakta teklif gelirse oyuncuyu satmaya sıcak baktığı öne sürüldü.",
       "date": "2026-12-29",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/29/okan-buruk-transfere-onay-verdi-galatasaray-yonetimi-forveti-suudi-arabistandan-getirecek"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/29/sozlesme-uzatmiyor"
     },
     {
       "category": "Transfer",
-      "text": "Galatasaray'ın CSKA Moskova'dan Matvey Kislyak için 5 maç şartına bağlı satın alma opsiyonlu kiralama formülü üzerinde çalıştığı öne sürüldü.",
+      "text": "İtalyan basınına göre Napoli, Noa Lang'ı takasta kullanarak Barış Alper Yılmaz'a talip olmaya hazırlanıyor, Galatasaray yönetimi ise oyuncuyla yollarını ayırmak istemiyor.",
       "date": "2026-12-29",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/29/galatasarayin-matvey-kislyak-plani-belli-oldu-opsiyonlu-teklif-hazirlaniyor"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/29/napoli-kapida"
     },
     {
       "category": "Yönetim",
@@ -481,15 +481,15 @@
     },
     {
       "category": "Transfer",
-      "text": "Yönetimin, sözleşmesi 2028'de bitecek Lucas Torreira'ya maaş iyileştirmesiyle birlikte 2030'a kadar uzatma teklif etmeye hazırlandığı bildirildi.",
+      "text": "Yönetimin, sözleşmesi 2028'de bitecek Lucas Torreira'ya 2030'a kadar uzatma teklif etmeyi planladığı bildirildi.",
       "date": "2026-12-28",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/28/galatasaraya-mujdeli-haber-taraftarin-sevgilisi-imzayi-atiyor"
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasaraydan-lucas-torreira-plani-fiorentina-iddialari-sonrasi-hareketli-saatler-2649843"
     },
     {
-      "category": "Ceza",
-      "text": "Alanyaspor maçında sezonun dördüncü sarı kartını gören Roland Sallai, ligde Gaziantep FK karşılaşmasında cezalı olacak.",
-      "date": "2026-12-27",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-kart-raporu-aciklandi-iki-yildiz-zirvede-5-futbolcu-ceza-aldi-2649743"
+      "category": "Yönetim",
+      "text": "Galatasaray Sportif A.Ş. bağımsız yönetim kurulu üyesi Emin İmanov'un istifa ettiği KAP'a bildirildi.",
+      "date": "2026-12-24",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/24/galatasarayda-istifa-resmen-aciklandi"
     }
   ]
 }
