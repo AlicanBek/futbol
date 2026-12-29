@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:30Z",
+  "updated": "2026-12-29T07:44Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -450,16 +450,34 @@
   ],
   "gs_news": [
     {
+      "category": "Transfer",
+      "text": "RB Leipzig'den kiralık olan stoper El Chadaille Bitshiabu'nun kiralık sözleşmesinin erken sonlandırılması için Alman kulübüyle görüşüldüğü ve oyuncunun Leipzig'e döneceği bildirildi.",
+      "date": "2026-12-29",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/29/galatasarayda-ilk-ayrilik-gerceklesiyor-okan-buruk-biletini-kesti"
+    },
+    {
+      "category": "Transfer",
+      "text": "Galatasaray'ın Al Ittihad'ın 20 yaşındaki Nijeryalı forveti George Ilenikhena için satın alma opsiyonlu kiralama teklifi hazırladığı öne sürüldü.",
+      "date": "2026-12-29",
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/29/okan-buruk-transfere-onay-verdi-galatasaray-yonetimi-forveti-suudi-arabistandan-getirecek"
+    },
+    {
+      "category": "Transfer",
+      "text": "Galatasaray'ın CSKA Moskova'dan Matvey Kislyak için 5 maç şartına bağlı satın alma opsiyonlu kiralama formülü üzerinde çalıştığı öne sürüldü.",
+      "date": "2026-12-29",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/29/galatasarayin-matvey-kislyak-plani-belli-oldu-opsiyonlu-teklif-hazirlaniyor"
+    },
+    {
+      "category": "Yönetim",
+      "text": "Başkan Dursun Özbek, Avrupa'da ve ligde en iyisini yapacaklarını söyleyerek taraftara güven mesajı verdi.",
+      "date": "2026-12-28",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-baskani-dursun-ozbek-avrupa-ve-ligde-en-iyisini-yapacagiz-2649934"
+    },
+    {
       "category": "Sakatlık",
       "text": "Rafael Leão'nun Şampiyonlar Ligi'ndeki Feyenoord ve PSG maçlarını da kaçıracağı, sağlık heyetinin oyuncuyu 31 Ocak'taki Erzurumspor maçına yetiştirmeyi hedeflediği öne sürüldü.",
       "date": "2026-12-28",
       "source_url": "https://www.ahaber.com.tr/spor/galatasaray/2026/12/28/osimhen-ve-leao-sakatliklariyla-ugrasan-galatasaraya-bir-kotu-haber-daha-feyenoord-ve-psg-maclarinda-olmayacak"
-    },
-    {
-      "category": "Transfer",
-      "text": "Galatasaray'ın, yabancı kontenjanında yer açılması halinde eski oyuncusu Noa Lang için Napoli'ye yeniden adım atmayı düşündüğü öne sürüldü.",
-      "date": "2026-12-28",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-napoliden-noa-langa-sarti-izin-galatasaraya-italyadan-haber-var-transferde-hareketli-dakikalar-2649886"
     },
     {
       "category": "Transfer",
@@ -468,28 +486,10 @@
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/28/galatasaraya-mujdeli-haber-taraftarin-sevgilisi-imzayi-atiyor"
     },
     {
-      "category": "Transfer",
-      "text": "Bu sezon süre bulamayan genç oyuncular Can Armando Güner ve Eyüp Aydın'ın ocak ayında takımdan ayrılması bekleniyor.",
-      "date": "2026-12-28",
-      "source_url": "https://www.sporx.com/galatasaray-iki-genc-ismi-gonderiyor-SXHBQ1188919SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Galatasaray'ın Matvey Kislyak için CSKA Moskova'ya satın alma opsiyonlu kiralama teklifi sunduğu ve pazarlıkların başladığı bildirildi.",
-      "date": "2026-12-27",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraydan-kislyak-icin-resmi-teklif-pazarliklar-basladi-2649722"
-    },
-    {
       "category": "Ceza",
       "text": "Alanyaspor maçında sezonun dördüncü sarı kartını gören Roland Sallai, ligde Gaziantep FK karşılaşmasında cezalı olacak.",
       "date": "2026-12-27",
       "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-kart-raporu-aciklandi-iki-yildiz-zirvede-5-futbolcu-ceza-aldi-2649743"
-    },
-    {
-      "category": "Yönetim",
-      "text": "Başkan Dursun Özbek, Ekol TV'de kulübün mali durumunu anlattı ve ara transfer döneminde takviye yapılacağını söyledi.",
-      "date": "2026-12-25",
-      "source_url": "https://www.fotospor.com.tr/galatasaray/dursun-ozbekten-taraftara-transfer-mujdesi-720165"
     }
   ]
 }
