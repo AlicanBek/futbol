@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:44Z",
+  "updated": "2026-12-30T15:06Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -450,6 +450,36 @@
   ],
   "gs_news": [
     {
+      "category": "Yönetim",
+      "text": "Kulüp disiplin kurulunun eski ikinci başkan Metin Öztürk'e ihtar, Abdullah Kavukcu'ya kınama cezası verdiği aktarıldı; Öztürk kararı sosyal medyadan eleştirdi.",
+      "date": "2026-12-30",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/metin-ozturkten-disiplin-kararina-sert-tepki-kabullenmem-mumkun-degil"
+    },
+    {
+      "category": "Sakatlık",
+      "text": "Sağ arka adalesinden sakatlanan Rafael Leão'nun tedavisinin olumlu seyrettiği ve en geç 27 Ocak'taki PSG maçında dönmesinin planlandığı bildirildi.",
+      "date": "2026-12-30",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/leao-icin-hedef-psg"
+    },
+    {
+      "category": "Transfer",
+      "text": "Aleksey Batrakov ile sözleşme revizesinde anlaşıldığı ve serbest kalma bedelinin 55 milyon eurodan 85 milyon euroya çıkarıldığı bildirildi.",
+      "date": "2026-12-30",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/batrakovda-islem-tamam"
+    },
+    {
+      "category": "Transfer",
+      "text": "Yönetimin, Crystal Palace, Newcastle United ve Napoli'nin ilgilendiği Barış Alper Yılmaz'ın ayrılığına izin vermeyi düşünmediği bildirildi.",
+      "date": "2026-12-30",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/baris-alpere-izin-yok"
+    },
+    {
+      "category": "Transfer",
+      "text": "Ocakta yolların ayrılmasının beklendiği öne sürülen Leroy Sané'nin takımdan ayrılmayı düşünmediği bildirildi.",
+      "date": "2026-12-30",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/galatasarayda-buyuk-sok-saneden-gundemi-sarsacak-karar"
+    },
+    {
       "category": "Transfer",
       "text": "Okan Buruk'un istediği RB Leipzig forveti Romulo için Alman kulübünün 35 milyon euro talep ettiği, Galatasaray'ın satın alma opsiyonlu kiralama formülü üzerinde durduğu öne sürüldü.",
       "date": "2026-12-30",
@@ -460,30 +490,6 @@
       "text": "RB Leipzig'den kiralanan stoper El Chadaille Bitshiabu'nun kiralık sözleşmesinin sonlandırılması için görüşmelerin sürdüğü ve oyuncunun Leipzig'e döneceği bildirildi.",
       "date": "2026-12-29",
       "source_url": "https://fotomac.com.tr/galatasaray/2026/12/29/galatasarayda-ilk-ayrilik-gerceklesiyor-okan-buruk-biletini-kesti"
-    },
-    {
-      "category": "Yönetim",
-      "text": "Başkan Dursun Özbek, Süper Lig'de ve Avrupa'da en iyisini yapacaklarını söyleyerek taraftara güven mesajı verdi.",
-      "date": "2026-12-29",
-      "source_url": "https://www.ahaber.com.tr/spor/galatasaray/2026/12/29/dursun-ozbekten-galatasaray-taraftarina-mesaj-en-iyisini-yapacagiz"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Rafael Leão'nun Şampiyonlar Ligi'ndeki Feyenoord ve PSG maçlarında da forma giyemeyeceği öne sürüldü; kulüp dönüş için kesin bir tarih açıklamadı.",
-      "date": "2026-12-28",
-      "source_url": "https://www.ahaber.com.tr/spor/galatasaray/2026/12/28/osimhen-ve-leao-sakatliklariyla-ugrasan-galatasaraya-bir-kotu-haber-daha-feyenoord-ve-psg-maclarinda-olmayacak"
-    },
-    {
-      "category": "Transfer",
-      "text": "Galatasaray'ın CSKA Moskova'nın 21 yaşındaki orta sahası Matvey Kislyak'ı istediği, ancak transferin Gabriel Sara'nın satışına bağlı olduğu öne sürüldü.",
-      "date": "2026-12-28",
-      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-da-sara-yerine-matvey-kislyak-SXHBQ1188915SXQ"
-    },
-    {
-      "category": "Transfer",
-      "text": "Genç stoper Arda Ünyay'ın bonservisiyle Başakşehir'e transferi için kulüplerin anlaştığı bildirildi; resmi açıklama henüz yapılmadı.",
-      "date": "2026-12-26",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-ilk-ayrilik-belli-oldu-bonservisiyle-basaksehire-gidiyor-43427498"
     }
   ]
 }
