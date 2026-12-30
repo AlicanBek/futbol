@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:20Z",
+  "updated": "2026-12-30T06:44Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -451,45 +451,39 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "RB Leipzig'den kiralanan stoper El Chadaille Bitshiabu'nun kiralık sözleşmesinin sonlandırılması için Alman kulübüyle görüşmelerin sürdüğü ve oyuncunun Leipzig'e döneceği bildirildi.",
-      "date": "2026-12-29",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/29/bitshiabu-donuyor"
+      "text": "Okan Buruk'un istediği RB Leipzig forveti Romulo için Alman kulübünün 35 milyon euro talep ettiği, Galatasaray'ın satın alma opsiyonlu kiralama formülü üzerinde durduğu öne sürüldü.",
+      "date": "2026-12-30",
+      "source_url": "https://www.ahaber.com.tr/spor/galatasaray/2026/12/30/galatasarayda-transfer-harekati-okan-buruk-eski-super-lig-yildizini-dursun-ozbekten-istedi"
     },
     {
       "category": "Transfer",
-      "text": "Sözleşmesi sezon sonunda bitecek Kazımcan Karataş'ın uzatma istemediği, yönetimin ocakta teklif gelirse oyuncuyu satmaya sıcak baktığı öne sürüldü.",
+      "text": "RB Leipzig'den kiralanan stoper El Chadaille Bitshiabu'nun kiralık sözleşmesinin sonlandırılması için görüşmelerin sürdüğü ve oyuncunun Leipzig'e döneceği bildirildi.",
       "date": "2026-12-29",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/29/sozlesme-uzatmiyor"
-    },
-    {
-      "category": "Transfer",
-      "text": "İtalyan basınına göre Napoli, Noa Lang'ı takasta kullanarak Barış Alper Yılmaz'a talip olmaya hazırlanıyor, Galatasaray yönetimi ise oyuncuyla yollarını ayırmak istemiyor.",
-      "date": "2026-12-29",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/29/napoli-kapida"
+      "source_url": "https://fotomac.com.tr/galatasaray/2026/12/29/galatasarayda-ilk-ayrilik-gerceklesiyor-okan-buruk-biletini-kesti"
     },
     {
       "category": "Yönetim",
-      "text": "Başkan Dursun Özbek, Avrupa'da ve ligde en iyisini yapacaklarını söyleyerek taraftara güven mesajı verdi.",
-      "date": "2026-12-28",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaray-baskani-dursun-ozbek-avrupa-ve-ligde-en-iyisini-yapacagiz-2649934"
+      "text": "Başkan Dursun Özbek, Süper Lig'de ve Avrupa'da en iyisini yapacaklarını söyleyerek taraftara güven mesajı verdi.",
+      "date": "2026-12-29",
+      "source_url": "https://www.ahaber.com.tr/spor/galatasaray/2026/12/29/dursun-ozbekten-galatasaray-taraftarina-mesaj-en-iyisini-yapacagiz"
     },
     {
       "category": "Sakatlık",
-      "text": "Rafael Leão'nun Şampiyonlar Ligi'ndeki Feyenoord ve PSG maçlarını da kaçıracağı, sağlık heyetinin oyuncuyu 31 Ocak'taki Erzurumspor maçına yetiştirmeyi hedeflediği öne sürüldü.",
+      "text": "Rafael Leão'nun Şampiyonlar Ligi'ndeki Feyenoord ve PSG maçlarında da forma giyemeyeceği öne sürüldü; kulüp dönüş için kesin bir tarih açıklamadı.",
       "date": "2026-12-28",
       "source_url": "https://www.ahaber.com.tr/spor/galatasaray/2026/12/28/osimhen-ve-leao-sakatliklariyla-ugrasan-galatasaraya-bir-kotu-haber-daha-feyenoord-ve-psg-maclarinda-olmayacak"
     },
     {
       "category": "Transfer",
-      "text": "Yönetimin, sözleşmesi 2028'de bitecek Lucas Torreira'ya 2030'a kadar uzatma teklif etmeyi planladığı bildirildi.",
+      "text": "Galatasaray'ın CSKA Moskova'nın 21 yaşındaki orta sahası Matvey Kislyak'ı istediği, ancak transferin Gabriel Sara'nın satışına bağlı olduğu öne sürüldü.",
       "date": "2026-12-28",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasaraydan-lucas-torreira-plani-fiorentina-iddialari-sonrasi-hareketli-saatler-2649843"
+      "source_url": "https://www.sporx.com/futbol/superlig/galatasaray/galatasaray-da-sara-yerine-matvey-kislyak-SXHBQ1188915SXQ"
     },
     {
-      "category": "Yönetim",
-      "text": "Galatasaray Sportif A.Ş. bağımsız yönetim kurulu üyesi Emin İmanov'un istifa ettiği KAP'a bildirildi.",
-      "date": "2026-12-24",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/24/galatasarayda-istifa-resmen-aciklandi"
+      "category": "Transfer",
+      "text": "Genç stoper Arda Ünyay'ın bonservisiyle Başakşehir'e transferi için kulüplerin anlaştığı bildirildi; resmi açıklama henüz yapılmadı.",
+      "date": "2026-12-26",
+      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-ilk-ayrilik-belli-oldu-bonservisiyle-basaksehire-gidiyor-43427498"
     }
   ]
 }
