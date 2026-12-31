@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T12:14Z",
+  "updated": "2026-12-31T18:07Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -451,45 +451,45 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "TRT Spor'a göre 19 yaşındaki stoper Arda Ünyay'ın transferi için Başakşehir ile anlaşmaya varıldı; oyuncunun yeni yılla birlikte turuncu-lacivertli takıma katılması bekleniyor.",
+      "text": "TRT Spor'a göre 19 yaşındaki stoper Arda Ünyay için Başakşehir ile anlaşıldı; sözleşmeye öncelikli geri alım hakkı ve sonraki satıştan pay maddesi konulduğu öne sürüldü, resmi açıklama bekleniyor.",
       "date": "2026-12-31",
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/31/galatasarayda-ilk-ayrilik-belli-oldu-super-lig-ekibiyle-anlasma-tamam"
     },
     {
       "category": "Transfer",
-      "text": "CSKA Moskova'nın orta sahası Matvey Kislyak için 25 milyon euroluk zorunlu satın alma opsiyonlu kiralama teklif edildiği, Rus kulübünün 30 milyon euroya indiği ve anlaşmanın yakın olduğu öne sürüldü.",
+      "text": "CSKA Moskova'nın orta sahası Matvey Kislyak için 25 milyon euroluk paket teklif edildiği, Rus kulübünün 35 milyondan 30 milyon euroya indiği ve anlaşmanın yakın olduğu öne sürüldü.",
       "date": "2026-12-31",
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/31/kislyakta-sona-dogru"
     },
     {
-      "category": "Transfer",
-      "text": "Ayrılığına sıcak bakılan Leroy Sané'nin gelen teklifleri yetersiz bulduğu ve şimdilik takımda kalmayı düşündüğü öne sürüldü.",
+      "category": "Kulüp",
+      "text": "TFF ara transfer dönemi için kulüplerin harcama limitlerini açıkladı; en yüksek limit Galatasaray'ın oldu.",
       "date": "2026-12-31",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-leroy-sane-krizi-teklifleri-begenmedi-kararini-verdi-2650245"
-    },
-    {
-      "category": "Transfer",
-      "text": "Yönetimin Aleksey Batrakov'un 50 milyon euroluk serbest kalma bedelini 80 milyon euroya çıkarmak istediği, Rus tarafının buna olumlu baktığı ancak henüz imza atılmadığı öne sürüldü.",
-      "date": "2026-12-31",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraya-batrakov-mujdesi-ruslarla-pazarlikta-son-viraj-2650246"
+      "source_url": "https://www.ntv.com.tr/sporskor/ara-transferde-harcama-limitleri-belli-oldu-en-yuksek-limit-galatasarayin-1758173"
     },
     {
       "category": "Yönetim",
-      "text": "Kulüp disiplin kurulunun eski ikinci başkan Metin Öztürk'e ihtar, Abdullah Kavukcu'ya kınama cezası verdiği aktarıldı; Öztürk kararı sosyal medyadan eleştirdi.",
-      "date": "2026-12-30",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/metin-ozturkten-disiplin-kararina-sert-tepki-kabullenmem-mumkun-degil"
+      "text": "Başkan Dursun Özbek kulübün sitesinde yayımlanan yeni yıl mesajında üst üste beşinci lig şampiyonluğu hedefini vurguladı.",
+      "date": "2026-12-31",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/31/galatasaray-baskani-dursun-ozbekten-yeni-yil-mesaji"
     },
     {
-      "category": "Sakatlık",
-      "text": "Sağ arka adalesinden sakatlanan Rafael Leão'nun tedavisinin olumlu seyrettiği ve en geç 27 Ocak'taki PSG maçında dönmesinin planlandığı bildirildi.",
+      "category": "Yönetim",
+      "text": "Kasımda istifa eden eski ikinci başkan Metin Öztürk, hakkında verilen disiplin kararına tepki göstererek bunu kabul edilemez bulduğunu açıkladı.",
       "date": "2026-12-30",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/leao-icin-hedef-psg"
+      "source_url": "https://www.ntv.com.tr/sporskor/metin-ozturk-sessizligini-bozdu-galatasaray-2-baskanligina-yapilan-bu-davranis-kabul-edilemez-1757928"
     },
     {
       "category": "Kulüp",
-      "text": "RAMS Park'ta yeni hibrit çimin serimi ve oturma süresi tamamlandı; yenilenen zeminde ilk maç 19 Ocak'taki Feyenoord karşılaşması olacak.",
+      "text": "RAMS Park'ta İtalya'dan getirilen yeni hibrit çimin serimi tamamlandı; yenilenen zeminde ilk maç 19 Ocak'taki Feyenoord karşılaşması olacak.",
       "date": "2026-12-30",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/iste-rams-parkta-son-durum-zemin-sorunu-gunlerce-konusulmustu-2650173"
+      "source_url": "https://www.ntv.com.tr/sporskor/galeri-galatasarayda-beklenen-haber-geldi-rams-parkta-yeni-cimler-serildi-1758030"
+    },
+    {
+      "category": "Sakatlık",
+      "text": "Sakatlığı süren Rafael Leão'nun tedavisinde hedefin 27 Ocak'taki PSG maçı olduğu bildirildi; kulüp resmi bir dönüş tarihi açıklamadı.",
+      "date": "2026-12-30",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/leao-icin-hedef-psg"
     }
   ]
 }
