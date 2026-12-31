@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:08Z",
+  "updated": "2026-12-31T12:14Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -451,27 +451,27 @@
   "gs_news": [
     {
       "category": "Transfer",
+      "text": "TRT Spor'a göre 19 yaşındaki stoper Arda Ünyay'ın transferi için Başakşehir ile anlaşmaya varıldı; oyuncunun yeni yılla birlikte turuncu-lacivertli takıma katılması bekleniyor.",
+      "date": "2026-12-31",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/31/galatasarayda-ilk-ayrilik-belli-oldu-super-lig-ekibiyle-anlasma-tamam"
+    },
+    {
+      "category": "Transfer",
       "text": "CSKA Moskova'nın orta sahası Matvey Kislyak için 25 milyon euroluk zorunlu satın alma opsiyonlu kiralama teklif edildiği, Rus kulübünün 30 milyon euroya indiği ve anlaşmanın yakın olduğu öne sürüldü.",
       "date": "2026-12-31",
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/31/kislyakta-sona-dogru"
     },
     {
       "category": "Transfer",
-      "text": "Forvet takviyesi için Al-Ittihad'ın 20 yaşındaki golcüsü George Ilenikhena'ya önümüzdeki hafta satın alma opsiyonlu kiralama teklifi yapılmasının beklendiği öne sürüldü.",
+      "text": "Ayrılığına sıcak bakılan Leroy Sané'nin gelen teklifleri yetersiz bulduğu ve şimdilik takımda kalmayı düşündüğü öne sürüldü.",
       "date": "2026-12-31",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayda-forvete-baby-osimhen-transferde-sicak-saatler-onumuzdeki-hafta-teklif-yapilacak-2650259"
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-leroy-sane-krizi-teklifleri-begenmedi-kararini-verdi-2650245"
     },
     {
       "category": "Transfer",
-      "text": "La Gazzetta dello Sport'a göre Napoli, Gabriel Sara ve Wilfried Singo'yu kadrosuna katmak istiyor; Sara için görüşmelerin sürdüğü, Singo için henüz net bir teklif olmadığı bildirildi.",
+      "text": "Yönetimin Aleksey Batrakov'un 50 milyon euroluk serbest kalma bedelini 80 milyon euroya çıkarmak istediği, Rus tarafının buna olumlu baktığı ancak henüz imza atılmadığı öne sürüldü.",
       "date": "2026-12-31",
-      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-napoliden-galatasaraya-cifte-kanca-sara-ve-singo-icin-resmi-teklif-bekleniyor-2650241"
-    },
-    {
-      "category": "Transfer",
-      "text": "Göztepe'nin Kamerunlu stoperi Malcom Bokele için temasların başladığı ve 5 milyon euronun gözden çıkarıldığı, FC Dallas'ın da oyuncuyla ilgilendiği öne sürüldü.",
-      "date": "2026-12-31",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/31/galatasarayda-davinson-sanchezin-partneri-super-lig-ekibinden"
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galatasaraya-batrakov-mujdesi-ruslarla-pazarlikta-son-viraj-2650246"
     },
     {
       "category": "Yönetim",
