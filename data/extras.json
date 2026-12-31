@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T19:15Z",
+  "updated": "2026-12-31T10:08Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -450,6 +450,30 @@
   ],
   "gs_news": [
     {
+      "category": "Transfer",
+      "text": "CSKA Moskova'nın orta sahası Matvey Kislyak için 25 milyon euroluk zorunlu satın alma opsiyonlu kiralama teklif edildiği, Rus kulübünün 30 milyon euroya indiği ve anlaşmanın yakın olduğu öne sürüldü.",
+      "date": "2026-12-31",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/31/kislyakta-sona-dogru"
+    },
+    {
+      "category": "Transfer",
+      "text": "Forvet takviyesi için Al-Ittihad'ın 20 yaşındaki golcüsü George Ilenikhena'ya önümüzdeki hafta satın alma opsiyonlu kiralama teklifi yapılmasının beklendiği öne sürüldü.",
+      "date": "2026-12-31",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayda-forvete-baby-osimhen-transferde-sicak-saatler-onumuzdeki-hafta-teklif-yapilacak-2650259"
+    },
+    {
+      "category": "Transfer",
+      "text": "La Gazzetta dello Sport'a göre Napoli, Gabriel Sara ve Wilfried Singo'yu kadrosuna katmak istiyor; Sara için görüşmelerin sürdüğü, Singo için henüz net bir teklif olmadığı bildirildi.",
+      "date": "2026-12-31",
+      "source_url": "https://www.fanatik.com.tr/galatasaray/galeri-napoliden-galatasaraya-cifte-kanca-sara-ve-singo-icin-resmi-teklif-bekleniyor-2650241"
+    },
+    {
+      "category": "Transfer",
+      "text": "Göztepe'nin Kamerunlu stoperi Malcom Bokele için temasların başladığı ve 5 milyon euronun gözden çıkarıldığı, FC Dallas'ın da oyuncuyla ilgilendiği öne sürüldü.",
+      "date": "2026-12-31",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/31/galatasarayda-davinson-sanchezin-partneri-super-lig-ekibinden"
+    },
+    {
       "category": "Yönetim",
       "text": "Kulüp disiplin kurulunun eski ikinci başkan Metin Öztürk'e ihtar, Abdullah Kavukcu'ya kınama cezası verdiği aktarıldı; Öztürk kararı sosyal medyadan eleştirdi.",
       "date": "2026-12-30",
@@ -462,34 +486,10 @@
       "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/leao-icin-hedef-psg"
     },
     {
-      "category": "Transfer",
-      "text": "Aleksey Batrakov ile sözleşme revizesinde anlaşıldığı ve serbest kalma bedelinin 55 milyon eurodan 85 milyon euroya çıkarıldığı bildirildi.",
+      "category": "Kulüp",
+      "text": "RAMS Park'ta yeni hibrit çimin serimi ve oturma süresi tamamlandı; yenilenen zeminde ilk maç 19 Ocak'taki Feyenoord karşılaşması olacak.",
       "date": "2026-12-30",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/batrakovda-islem-tamam"
-    },
-    {
-      "category": "Transfer",
-      "text": "Yönetimin, Crystal Palace, Newcastle United ve Napoli'nin ilgilendiği Barış Alper Yılmaz'ın ayrılığına izin vermeyi düşünmediği bildirildi.",
-      "date": "2026-12-30",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/baris-alpere-izin-yok"
-    },
-    {
-      "category": "Transfer",
-      "text": "Ocakta yolların ayrılmasının beklendiği öne sürülen Leroy Sané'nin takımdan ayrılmayı düşünmediği bildirildi.",
-      "date": "2026-12-30",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/galatasarayda-buyuk-sok-saneden-gundemi-sarsacak-karar"
-    },
-    {
-      "category": "Transfer",
-      "text": "Okan Buruk'un istediği RB Leipzig forveti Romulo için Alman kulübünün 35 milyon euro talep ettiği, Galatasaray'ın satın alma opsiyonlu kiralama formülü üzerinde durduğu öne sürüldü.",
-      "date": "2026-12-30",
-      "source_url": "https://www.ahaber.com.tr/spor/galatasaray/2026/12/30/galatasarayda-transfer-harekati-okan-buruk-eski-super-lig-yildizini-dursun-ozbekten-istedi"
-    },
-    {
-      "category": "Transfer",
-      "text": "RB Leipzig'den kiralanan stoper El Chadaille Bitshiabu'nun kiralık sözleşmesinin sonlandırılması için görüşmelerin sürdüğü ve oyuncunun Leipzig'e döneceği bildirildi.",
-      "date": "2026-12-29",
-      "source_url": "https://fotomac.com.tr/galatasaray/2026/12/29/galatasarayda-ilk-ayrilik-gerceklesiyor-okan-buruk-biletini-kesti"
+      "source_url": "https://www.fanatik.com.tr/galatasaray/iste-rams-parkta-son-durum-zemin-sorunu-gunlerce-konusulmustu-2650173"
     }
   ]
 }
