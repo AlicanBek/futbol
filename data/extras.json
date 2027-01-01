@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:07Z",
+  "updated": "2027-01-01T06:38Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -451,27 +451,27 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "TRT Spor'a göre 19 yaşındaki stoper Arda Ünyay için Başakşehir ile anlaşıldı; sözleşmeye öncelikli geri alım hakkı ve sonraki satıştan pay maddesi konulduğu öne sürüldü, resmi açıklama bekleniyor.",
-      "date": "2026-12-31",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/31/galatasarayda-ilk-ayrilik-belli-oldu-super-lig-ekibiyle-anlasma-tamam"
+      "text": "Fotomaç'a göre yönetim, Manchester United'dan ayrılması beklenen Marcus Rashford için zorunlu satın alma opsiyonlu teklifini yeni yılda iletmeyi planlıyor; kulüpten resmi doğrulama yok.",
+      "date": "2027-01-01",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2027/01/01/galatasaraydan-marcus-rashforda-hucum-transferde-flas-osimhen-onerisi"
     },
     {
       "category": "Transfer",
-      "text": "CSKA Moskova'nın orta sahası Matvey Kislyak için 25 milyon euroluk paket teklif edildiği, Rus kulübünün 35 milyondan 30 milyon euroya indiği ve anlaşmanın yakın olduğu öne sürüldü.",
+      "text": "TRT Spor'a göre 19 yaşındaki stoper Arda Ünyay için Başakşehir ile anlaşıldı ve oyuncunun takım arkadaşlarıyla vedalaştığı bildirildi; resmi açıklama bekleniyor.",
       "date": "2026-12-31",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/31/kislyakta-sona-dogru"
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/31/galatasaraydan-super-lige-flas-transfer-kulupler-arasi-anlasma-saglandi"
+    },
+    {
+      "category": "Transfer",
+      "text": "CSKA Moskova'nın orta sahası Matvey Kislyak için 25 milyon euroluk satın alma zorunluluklu kiralama paketi teklif edildiği, Rus kulübünün ödemenin bir kısmının bu sezon yapılmasını şart koştuğu öne sürüldü; anlaşma henüz yok.",
+      "date": "2026-12-31",
+      "source_url": "https://www.aspor.com.tr/galatasaray/2026/12/31/galatasaraya-matvey-kislyak-mujdesi-transferde-sicak-gelisme"
     },
     {
       "category": "Kulüp",
       "text": "TFF ara transfer dönemi için kulüplerin harcama limitlerini açıkladı; en yüksek limit Galatasaray'ın oldu.",
       "date": "2026-12-31",
       "source_url": "https://www.ntv.com.tr/sporskor/ara-transferde-harcama-limitleri-belli-oldu-en-yuksek-limit-galatasarayin-1758173"
-    },
-    {
-      "category": "Yönetim",
-      "text": "Başkan Dursun Özbek kulübün sitesinde yayımlanan yeni yıl mesajında üst üste beşinci lig şampiyonluğu hedefini vurguladı.",
-      "date": "2026-12-31",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2026/12/31/galatasaray-baskani-dursun-ozbekten-yeni-yil-mesaji"
     },
     {
       "category": "Yönetim",
