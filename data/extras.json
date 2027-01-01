@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:38Z",
+  "updated": "2027-01-01T12:03Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -451,9 +451,15 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "Fotomaç'a göre yönetim, Manchester United'dan ayrılması beklenen Marcus Rashford için zorunlu satın alma opsiyonlu teklifini yeni yılda iletmeyi planlıyor; kulüpten resmi doğrulama yok.",
+      "text": "A Spor'un Yeni Asır'a dayandırdığı habere göre Osimhen'e alternatif arayan Galatasaray, Barcelona'nın genç santrforu Hamza Abdelkarim'i kiralamak istiyor; kulüplerden doğrulama yok.",
       "date": "2027-01-01",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2027/01/01/galatasaraydan-marcus-rashforda-hucum-transferde-flas-osimhen-onerisi"
+      "source_url": "https://www.aspor.com.tr/galatasaray/2027/01/01/galatasarayin-yeni-golcusu-barcelonadan-gelecek-transfere-sicak-bakiyor"
+    },
+    {
+      "category": "Transfer",
+      "text": "Manchester United'dan ayrılmak isteyen Marcus Rashford'un gündeme alındığı ve Başkan Dursun Özbek'in devreye gireceği öne sürüldü; resmi bir teklif açıklanmadı.",
+      "date": "2027-01-01",
+      "source_url": "https://www.aspor.com.tr/galatasaray/2027/01/01/galatasarayda-yilin-ilk-cilegi-marcus-rashford-dursun-ozbek-devrede"
     },
     {
       "category": "Transfer",
@@ -478,12 +484,6 @@
       "text": "Kasımda istifa eden eski ikinci başkan Metin Öztürk, hakkında verilen disiplin kararına tepki göstererek bunu kabul edilemez bulduğunu açıkladı.",
       "date": "2026-12-30",
       "source_url": "https://www.ntv.com.tr/sporskor/metin-ozturk-sessizligini-bozdu-galatasaray-2-baskanligina-yapilan-bu-davranis-kabul-edilemez-1757928"
-    },
-    {
-      "category": "Kulüp",
-      "text": "RAMS Park'ta İtalya'dan getirilen yeni hibrit çimin serimi tamamlandı; yenilenen zeminde ilk maç 19 Ocak'taki Feyenoord karşılaşması olacak.",
-      "date": "2026-12-30",
-      "source_url": "https://www.ntv.com.tr/sporskor/galeri-galatasarayda-beklenen-haber-geldi-rams-parkta-yeni-cimler-serildi-1758030"
     },
     {
       "category": "Sakatlık",
