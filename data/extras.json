@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T10:32Z",
+  "updated": "2027-01-02T12:18Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -455,39 +455,39 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "Ajansspor'a göre Galatasaray orta saha için CSKA Moskova'ya Matvey Kislyak teklifini iletti ve yanıt bekliyor; olmazsa Lorient'ten Arthur Avom'a yönelmesi bekleniyor.",
+      "text": "Galatasaray, genç stoper Arda Ünyay ile yollarını ayırdığını duyurdu; oyuncu Başakşehir ile 1,5+1 yıllık sözleşme imzaladı.",
       "date": "2027-01-02",
-      "source_url": "https://ajansspor.com/haber/gsaraydan-transferde-b-plani-okan-burukun-takip-ettigi-isim-742773"
+      "source_url": "https://www.fanatik.com.tr/galatasaray/son-dakika-galatasaray-ayriligi-resmen-acikladi-emeklerindne-dolayi-tesekkurler-2650501"
+    },
+    {
+      "category": "Sakatlık",
+      "text": "Fotomaç'a göre sakatlığı süren Victor Osimhen'in Süper Kupa'da riske edilmeyip 19 Ocak'taki Feyenoord maçına hazırlanması, Rafael Leao'nun ise en erken 27 Ocak'taki PSG maçında dönmesi bekleniyor.",
+      "date": "2027-01-02",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2027/01/02/galatasarayda-osimhen-ve-leao-gelismesi-turkcell-super-kupada-forma-giyecekler-mi"
     },
     {
       "category": "Transfer",
-      "text": "Galatasaray'ın Al-Ittihad'a durumunu sorduğu 20 yaşındaki santrfor George Ilenikhena'nın Avrupa'ya dönmeye sıcak baktığı öne sürüldü; resmi bir açıklama yok.",
+      "text": "Basına göre Galatasaray, Burnley'den kiralık Lesley Ugochukwu hakkındaki ayrılık kararını 19 Ocak'taki Feyenoord maçının sonrasına bıraktı; resmi bir açıklama yok.",
       "date": "2027-01-02",
-      "source_url": "https://www.aspor.com.tr/galatasaray/2027/01/02/galatasarayin-golcu-adayindan-transferde-flas-karar"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2027/01/02/galatasaraydan-flas-lesley-ugochukwu-karari-feyenoord-macinda"
     },
     {
-      "category": "Yönetim",
-      "text": "Fotomaç'a göre Başkan Dursun Özbek ara dönemde doğrudan forma giyecek iki takviye istiyor ve bunlardan birinin bonservisi sezon sonunda ödenecek şekilde kiralanması planlanıyor.",
+      "category": "Transfer",
+      "text": "Galatasaray'ın Al-Ittihad'dan satın alma opsiyonuyla kiralamak istediği öne sürülen 20 yaşındaki santrfor George Ilenikhena'nın Avrupa'ya dönmeye sıcak baktığı yazıldı; resmi bir açıklama yok.",
       "date": "2027-01-02",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2027/01/02/iki-yildiz-gelecek"
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2027/01/02/galatasaraya-ilenikhena-mujdesi-idolunun-yanina-gelmek-istiyor"
+    },
+    {
+      "category": "Transfer",
+      "text": "Sabah'a göre Galatasaray, sözleşmesi sezon sonunda bitecek Abdülkerim Bardakcı ile 2029'a kadar uzatma konusunda el sıkıştı; kulüpten resmi açıklama gelmedi.",
+      "date": "2027-01-01",
+      "source_url": "https://www.sabah.com.tr/spor/futbol/2027/01/01/galatasaray-yildiz-isimle-anlasmaya-vardi-kazanacagi-maas-belli-oldu"
     },
     {
       "category": "Ceza",
       "text": "TBF Disiplin Kurulu, olaylı Kadınlar Basketbol Türkiye Kupası finali nedeniyle Galatasaray'a 5 maç seyircisiz oynama ve 4 milyon 525 bin TL para cezası verdi.",
       "date": "2027-01-01",
       "source_url": "https://www.ntv.com.tr/sporskor/galeri-olayli-finalin-cezalari-aciklandi-galatasaray-ve-fenerbahceye-5er-mac-seyirci-yasagi-geldi-1758322"
-    },
-    {
-      "category": "Transfer",
-      "text": "Hürriyet'e göre Galatasaray alt liglerden Adana Demirspor'lu Sefa Gülay ile Antalyasporlu Mevlüt Şimşek'i takip ediyor; kulüplerle henüz temas kurulmadı.",
-      "date": "2027-01-01",
-      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaray-transferde-gozunu-alt-liglere-cevirdi-43434506"
-    },
-    {
-      "category": "Yönetim",
-      "text": "Başkan Dursun Özbek yeni yıl mesajında 2027 hedefinin Türkiye'de bir ilk olacak üst üste beşinci lig şampiyonluğu olduğunu söyledi.",
-      "date": "2026-12-31",
-      "source_url": "https://www.galatasaray.org/haber/kulup/baskan-dursun-aydin-ozbekten-yeni-yil-mesaji/61764"
     },
     {
       "category": "Kulüp",
