@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T21:33Z",
+  "updated": "2027-01-02T10:32Z",
   "channels": {
     "401915291": {
       "tr": "tabii Spor",
@@ -455,21 +455,33 @@
   "gs_news": [
     {
       "category": "Transfer",
-      "text": "Başakşehir ile anlaşılan 19 yaşındaki stoper Arda Ünyay'ın sözleşmesine Fenerbahçe ve Beşiktaş'a satışı engelleyen bir madde konduğu bildirildi; transfer henüz resmen açıklanmadı.",
-      "date": "2027-01-01",
-      "source_url": "https://www.sozcu.com.tr/galatasaray-dan-ayrilacak-olan-futbolcunun-sozlesmesine-fenerbahce-ve-besiktas-yasagi-koyuldu-p395516"
+      "text": "Ajansspor'a göre Galatasaray orta saha için CSKA Moskova'ya Matvey Kislyak teklifini iletti ve yanıt bekliyor; olmazsa Lorient'ten Arthur Avom'a yönelmesi bekleniyor.",
+      "date": "2027-01-02",
+      "source_url": "https://ajansspor.com/haber/gsaraydan-transferde-b-plani-okan-burukun-takip-ettigi-isim-742773"
     },
     {
       "category": "Transfer",
-      "text": "Fotomaç'a göre Osimhen'e alternatif arayan Galatasaray'ın gündeminde 19 yaşındaki santrfor Kader Meite var; resmi bir teklif açıklanmadı.",
+      "text": "Galatasaray'ın Al-Ittihad'a durumunu sorduğu 20 yaşındaki santrfor George Ilenikhena'nın Avrupa'ya dönmeye sıcak baktığı öne sürüldü; resmi bir açıklama yok.",
+      "date": "2027-01-02",
+      "source_url": "https://www.aspor.com.tr/galatasaray/2027/01/02/galatasarayin-golcu-adayindan-transferde-flas-karar"
+    },
+    {
+      "category": "Yönetim",
+      "text": "Fotomaç'a göre Başkan Dursun Özbek ara dönemde doğrudan forma giyecek iki takviye istiyor ve bunlardan birinin bonservisi sezon sonunda ödenecek şekilde kiralanması planlanıyor.",
+      "date": "2027-01-02",
+      "source_url": "https://www.fotomac.com.tr/galatasaray/2027/01/02/iki-yildiz-gelecek"
+    },
+    {
+      "category": "Ceza",
+      "text": "TBF Disiplin Kurulu, olaylı Kadınlar Basketbol Türkiye Kupası finali nedeniyle Galatasaray'a 5 maç seyircisiz oynama ve 4 milyon 525 bin TL para cezası verdi.",
       "date": "2027-01-01",
-      "source_url": "https://www.fotomac.com.tr/galatasaray/2027/01/01/galatasaraydan-osimhene-19luk-alternatif-kader-meite"
+      "source_url": "https://www.ntv.com.tr/sporskor/galeri-olayli-finalin-cezalari-aciklandi-galatasaray-ve-fenerbahceye-5er-mac-seyirci-yasagi-geldi-1758322"
     },
     {
       "category": "Transfer",
-      "text": "İngiliz basınında Barış Alper Yılmaz için 40 milyon euroluk teklif hazırlığı olduğu öne sürüldü; kulüpten doğrulama gelmedi.",
+      "text": "Hürriyet'e göre Galatasaray alt liglerden Adana Demirspor'lu Sefa Gülay ile Antalyasporlu Mevlüt Şimşek'i takip ediyor; kulüplerle henüz temas kurulmadı.",
       "date": "2027-01-01",
-      "source_url": "https://aspor.com.tr/galatasaray/2027/01/01/baris-alper-yilmaz-icin-40-milyon-euro-iddiasi-ingilizler-transferde-yeni-gelismeyi-duyurdu"
+      "source_url": "https://www.hurriyet.com.tr/sporarena/galatasaray-transferde-gozunu-alt-liglere-cevirdi-43434506"
     },
     {
       "category": "Yönetim",
@@ -482,12 +494,6 @@
       "text": "TFF ara transfer dönemi öncesinde harcama limitlerini güncelledi; en yüksek limit 11 milyar 694 milyon TL ile Galatasaray'ın oldu.",
       "date": "2026-12-31",
       "source_url": "https://www.ntv.com.tr/sporskor/ara-transferde-harcama-limitleri-belli-oldu-en-yuksek-limit-galatasarayin-1758173"
-    },
-    {
-      "category": "Sakatlık",
-      "text": "Takım 4 Ocak'taki Konyaspor Süper Kupa yarı finalinin hazırlıklarına başladı; kulübün paylaştığı antrenman fotoğraflarında Victor Osimhen yer almadı.",
-      "date": "2026-12-30",
-      "source_url": "https://www.sozcu.com.tr/galatasaray-super-kupa-hazirliklarina-basladi-osimhen-detayi-dikkat-cekti-p395030"
     }
   ]
 }
